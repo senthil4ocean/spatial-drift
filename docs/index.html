@@ -4,7 +4,17 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Spatial Drift — Explore · Analyze · Anticipate</title>
-<meta name="description" content="Daily geospatial intelligence: remote sensing, GIS, climatology, oceanography, tectonics, volcanology, mining, geology, space." />
+<meta name="description" content="Weekly geospatial brief: remote sensing, GIS, climatology, oceanography, tectonics, volcanology, mining, geology and space — explained simply." />
+<link rel="canonical" href="https://senthil4ocean.github.io/spatial-drift/" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Spatial Drift" />
+<meta property="og:title" content="Spatial Drift — Weekly Geospatial Brief" />
+<meta property="og:description" content="Earth science and spatial technology, explained simply. Follow @spatialdrift.geo." />
+<meta property="og:url" content="https://senthil4ocean.github.io/spatial-drift/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Spatial Drift — Weekly Geospatial Brief" />
+<meta name="twitter:description" content="Earth science and spatial technology, explained simply." />
 <style>
   /* ─────────────────── RESET & FONT ─────────────────── */
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -676,54 +686,6 @@
     border-color: var(--text-3);
   }
 
-  /* ── API key modal ── */
-  .key-modal-body { padding: 22px; background: var(--panel); }
-  .key-modal-body p {
-    font-size: 13.5px; color: var(--text-2);
-    line-height: 1.6; margin-bottom: 14px;
-  }
-  .key-modal-body strong { color: var(--text); }
-  .key-status {
-    font-size: 13px; padding: 0; margin: 0;
-  }
-  .key-status.has-key {
-    background: var(--tag-bg); color: var(--tag-text);
-    padding: 8px 12px; border-radius: 3px; margin-bottom: 14px;
-    font-weight: 700;
-  }
-  .key-label {
-    display: block; font-size: 12px; font-weight: 700;
-    text-transform: uppercase; letter-spacing: 0.08em;
-    color: var(--text-3); margin-bottom: 5px;
-  }
-  .key-input-row {
-    display: flex; gap: 6px; margin-bottom: 4px;
-  }
-  .key-input-row input {
-    flex: 1; padding: 9px 12px;
-    border: 1px solid var(--line-2); border-radius: 3px;
-    background: var(--bg); color: var(--text);
-    font-size: 14px; font-family: 'Courier New', monospace;
-    letter-spacing: 0.04em;
-  }
-  .key-input-row input:focus {
-    outline: none; border-color: var(--accent);
-  }
-  .key-eye {
-    width: 42px; border: 1px solid var(--line-2);
-    border-radius: 3px; background: var(--panel-alt);
-    color: var(--text-2); font-size: 15px; cursor: pointer;
-  }
-  .key-eye:hover { background: var(--hover); }
-  .key-hints {
-    margin-top: 16px; padding-top: 14px;
-    border-top: 1px solid var(--line);
-  }
-  .key-hints p {
-    font-size: 12px; color: var(--text-3);
-    margin-bottom: 6px; line-height: 1.5;
-  }
-  .key-hints a { color: var(--accent-2); }
 
   /* ── Article Picker modal (Content Studio sidebar flow) ── */
   .picker-body { padding: 16px 18px 20px; background: var(--panel); overflow-y: auto; max-height: 70vh; }
@@ -833,6 +795,10 @@
   <div class="top-strip-inner">
     <div class="left">
       <a href="https://senthil4ocean.github.io/Portfolio-Website/" class="strip-portfolio-link">← Portfolio</a>
+      <span class="strip-sep">|</span>
+      <a href="https://www.instagram.com/spatialdrift.geo" target="_blank" rel="noopener">Instagram @spatialdrift.geo</a>
+      <span class="strip-sep">|</span>
+      <a href="https://youtube.com/@spatialdrift_8824" target="_blank" rel="noopener">YouTube @spatialdrift_8824</a>
     </div>
     <div class="right">
       <!-- Language selector dropdown -->
@@ -914,8 +880,8 @@
 <main class="main-wrap">
 
   <div class="page-heading">
-    <h1 id="page-title">Today's Geospatial Intelligence</h1>
-    <p id="page-sub">Click any article to generate a LinkedIn post, blog draft, or quick brief.</p>
+    <h1 id="page-title">Latest Geospatial Brief</h1>
+    <p id="page-sub">Weekly Earth-science and spatial-tech stories, explained simply. Pick an article to build a free Instagram, YouTube Shorts or WhatsApp template.</p>
   </div>
 
   <div class="main-grid">
@@ -949,18 +915,17 @@
         <div class="sidebar-body">
           <p class="cs-hint">Pick what to create from your articles.</p>
           <div class="cs-buttons">
-            <button class="cs-btn" data-cs="brief"><span class="cs-num">①</span> Overview Briefing</button>
-            <button class="cs-btn" data-cs="linkedin"><span class="cs-num">②</span> LinkedIn Post</button>
-            <button class="cs-btn" data-cs="blog"><span class="cs-num">③</span> Blog Post</button>
+            <button class="cs-btn" data-cs="instagram"><span class="cs-num">①</span> Instagram Caption</button>
+            <button class="cs-btn" data-cs="youtube"><span class="cs-num">②</span> YouTube Shorts</button>
+            <button class="cs-btn" data-cs="whatsapp"><span class="cs-num">③</span> WhatsApp Share</button>
           </div>
-          <button class="qa-btn cs-key-btn" id="qa-key"><span class="ico">🔑</span> Set API Key</button>
           <button class="qa-btn cs-refresh-btn" id="qa-refresh"><span class="ico">↻</span> Refresh Data</button>
         </div>
       </div>
 
-      <!-- Today's Highlights — rows clickable to show matching articles -->
+      <!-- Latest Highlights — rows clickable to show matching articles -->
       <div class="sidebar-box">
-        <div class="sidebar-title">Today's Highlights</div>
+        <div class="sidebar-title">Latest Highlights</div>
         <div class="sidebar-body">
           <button class="stat-line stat-clickable" data-stat="research"><span class="label">Research articles</span><span class="val" id="stat-research">0</span></button>
           <button class="stat-line stat-clickable" data-stat="discovery"><span class="label">Discoveries</span><span class="val" id="stat-discovery">0</span></button>
@@ -977,7 +942,7 @@
 <!-- ═══════════ FOOTER ═══════════ -->
 <footer class="footer">
   <div class="footer-inner">
-    <div class="footer-tagline">AI-Powered Geospatial Intelligence</div>
+    <div class="footer-tagline">Weekly Geospatial Brief · <a href="https://www.instagram.com/spatialdrift.geo" target="_blank" rel="noopener">@spatialdrift.geo</a> · <a href="https://youtube.com/@spatialdrift_8824" target="_blank" rel="noopener">@spatialdrift_8824</a></div>
     <button class="sources-btn" id="sources-btn">📚 Sources</button>
   </div>
 </footer>
@@ -990,7 +955,7 @@
       <button class="modal-close" id="sources-close">×</button>
     </div>
     <div class="sources-body">
-      <p class="sources-intro">SPATIAL DRIFT aggregates news from 113+ authoritative sources across 9 geospatial domains. Coverage spans peer-reviewed journals, space agencies, geological surveys, climate organizations, industry publications, and mainstream news.</p>
+      <p class="sources-intro">SPATIAL DRIFT is a weekly brief aggregated from curated publisher RSS feeds across geospatial domains. Coverage spans space agencies, geological surveys, climate organisations, industry publications, and mainstream science news. Every story links to its original source.</p>
       <div class="sources-grid" id="sources-grid"></div>
     </div>
   </div>
@@ -1005,13 +970,13 @@
     </div>
     <div class="modal-source" id="studio-source">Select an article first.</div>
     <div class="modal-tabs">
-      <button class="modal-tab active" data-type="brief">① Overview</button>
-      <button class="modal-tab" data-type="linkedin">② LinkedIn Post</button>
-      <button class="modal-tab" data-type="blog">③ Blog Post</button>
+      <button class="modal-tab active" data-type="instagram">① Instagram</button>
+      <button class="modal-tab" data-type="youtube">② YouTube Shorts</button>
+      <button class="modal-tab" data-type="whatsapp">③ WhatsApp</button>
     </div>
     <div class="modal-content" id="studio-content"></div>
     <div class="modal-footer">
-      <button class="modal-btn alt" id="studio-regen">↻ Regenerate</button>
+      <button class="modal-btn alt" id="studio-regen">↻ Rebuild Template</button>
       <button class="modal-btn" id="studio-copy">⎘ Copy to Clipboard</button>
     </div>
   </div>
@@ -1054,37 +1019,6 @@
   </div>
 </div>
 
-<!-- ═══════════ API KEY MODAL ═══════════ -->
-<div class="modal-overlay" id="key-overlay">
-  <div class="modal" style="max-width:520px;">
-    <div class="modal-header">
-      <span class="modal-title">🔑 Anthropic API Key</span>
-      <button class="modal-close" id="key-close">×</button>
-    </div>
-    <div class="key-modal-body">
-      <p>Enter your Anthropic API key to generate content. It is held only in
-      this browser session — <strong>never saved to the website's code or
-      repository</strong>, so it can't be auto-revoked.</p>
-
-      <div class="key-status" id="key-status"></div>
-
-      <label class="key-label" for="key-input">API Key</label>
-      <div class="key-input-row">
-        <input type="password" id="key-input" placeholder="sk-ant-api03-..." autocomplete="off" spellcheck="false" />
-        <button type="button" class="key-eye" id="key-eye" title="Show / hide">👁</button>
-      </div>
-
-      <button class="modal-btn" id="key-save" style="width:100%; margin-top:6px;">Save Key for This Session</button>
-
-      <div class="key-hints">
-        <p>• Get a key at <a href="https://console.anthropic.com" target="_blank" rel="noopener">console.anthropic.com → API Keys</a></p>
-        <p>• Set a spend cap under <strong>Limits</strong> as a safety net</p>
-        <p>• You'll re-enter it next time you open the site (sessions don't persist)</p>
-      </div>
-    </div>
-  </div>
-</div>
-
 <script>
 /* ═══════════════════════════════════════════════════
    THEME — system aware with manual override
@@ -1120,18 +1054,12 @@ const state = {
   filterText: "",
   activeLang: "all",   // language filter: "all" | "en" | "in" | "fr" | "de" | "es" | "pt"
   selectedArticle: null,
-  outputType: "brief",
+  outputType: "instagram",
   generated: "",
   generating: false,
   pickerFilter: "",
   // Last 5 articles the user clicked through to source. Persists across sessions.
   recentReads: JSON.parse(localStorage.getItem("sd_recent_reads") || "[]"),
-  // API key is NEVER hardcoded here — a key in a public file gets
-  // auto-revoked by Anthropic's scanners within minutes.
-  // It is entered once per browser session via the key modal,
-  // held only in memory + sessionStorage (cleared when tab closes),
-  // and never committed to the repo.
-  apiKey: sessionStorage.getItem("sd_api_key") || "",
 };
 
 /* ═══════════════════════════════════════════════════
@@ -1161,109 +1089,36 @@ function addToRecent(article) {
 }
 
 /* ═══════════════════════════════════════════════════
-   CONTENT GENERATION PROMPTS
-   Built on the NotebookLM-style briefing template:
-   - "brief"    → Part 1: Source Briefing / Overview
-   - "linkedin" → Part 2: High-Engagement LinkedIn Post
-   - "blog"     → Part 3: Engaging Blog Content Blueprint
+   FREE SHARE TEMPLATES (no API key, no paid service)
+   Built locally in the browser from the article fields.
 ═══════════════════════════════════════════════════ */
-const PROMPTS = {
-  /* ── PART 1: SOURCE BRIEFING / OVERVIEW ── */
-  brief: `You are an intelligence analyst for SPATIAL DRIFT. Produce a NotebookLM-style Source Briefing for the geospatial article below. Extract the raw intelligence and core architecture before any writing happens.
-
-Output in this EXACT structure (plain text, use the headers shown):
-
-SOURCE BRIEFING
-Source: [publication name + article title]
-
-THE ONE-SENTENCE THROUGH-LINE
-[If this entire article were boiled down to a single argument or thesis, what is it?]
-
-CORE CONCEPTUAL PILLARS
-Pillar 1: [Name the concept] — [2-sentence breakdown of why it matters]
-Pillar 2: [Name the concept] — [2-sentence breakdown of why it matters]
-Pillar 3: [Name the concept] — [2-sentence breakdown of why it matters]
-
-HIGH-SIGNAL FRAMEWORKS & DATA
-[List specific statistics, named frameworks, or unique terminology. If the summary lacks hard numbers, note the key qualitative claims instead.]
-
-VISUAL EXTRACTION CHECKLIST
-- Feature image idea: [describe an image that would work as the blog post feature image]
-- Mid-content visual idea: [describe a chart/diagram that would anchor the middle of a blog post]
-
-WHY THIS MATTERS FOR GEOSPATIAL PROFESSIONALS
-[2-3 sentences on the practical significance for someone working in geospatial sciences]
-
-Return ONLY the briefing in the structure above. No preamble.`,
-
-  /* ── PART 2: HIGH-ENGAGEMENT LINKEDIN POST ── */
-  linkedin: `You are a LinkedIn ghostwriter for a senior geospatial scientist building thought leadership. Write a high-engagement LinkedIn post based on the article below, following this proven layout that bypasses generic "I read an article today" openings.
-
-STRUCTURE (follow precisely, but write it as a flowing post — do not print the bracketed labels):
-
-[Pattern-Interrupt Hook]
-Open with ONE of these two styles, whichever fits the article better:
-- The Contrarian: "Most people look at [topic] completely backward. They think it's about [common misconception]..."
-- The Direct Value: "[Author/Source]'s latest breakdown on [topic] completely changed how I think about [specific element]..."
-
-[Contextual Setup]
-Introduce the core shift — name the key concept from the article and explain it in one punchy sentence.
-
-[Personal Layer / The "So What?"]
-Add a senior practitioner's take — a raw thought, an agreement, or a respectful disagreement. Why does this matter in the trenches of geospatial work?
-
-[Actionable Breakdown]
-"If you want to operationalize this today, focus on these 3 shifts:"
-1. Stop doing [X]
-2. Start tracking [Y]
-3. Optimize for [Z]
-
-[Conversation Starter / CTA]
-End with a question that invites debate. Then a final line: "(Full breakdown linked in the comments below 👇)"
-
-RULES:
-- 200-260 words total
-- 2-4 strategic emojis, placed naturally (not one per line)
-- 5-7 relevant hashtags on a new line at the very end
-- Tone: confident expert, forward-thinking, accessible
-- Do NOT print the bracketed section labels — weave them into natural prose
-
-Return ONLY the post text.`,
-
-  /* ── PART 3: ENGAGING BLOG CONTENT BLUEPRINT ── */
-  blog: `You are a technical science writer for SPATIAL DRIFT. Write a highly engaging long-form blog post based on the article below, following this readability-engineered blueprint.
-
-Use markdown. Follow this EXACT structure:
-
-# [Working Title: Your Twist + Core Concept — A New Framework for Geospatial Professionals]
-
-## 1. The Hook & The Current Paradigm Shift
-Validate a problem the reader faces right now. Address the traditional way of handling this issue, then introduce the article's core concept as the modern antidote. (2 paragraphs)
-
-> **[FEATURE IMAGE PLACEHOLDER]** — Caption: A visual look at how [concept] is reshaping [industry context] (Source: [publication name]).
-
-## 2. Deep Dive: Breaking Down [Core Pillar 1]
-Explain the first major takeaway. Blend the source's findings with real-world practitioner observations. Use **bold** for scannability. (2-3 paragraphs)
-
-**Key insight from the source:** "[paraphrase an impactful claim or data point from the article]"
-
-## 3. The Reality Check: [Core Pillar 2 / The Hard Truth]
-Provide the nuance most surface-level articles skip. Discuss why implementing this concept is genuinely difficult and what roadblocks to watch for. (2 paragraphs)
-
-> **[MID-CONTENT VISUAL PLACEHOLDER]** — Caption: The structural breakdown of [pillar 2] as outlined by [publication name].
-
-## 4. Your Execution Playbook
-Give the reader a tactical, immediate step-by-step application plan. Format as a bulleted checklist of exactly how a geospatial professional would use this knowledge.
-
-## 5. Summary & Ecosystem Discussion
-Summarize the macro-impact of this shift. Close with an open-ended question inviting readers to share their workflows and challenges in the comments.
-
-RULES:
-- 600-750 words total
-- Authoritative but readable — write for a working geospatial professional
-- Keep the two image placeholder blocks exactly as shown so the user knows where to drop extracted visuals
-
-Return ONLY the blog content.`,
+function whyItMatters(a) {
+  if (a && a.significance && a.significance.trim()) return a.significance.trim();
+  const dom = ((a && a._domain) || "").toLowerCase();
+  if (dom.includes("india")) return "Why it matters: direct relevance for India — its coasts, cities, farms and infrastructure.";
+  if (dom.includes("ocean")) return "Why it matters: ocean change shapes coasts, fisheries, weather and coastal risk.";
+  if (dom.includes("climat")) return "Why it matters: it helps us read a changing climate and plan for its impacts.";
+  if (dom.includes("remote") || dom.includes("gis")) return "Why it matters: better maps and satellite data mean better decisions on the ground.";
+  if (dom.includes("space")) return "Why it matters: space systems quietly power navigation, timing and Earth observation.";
+  if (dom.includes("disaster")) return "Why it matters: early, map-based warning saves lives and reduces damage.";
+  if (dom.includes("cryosphere")) return "Why it matters: ice loss affects sea level, rivers and water security.";
+  if (dom.includes("volcan") || dom.includes("tectonic")) return "Why it matters: understanding Earth's hazards helps communities prepare.";
+  return "Why it matters: Earth science, explained simply — so the map makes sense.";
+}
+function hashtagsFor(a) {
+  const base = ["#SpatialDrift", "#EarthScience", "#Geospatial", "#ScienceExplained"];
+  const dom = ((a && a._domain) || "").toLowerCase();
+  if (dom.includes("india")) base.push("#India", "#ISRO");
+  if (dom.includes("ocean")) base.push("#OceanScience", "#CoastalScience");
+  if (dom.includes("climat")) base.push("#ClimateScience");
+  if (dom.includes("remote") || dom.includes("gis")) base.push("#RemoteSensing", "#GIS");
+  if (dom.includes("space")) base.push("#SpaceTech", "#Satellite");
+  return [...new Set(base)].join(" ");
+}
+const TEMPLATES = {
+  instagram: (a) => `${a.title} 🛰️\n\n${a.summary || ""}\n\n${whyItMatters(a)}\n\nSource: ${a.source || "Original publisher"}${a.url ? "\n" + a.url : ""}\n\nWhat do you think? Comment below 👇\nFollow @spatialdrift.geo for Earth science, explained simply.\n\n${hashtagsFor(a)}`,
+  youtube: (a) => `TITLE:\n${a.title} | Spatial Drift\n\nHOOK (first 2 seconds):\n${a.title}\n\nSCRIPT OUTLINE (50–60s):\n1. Hook: ${a.title}\n2. What happened: ${a.summary || ""}\n3. The science, simply: ${whyItMatters(a)}\n4. Close: Follow Spatial Drift for Earth science, explained simply.\n\nDESCRIPTION:\n${a.summary || ""}\nSource: ${a.source || "Original publisher"}${a.url ? "\n" + a.url : ""}\nInstagram: @spatialdrift.geo\n\n${hashtagsFor(a)} #Shorts`,
+  whatsapp: (a) => `🌍 *Spatial Drift — Weekly Geospatial Brief*\n\n*${a.title}*\n${a.summary || ""}\n\n${whyItMatters(a)}\n\nSource: ${a.source || "Original publisher"}${a.url ? "\n" + a.url : ""}\n\nFollow: instagram.com/spatialdrift.geo · youtube.com/@spatialdrift_8824`,
 };
 
 /* ═══════════════════════════════════════════════════
@@ -1431,7 +1286,7 @@ function renderFeed() {
         <p class="featured-summary">${esc(featured.summary || '')}</p>
         <div class="featured-meta">
           <span><strong style="color:var(--accent)">${esc(featured.source || 'Unknown')}</strong></span>
-          ${featured.significance ? `<span style="color:var(--accent-3); font-style:italic;">${esc(featured.significance)}</span>` : ''}
+          <span style="color:var(--accent-3); font-style:italic;">${esc(whyItMatters(featured))}</span>
           ${featHasUrl ? `<a href="${escAttr(featured.url)}" target="_blank" rel="noopener" data-recent="${escAttr(featured.title)}" style="margin-left:auto;">Open source →</a>` : ''}
         </div>
       </div>
@@ -1465,7 +1320,7 @@ function renderFeed() {
             <span class="article-tag">${esc(dom.label)}</span>
             <h3 class="article-title">${esc(a.title)}</h3>
             <p class="article-summary">${esc(a.summary || '')}</p>
-            ${a.significance ? `<div class="article-sig">⟶ ${esc(a.significance)}</div>` : ''}
+            <div class="article-sig">⟶ ${esc(whyItMatters({...a, _domain: dom.label}))}</div>
             <div class="article-meta">
               <span class="src">${esc(a.source || 'Unknown')}</span>
               <span class="pipe">|</span>
@@ -1599,64 +1454,13 @@ document.getElementById('studio-copy').onclick = () => {
   setTimeout(() => btn.textContent = '⎘ Copy to Clipboard', 1800);
 };
 
-async function generateContent() {
+function generateContent() {
   const a = state.selectedArticle;
   if (!a) return;
-
-  // No key yet — open the key modal and stop. Generation resumes
-  // automatically after the user saves a key.
-  if (!state.apiKey) {
-    openKeyModal();
-    return;
-  }
-
-  state.generating = true;
+  const make = TEMPLATES[state.outputType] || TEMPLATES.instagram;
+  state.generated = make(a);
+  state.generating = false;
   renderStudioContent();
-
-  // Blog blueprint needs more room than the overview or LinkedIn post
-  const maxTokens = state.outputType === 'blog' ? 2400 : 1500;
-
-  try {
-    const resp = await fetch('https://api.anthropic.com/v1/messages', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'x-api-key': state.apiKey,
-        'anthropic-version': '2023-06-01',
-        'anthropic-dangerous-direct-browser-access': 'true',
-      },
-      body: JSON.stringify({
-        model: 'claude-sonnet-4-6',
-        max_tokens: maxTokens,
-        system: PROMPTS[state.outputType],
-        messages: [{
-          role: 'user',
-          content: `Article details:\nTitle: ${a.title}\nSummary: ${a.summary}\nSource: ${a.source}\nDomain: ${a._domain}\nSignificance: ${a.significance || ''}\nURL: ${a.url || 'N/A'}`
-        }],
-      }),
-    });
-    const data = await resp.json();
-    if (data.error) {
-      // 401 → key bad/revoked. Clear it so the user is re-prompted.
-      if (/401|authentication|invalid x-api-key|credentials/i.test(data.error.message || '')) {
-        state.apiKey = "";
-        sessionStorage.removeItem("sd_api_key");
-        state.generated = "Your API key was rejected (invalid or revoked).\n\nClick the key icon to enter a fresh one. Tip: keys exposed publicly get auto-revoked — keep this key only here in your browser, never in the repo.";
-        state.generating = false;
-        renderStudioContent();
-        openKeyModal();
-        return;
-      }
-      throw new Error(data.error.message || 'API error');
-    }
-    const textBlock = data.content?.find(b => b.type === 'text');
-    state.generated = textBlock?.text || 'No content generated.';
-  } catch (e) {
-    state.generated = `Error: ${e.message}\n\nCheck your API key and credit balance at console.anthropic.com.`;
-  } finally {
-    state.generating = false;
-    renderStudioContent();
-  }
 }
 
 function renderStudioContent() {
@@ -1665,84 +1469,12 @@ function renderStudioContent() {
     c.innerHTML = `
       <div class="loading-state">
         <div class="spinner"></div>
-        <span class="loading-text">Composing...</span>
+        <span class="loading-text">Building template...</span>
       </div>`;
   } else {
     c.innerHTML = `<pre>${esc(state.generated)}</pre>`;
   }
 }
-
-/* ═══════════════════════════════════════════════════
-   API KEY MODAL
-═══════════════════════════════════════════════════ */
-function maskKey(k) {
-  if (!k || k.length < 16) return "";
-  return k.slice(0, 12) + "…" + k.slice(-4);
-}
-
-function refreshKeyStatus() {
-  const status = document.getElementById('key-status');
-  const input = document.getElementById('key-input');
-  if (state.apiKey) {
-    status.className = 'key-status has-key';
-    status.textContent = '✓ Key active this session: ' + maskKey(state.apiKey);
-    input.value = '';
-    input.placeholder = 'Enter a new key to replace it…';
-  } else {
-    status.className = 'key-status';
-    status.textContent = '';
-    input.value = '';
-    input.placeholder = 'sk-ant-api03-...';
-  }
-}
-
-function openKeyModal() {
-  refreshKeyStatus();
-  document.getElementById('key-overlay').classList.add('show');
-  setTimeout(() => document.getElementById('key-input').focus(), 100);
-}
-function closeKeyModal() {
-  document.getElementById('key-overlay').classList.remove('show');
-}
-
-document.getElementById('qa-key').onclick = openKeyModal;
-document.getElementById('key-close').onclick = closeKeyModal;
-document.getElementById('key-overlay').onclick = (e) => {
-  if (e.target.id === 'key-overlay') closeKeyModal();
-};
-
-// Show / hide the key text
-document.getElementById('key-eye').onclick = () => {
-  const input = document.getElementById('key-input');
-  input.type = input.type === 'password' ? 'text' : 'password';
-};
-
-// Save the key for this session
-document.getElementById('key-save').onclick = () => {
-  const v = document.getElementById('key-input').value.trim();
-  if (!v) {
-    // Empty save just closes if a key already exists
-    if (state.apiKey) { closeKeyModal(); }
-    else { alert('Please enter your Anthropic API key.'); }
-    return;
-  }
-  if (!v.startsWith('sk-ant-')) {
-    alert('That does not look like an Anthropic key. It should start with "sk-ant-".');
-    return;
-  }
-  state.apiKey = v;
-  sessionStorage.setItem('sd_api_key', v);
-  closeKeyModal();
-  // If an article is selected and waiting, resume generation automatically
-  if (state.selectedArticle && document.getElementById('studio-overlay').classList.contains('show')) {
-    generateContent();
-  }
-};
-
-// Enter key in the input = save
-document.getElementById('key-input').addEventListener('keydown', (e) => {
-  if (e.key === 'Enter') document.getElementById('key-save').click();
-});
 
 /* ═══════════════════════════════════════════════════
    SIDEBAR ACTIONS
@@ -1764,9 +1496,9 @@ function openPicker(outputType) {
   state.outputType = outputType;
   state.pickerFilter = "";
   const titles = {
-    brief:    "① Pick an article for Overview Briefing",
-    linkedin: "② Pick an article for LinkedIn Post",
-    blog:     "③ Pick an article for Blog Post",
+    instagram: "① Pick an article for Instagram Caption",
+    youtube:   "② Pick an article for YouTube Shorts",
+    whatsapp:  "③ Pick an article for WhatsApp Share",
   };
   document.getElementById('picker-title').textContent = titles[outputType] || "Pick an article";
   document.getElementById('picker-search').value = "";

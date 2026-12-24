@@ -1,0 +1,653 @@
+{
+  "generated_at_ist": "2026-12-24 16:32:04 IST",
+  "generated_at_utc": "2026-12-24T11:02:23.370916+00:00",
+  "generated_iso": "2026-12-24T16:32:04.818746+05:30",
+  "display_date": "Thursday, 24 December 2026",
+  "display_time": "04:32 PM IST",
+  "stats": {
+    "total_articles": 61,
+    "domains_total": 11,
+    "domains_with_news": 10,
+    "unique_sources": 21,
+    "elapsed": "18s"
+  },
+  "source_summary": {
+    "Phys.org Earth": 9,
+    "Nature": 6,
+    "Eos (AGU)": 10,
+    "Carbon Brief": 2,
+    "ScienceDaily Earth & Climate": 6,
+    "Woods Hole (WHOI)": 2,
+    "USGS Earthquakes M4.5+": 2,
+    "Nature Geoscience": 1,
+    "The Watchers": 2,
+    "Smithsonian GVP Weekly Volcanic Activity": 1,
+    "MINING.COM": 2,
+    "Spaceflight Now": 2,
+    "Phys.org Space": 2,
+    "NASA JPL": 2,
+    "ScienceDaily Space": 2,
+    "The Cryosphere (Copernicus)": 2,
+    "ReliefWeb": 2,
+    "GDACS": 1,
+    "Copernicus Emergency Management Service": 1,
+    "The Hindu Sci-Tech": 2,
+    "Mongabay": 2
+  },
+  "domains": [
+    {
+      "label": "🛰️ Remote Sensing & GIS",
+      "count": 0,
+      "articles": []
+    },
+    {
+      "label": "🌡️ Climatology & Atmospheric Science",
+      "count": 8,
+      "articles": [
+        {
+          "title": "Rock added to farm fields can remove CO₂ from atmosphere without becoming a source",
+          "summary": "One way to remove carbon dioxide (CO2), the primary greenhouse gas emitted from human activities, from the atmosphere comes from an unusual source: farmers growing crops. Using a practice called enhanced rock weathering, farmers can balance soil acidity and replenish soil nutrients by spreading crushed limestone or silicate rocks like basalt on fields. The rocks consume atmospheric CO2 as they break down.",
+          "source": "Phys.org Earth",
+          "date": "24 December 2026",
+          "url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Cooling locks CO₂ already captured by amines into ice-like crystals",
+          "summary": "Researchers in Japan have discovered that carbon dioxide (CO2) already captured by amines can be retained in ice-like cage crystals known as clathrate hydrates simply by adding tetrahydrofuran (THF) and cooling the solution. The resulting hydrates incorporate both the amines and their CO2-bound chemical species (such as carbamates), and several of the crystals exhibited a distinct blue color. The finding points to a…",
+          "source": "Phys.org Earth",
+          "date": "24 December 2026",
+          "url": "https://phys.org/news/2026-12-cooling-captured-amines-ice-crystals.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Climate change is causing more clouds to form at night — amplifying global warming",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04180-y A trend of more high-altitude clouds at night in the tropics could represent a new climate warming feedback mechanism.",
+          "source": "Nature",
+          "date": "23 December 2026",
+          "url": "https://www.nature.com/articles/d41586-026-04180-y",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Structure of active methyl-CoM reductase, Earth’s main methane producer",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11442-2 Structural studies of Ni(I)-methyl-coenzyme M reductase reveal water-mediated cofactor rearrangements that trigger protein-wide conformational changes and C-H bond formation and cleavage, providing insight into molecular mechanisms of methanogenesis.",
+          "source": "Nature",
+          "date": "23 December 2026",
+          "url": "https://www.nature.com/articles/s41586-026-11442-2",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Ancient Mountain Growth Spurts May Have Sparked Complex Life",
+          "summary": "A new study shows that two surges in mountain growth on Earth, including the period in which these mountains of Norway’s Western Gneiss Region formed, coincided with major rises in atmospheric oxygen. Credit: Matthijs Smit",
+          "source": "Eos (AGU)",
+          "date": "22 December 2026",
+          "url": "https://eos.org/articles/ancient-mountain-growth-spurts-may-have-sparked-complex-life",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
+          "summary": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035. The… The post What the Democratic Republic of the Congo’s 2035 climate pledge means for forests appeared first on Carbon Brief .",
+          "source": "Carbon Brief",
+          "date": "18 December 2026",
+          "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’",
+          "summary": "The UK has fallen nearly £170m short of a funding pledge to protect forests in developing countries, according to data… The post Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’ appeared first on Carbon Brief .",
+          "source": "Carbon Brief",
+          "date": "18 December 2026",
+          "url": "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "In Some Regions, El Niño Is Dramatically Driving Up Dengue Cases",
+          "summary": "The mosquito-borne illness dengue is growing more common in some regions as El Niño persists. Credit: coniferconifer, Flickr , CC BY 2.0",
+          "source": "Eos (AGU)",
+          "date": "16 December 2026",
+          "url": "https://eos.org/research-and-developments/in-some-regions-el-nino-is-dramatically-driving-up-dengue-cases",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🌊 Oceanography & Marine Science",
+      "count": 8,
+      "articles": [
+        {
+          "title": "Trawling has complex consequences for the carbon cycle",
+          "summary": "Fishing nets disturb more than just sea life when they're dragged across the ocean floor. They also stir up marine sediment, which contains one of the largest pools of organic carbon on Earth. But whether this disturbance causes a trawled patch of ocean to release more carbon into the atmosphere than it would have without trawling depends on the context, shows a new study by Tiwari and team published in Earth's…",
+          "source": "Phys.org Earth",
+          "date": "23 December 2026",
+          "url": "https://phys.org/news/2026-12-trawling-complex-consequences-carbon.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Microplastics transfer from sea turtles to their eggs, scientists find",
+          "summary": "In a worrying first, the Manchester researchers, in collaboration with scientists in Panama, have found that mother turtles are passing tiny pieces of plastic directly into their eggs, potentially threatening the next generation. The discovery, published in the journal Marine Pollution Bulletin, raises fresh concerns about the devastating impact of plastic pollution on marine wildlife.",
+          "source": "Phys.org Earth",
+          "date": "23 December 2026",
+          "url": "https://phys.org/news/2026-12-microplastics-sea-turtles-eggs-scientists.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
+          "summary": "Ancient forests swallowed by rising seas thousands of years ago have become extraordinary underwater ecosystems that rival coral reefs in fish biodiversity. These hidden peat reefs may also harbor significant reserves of ancient carbon and provide critical refuges for marine life as coral reefs decline.",
+          "source": "ScienceDaily Earth & Climate",
+          "date": "22 December 2026",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Speed limits protect whales but cost money. Should the feds get rid of them?",
+          "summary": "",
+          "source": "Woods Hole (WHOI)",
+          "date": "18 December 2026",
+          "url": "https://www.whoi.edu/press-room/whoi-in-the-news/speed-limits-protect-whales-but-cost-money-should-the-feds-get-rid-of-them/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Preparing for the next winter storm",
+          "summary": "",
+          "source": "Woods Hole (WHOI)",
+          "date": "18 December 2026",
+          "url": "https://www.whoi.edu/press-room/whoi-in-the-news/preparing-for-the-next-winter-storm/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Soft-Bodied Zooplankton Are Prime Players in Carbon Flux",
+          "summary": "Salpa fusiformis , a gelatinous zooplankton species involved in marine carbon cycling, is among the organisms investigated in this study. Credit: Fabien Lombard , Bay of Villefranche-sur-Mer, France",
+          "source": "Eos (AGU)",
+          "date": "17 December 2026",
+          "url": "https://eos.org/research-spotlights/soft-bodied-zooplankton-are-prime-players-in-carbon-flux",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
+          "summary": "Offshore wind farms are quietly reshaping the North Sea, redistributing up to 1.5 million tons of mud and its associated carbon every year. Scientists warn that these changes could have increasingly significant consequences for marine ecosystems, coastal stability, and the ocean’s ability to store carbon as wind energy expands.",
+          "source": "ScienceDaily Earth & Climate",
+          "date": "17 December 2026",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
+          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04072-1 Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea.",
+          "source": "Nature",
+          "date": "17 December 2026",
+          "url": "https://www.nature.com/articles/d41586-026-04072-1",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🏔️ Plate Tectonics & Seismology",
+      "count": 8,
+      "articles": [
+        {
+          "title": "M 4.8 - 15 km NNE of Netrakona, Bangladesh",
+          "summary": "DYFI? - IV Time 2026-12-24 05:23:15 UTC 2026-12-24 05:23:15 UTC at epicenter Location 25.011°N 90.779°E Depth 10.00 km (6.21 mi)",
+          "source": "USGS Earthquakes M4.5+",
+          "date": "24 December 2026",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89s",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "M 4.5 - 83 km ENE of Puerto Ocopa, Peru",
+          "summary": "Time 2026-12-24 07:40:46 UTC 2026-12-24 07:40:46 UTC at epicenter Location 10.740°S 73.664°W Depth 121.27 km (75.35 mi)",
+          "source": "USGS Earthquakes M4.5+",
+          "date": "24 December 2026",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ac",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Slow Earthquakes Are Reshaping How We Pinpoint Where “The Big Ones” Will Happen",
+          "summary": "Researchers on the Pacific coasts of Costa Rica, Mexico and Chile—regions located within the Ring of Fire, where 90 percent of the planet’s seismic activity occurs—are seeking to understand how slow earthquakes sometimes trigger major earthquakes. Credit: Knowable Magazine",
+          "source": "Eos (AGU)",
+          "date": "23 December 2026",
+          "url": "https://eos.org/articles/slow-earthquakes-are-reshaping-how-we-pinpoint-where-the-big-ones-will-happen",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04096-7 Highly challenging experiments have revealed the structure of an active methane-producing enzyme — and provide a blueprint for studying oxygen-sensitive proteins.",
+          "source": "Nature",
+          "date": "23 December 2026",
+          "url": "https://www.nature.com/articles/d41586-026-04096-7",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
+          "summary": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation of the Gulf of California by 30 to 80 million years.",
+          "source": "ScienceDaily Earth & Climate",
+          "date": "19 December 2026",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Coastal Erosion Could Drastically Increase After Cascadia Quake",
+          "summary": "The Cascadia Subduction Zone affects where land meets sea, such as at Oregon’s Ecola State Park, seen here. Credit: Cacophony, Wikimedia Commons , CC BY-SA 3.0",
+          "source": "Eos (AGU)",
+          "date": "18 December 2026",
+          "url": "https://eos.org/articles/coastal-erosion-could-drastically-increase-after-cascadia-quake",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "This Moon rock could be long-sought piece of lunar mantle",
+          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04158-w The rock, observed by a Japanese lander, could help scientists to determine how the Moon formed.",
+          "source": "Nature",
+          "date": "17 December 2026",
+          "url": "https://www.nature.com/articles/d41586-026-04158-w",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Larger locked regions on subduction megathrusts implied by erosion of fault patches",
+          "summary": "Nature Geoscience, Published online: 17 December 2026; doi:10.1038/s41561-026-02150-7 The size of frictionally locked patches on megathrusts may have been systematically underestimated, according to an application of an inversion approach that allows shrinkage of these patches to geodetic data from three subduction zones.",
+          "source": "Nature Geoscience",
+          "date": "17 December 2026",
+          "url": "https://www.nature.com/articles/s41561-026-02150-7",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🌋 Volcanology",
+      "count": 8,
+      "articles": [
+        {
+          "title": "Camp dels Ninots reveals how European ecosystems changed during a period of global warming 4.5 million years ago",
+          "summary": "Approximately 4.5 million years ago, Earth was experiencing a period of global warming during which temperatures were higher than they are today, polar ice caps were smaller and ecosystems were undergoing major transformations. At that time, in what is now the municipality of Caldes de Malavella (la Selva, Catalonia, Spain), a lake formed within a volcanic crater was surrounded by humid woodland inhabited by tapirs,…",
+          "source": "Phys.org Earth",
+          "date": "24 December 2026",
+          "url": "https://phys.org/news/2026-12-dels-ninots-reveals-european-ecosystems.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Tracing how vanished oceans left their mark in Earth's mantle",
+          "summary": "Ancient oceans may have left a lasting mark deep within Earth, shaping both magma production and mineral deposits. In a new review, Professor Wan Bo and colleagues at the Institute of Geology and Geophysics of the Chinese Academy of Sciences (IGGCAS) trace this connection through the now-vanished Tethys oceans.",
+          "source": "Phys.org Earth",
+          "date": "23 December 2026",
+          "url": "https://phys.org/news/2026-12-oceans-left-earth-mantle.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Los sismos lentos están cambiando la forma en que determinamos dónde ocurrirá un gran terremoto",
+          "summary": "Investigadores en las costas del Pacífico de Costa Rica, México y Chile—regiones enclavadas en el Cinturón de Fuego, donde ocurre el 90 % de la actividad sísmica del planeta—buscan entender cómo a veces los sismos lentos disparan grandes terremotos. Crédito: Knowable Magazine",
+          "source": "Eos (AGU)",
+          "date": "23 December 2026",
+          "url": "https://eos.org/articles/slow-earthquakes-are-reshaping-how-we-pinpoint-where-the-big-ones-will-happen-spanish",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "WMO forecasts January peak for El Niño, with very strong conditions through March",
+          "summary": "The World Meteorological Organization (WMO) expects El Niño to reach peak intensity around January 2027 before gradually weakening. Its influence on global temperatures and rainfall patterns is expected to continue well into 2027, prolonging flood and drought risks across several continents. Source",
+          "source": "The Watchers",
+          "date": "23 December 2026",
+          "url": "https://watchers.news/2026/12/22/wmo-forecasts-january-peak-for-el-nino-with-very-strong-conditions-through-march/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Ahyi (United States) - Report for 17 December-23 December 2026 - Continuing Eruptive Activity",
+          "summary": "The US Geological Survey reported that a submarine plume of discolored water, 2.9 km long, was visible over Ahyi Seamount in a 16 December satellite image. No signals were detected in data from underwater pressure sensors near Wake Island (about 2,270 km E of Ahyi). The report noted that the summit had grown over the course of previous eruptions to 55 m below sea level. The Aviation Color Code remained at Yellow…",
+          "source": "Smithsonian GVP Weekly Volcanic Activity",
+          "date": "22 December 2026",
+          "url": "https://volcano.si.edu/reports_weekly.cfm",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Over 427 000 customers without power in Washington as winter storm hits Puget Sound, USA",
+          "summary": "Heavy snow and strong winds disrupted electricity supplies across western Washington on December 20, 2026, with King County accounting for more than half of the 427 793 customers without power statewide.Seattle–Tacoma International Airport matched its December 20 snowfall record with 7.6 cm (3 inches) of snow in 2026. Source",
+          "source": "The Watchers",
+          "date": "21 December 2026",
+          "url": "https://watchers.news/2026/12/21/over-427-000-customers-without-power-in-washington-as-winter-storm-hits-puget-sound-usa/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "A single volcanic eruption could plunge Earth into centuries of cold",
+          "summary": "Scientists have discovered that powerful volcanic eruptions likely triggered Earth's mysterious centuries-long cold periods by setting off a cascading series of climate disruptions. The findings reveal how a single eruption could potentially alter ocean currents, expand glaciers, and keep parts of the planet cold for generations.",
+          "source": "ScienceDaily Earth & Climate",
+          "date": "19 December 2026",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Atmospheric Explosions Reveal Venusian Volcanic History",
+          "summary": "This series of images shows the different stages of airburst scar morphology on Venus. Credit: Austin et al., 2026, https://doi.org/10.1029/2026AV002558 , CC BY 4.0",
+          "source": "Eos (AGU)",
+          "date": "16 December 2026",
+          "url": "https://eos.org/research-spotlights/atmospheric-explosions-reveal-venusian-volcanic-history",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "⛏️ Mining & Geology",
+      "count": 2,
+      "articles": [
+        {
+          "title": "Chile orders open-ended halt of Anglo’s Los Bronces mine",
+          "summary": "Regulators gave no restart date as prosecutors question CEO Duncan Wanblad and officials weigh compensation for farmers.",
+          "source": "MINING.COM",
+          "date": "24 December 2026",
+          "url": "https://www.mining.com/chile-orders-open-ended-halt-of-anglos-los-bronces-mine/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "TIMELINE: Los Bronces spill — from power failure to mine shutdown",
+          "summary": "The spills from Los Bronces mine exemplify Murphy's Law: \"Anything that can go wrong, will go wrong.\"",
+          "source": "MINING.COM",
+          "date": "24 December 2026",
+          "url": "https://www.mining.com/los-bronces-spill-from-power-failure-to-mine-shutdown/",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🚀 Space & Geodesy",
+      "count": 8,
+      "articles": [
+        {
+          "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
+          "summary": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating. NASA managers Tuesday ordered a quick-response Christmas Eve spacewalk to begin a complex pump replacement.",
+          "source": "Spaceflight Now",
+          "date": "24 December 2026",
+          "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
+          "summary": "Inspired by the pioneering flights made across the Red Planet's skies by NASA's Ingenuity Mars Helicopter, a mission to send a group of flying drones to the moon's south pole region is moving forward at the agency's Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of phase 1 of Moon Base, humanity's first lunar outpost.",
+          "source": "Phys.org Space",
+          "date": "24 December 2026",
+          "url": "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "NASA's Curiosity Mars rover sets record for longest-operating surface mission",
+          "summary": "On Wednesday, NASA's Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA's Opportunity rover operated on Mars.",
+          "source": "Phys.org Space",
+          "date": "24 December 2026",
+          "url": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+          "summary": "With designs for this vanguard Moon Base mission complete, engineers are conducting field tests and preparing to ‘cut metal.’",
+          "source": "NASA JPL",
+          "date": "23 December 2026",
+          "url": "https://www.jpl.nasa.gov/news/nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+          "summary": "The rover snapped a selfie before surpassing the Opportunity rover’s longevity record.",
+          "source": "NASA JPL",
+          "date": "23 December 2026",
+          "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
+          "summary": "The James Webb Space Telescope has uncovered the most distant Little Red Dot ever discovered, dating back to just 400 to 500 million years after the Big Bang. These mysterious cosmic objects may represent an early stage in the formation of supermassive black holes. The discovery offers a rare glimpse into the infant universe and could help explain how enormous black holes grew so astonishingly quickly.",
+          "source": "ScienceDaily Space",
+          "date": "23 December 2026",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
+          "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both parts of the massive rocket during a single mission.",
+          "source": "Spaceflight Now",
+          "date": "23 December 2026",
+          "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
+          "summary": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics.",
+          "source": "ScienceDaily Space",
+          "date": "23 December 2026",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🧊 Cryosphere & Polar Science",
+      "count": 7,
+      "articles": [
+        {
+          "title": "Satellite images illustrate Arctic river patterns amid melting sea ice",
+          "summary": "When climate scientists forecast the future in the fast-warming Arctic, they often gauge sea ice. Its melting is understood to raise ocean temperatures and contribute to hotter global weather and longer-range Arctic thawing, but changes in the natural landscape around that ice remain largely unknown, according to a research team from the Penn State College of Earth and Mineral Sciences that investigated Arctic…",
+          "source": "Phys.org Earth",
+          "date": "24 December 2026",
+          "url": "https://phys.org/news/2026-12-satellite-images-arctic-river-patterns.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Creating spin-squeezed states of molecules trapped in optical tweezers",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11481-9 Spin-squeezed states are realized in polar CaF molecules trapped in an optical tweezer array, which are useful for metrological tasks and demonstrate good coherent control of tweezer-trapped molecules.",
+          "source": "Nature",
+          "date": "23 December 2026",
+          "url": "https://www.nature.com/articles/s41586-026-11481-9",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Ice dynamics in McMurdo Sound, Antarctica, based on precise synthetic aperture radar interferometry analysis",
+          "summary": "Ice dynamics in McMurdo Sound, Antarctica, based on precise synthetic aperture radar interferometry analysis Kallie Bohn, Wolfgang Rack, Daniel Price, Mathieu Sellier, and Rodrigo Gomez-Fell The Cryosphere, 20, 7779–7795, https://doi.org/10.5194/tc-20-7779-2026, 2026 Taking advantage of co-incident high resolution radar satellite images, advanced image processing, and ground measured velocity data, we calculate the…",
+          "source": "The Cryosphere (Copernicus)",
+          "date": "22 December 2026",
+          "url": "https://doi.org/10.5194/tc-20-7779-2026",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "A 10 ka ice core from Tödi (Switzerland) reveals recent surface loss and refined insight into Holocene ice persistence in the Alps",
+          "summary": "A 10 ka ice core from Tödi (Switzerland) reveals recent surface loss and refined insight into Holocene ice persistence in the Alps Michelle M. Worek, David Wachs, Anja Eichler, Matthias Huss, Raphael Moser, Sabina Brütsch, Sönke Szidat, Margit Schwikowski, and Theo M. Jenk The Cryosphere, 20, 7797–7812, https://doi.org/10.5194/tc-20-7797-2026, 2026 The Glarner Tödi summit glacier is a small, wind-exposed, cold-based…",
+          "source": "The Cryosphere (Copernicus)",
+          "date": "22 December 2026",
+          "url": "https://doi.org/10.5194/tc-20-7797-2026",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "The Salty Depths of Ice Shelves May Creep a Bit Faster Than We Thought",
+          "summary": "The Amery Ice Shelf, like other ice shelves, is flowing into the sea. In this image from 2012, the flow of upwelling water is visible as blue-green tendrils. Credit: NASA Earth Observatory image created by Jesse Allen and Robert Simmon, using EO-1 ALI data provided courtesy of the NASA EO-1 team/Flickr , CC BY 2.0",
+          "source": "Eos (AGU)",
+          "date": "21 December 2026",
+          "url": "https://eos.org/research-spotlights/the-salty-depths-of-ice-shelves-may-creep-a-bit-faster-than-we-thought",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+          "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
+          "source": "ScienceDaily Earth & Climate",
+          "date": "21 December 2026",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+          "summary": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discovery suggests that sustained warming could have profound consequences for the future of Greenland’s ice sheet.",
+          "source": "ScienceDaily Earth & Climate",
+          "date": "20 December 2026",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🆘 Disaster & Hazard Monitoring",
+      "count": 8,
+      "articles": [
+        {
+          "title": "Central African Republic: Cash and Voucher Assistance (CVA) - 1 January - 30 September 2026",
+          "summary": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. CONTEXT Between January and September 2026, 21 partners provided cash and voucher assistance (CVA) to approximately 542,000 people across 47 subprefectures of the Central African Republic, transferring US$12.4 million. This represents 41.7 per cent of the 1.3 million people targeted…",
+          "source": "ReliefWeb",
+          "date": "24 December 2026",
+          "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-cash-and-voucher-assistance-cva-1-january-30-september-2026",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "CAR: République Centrafricaine: Assistance en espèces et bons d’achat (CVA): 1er janvier - 30 septembre 2026",
+          "summary": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. CONTEXTE De janvier à septembre 2026, 21 partenaires ont fourni une assistance en espèces et en bons d’achat à 542 000 personnes dans 47 sous-préfectures de la République centrafricaine, pour un montant total de 12,4 millions de dollars. Ce nombre représente 41,7 % des 1,3 million de…",
+          "source": "ReliefWeb",
+          "date": "24 December 2026",
+          "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-assistance-en-especes-et-bons-dachat-cva-1er-janvier-30-septembre-2026",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Green flood alert in Italy",
+          "summary": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
+          "source": "GDACS",
+          "date": "24 December 2026",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "The 22 December 2026 landslide at San Gabán, Puno, Peru",
+          "summary": "Google Maps image of the general area of the 22 December 2026 landslide at San Gabán in Peru.",
+          "source": "Eos (AGU)",
+          "date": "23 December 2026",
+          "url": "https://eos.org/thelandslideblog/san-gaban-1",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Canada's hidden snow drought: Is winter disappearing in the Great White North?",
+          "summary": "In recent days, heavy snowfall has blanketed parts of Canada, with blizzards in Newfoundland, Alberta, Saskatchewan and Nova Scotia. However, our analysis shows that many Canadian cities have received notably less snow than usual this winter.",
+          "source": "Phys.org Earth",
+          "date": "23 December 2026",
+          "url": "https://phys.org/news/2026-12-canada-hidden-drought-winter-great.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "El Niño–linked drought robbing Mozambican farmers of livelihoods",
+          "summary": "It had not rained for three months in southern Mozambique's Guija district, where small-scale farmers watched their crops shrivel in intense heat that officials linked to the El Niño weather phenomenon.",
+          "source": "Phys.org Earth",
+          "date": "23 December 2026",
+          "url": "https://phys.org/news/2026-12-el-niolinked-drought-mozambican-farmers.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "The 16 December 2026 landslide at Potocchi in Peru",
+          "summary": "Google Earth image of the site of the 16 December 2026 landslide at Potocchi in Peru.",
+          "source": "Eos (AGU)",
+          "date": "18 December 2026",
+          "url": "https://eos.org/thelandslideblog/potocchi-landslide-1",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Pre- and Post-Wildfire Vegetation Condition and Damage Assessment in Krokstadelva, Norway",
+          "summary": "EMSN241 supported Norwegian authorities in investigating the wildfire that affected Krokstadelva on 17 July 2026 by assessing pre-event vegetation condition and composition and mapping the extent and severity of the burned area.",
+          "source": "Copernicus Emergency Management Service",
+          "date": "17 December 2026",
+          "url": "https://mapping.emergency.copernicus.eu/news/pre-and-post-wildfire-vegetation-condition-and-damage-assessment-in-krokstadelva-norway-emsn241/",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🇮🇳 India",
+      "count": 2,
+      "articles": [
+        {
+          "title": "India’s smartphone market forecast to decline 4% in 2027",
+          "summary": "Persistent memory cost increases and fresh price hikes early in the year will continue to severely strain consumer affordability, particularly across entry-level and mass-market segments",
+          "source": "The Hindu Sci-Tech",
+          "date": "24 December 2026",
+          "url": "https://www.thehindu.com/sci-tech/technology/indias-smartphone-market-forecast-to-decline-4-in-2027/article71852160.ece",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Nothing to launch Phone 4c for under ₹25K buyers in India on Dec 28",
+          "summary": "Nothing did not launch any flagship phone in 2026, but focused upon mid segment additions due to rising memory costs",
+          "source": "The Hindu Sci-Tech",
+          "date": "24 December 2026",
+          "url": "https://www.thehindu.com/sci-tech/technology/gadgets/nothing-to-launch-phone-4c-for-under-25k-buyers-in-india-on-dec-28/article71852139.ece",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🌐 Global Geospatial Intelligence",
+      "count": 2,
+      "articles": [
+        {
+          "title": "These two traits spark demand for Australian reptiles in global pet trade, researchers find",
+          "summary": "Reptiles are the second-most popular animals in the global pet trade, and Australia’s native species are in demand. In 2022, more than 100 of the country’s illegally exported reptiles were listed by CITES, the international treaty that regulates commercial trade in plants and animals to safeguard their survival. Despite the country’s near-total ban on commercial […]",
+          "source": "Mongabay",
+          "date": "24 December 2026",
+          "url": "https://news.mongabay.com/2026/12/these-two-traits-spark-demand-for-australian-reptiles-in-global-pet-trade-researchers-find/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Getting up close and personal with Tasmania’s tallest trees",
+          "summary": "HOBART, Australia — Tasmania, an island roughly the size of Sri Lanka and Australia’s southernmost state, is home to a diverse range of forest systems. In the northwest is the Tarkine, the largest tract of temperate rainforest in Australia. In the east, the eucalypt-dominated forests of the Eastern Tiers are essential habitat for many iconic […]",
+          "source": "Mongabay",
+          "date": "24 December 2026",
+          "url": "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees/",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    }
+  ]
+}

@@ -3,834 +3,50 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Spatial Drift — Explore · Analyze · Anticipate</title>
-<meta name="description" content="Weekly geospatial brief: remote sensing, GIS, climatology, oceanography, tectonics, volcanology, mining, geology and space — explained simply." />
+<title>SpatialDrift — Weekly Geospatial Brief</title>
+<meta name="description" content="Explore · Analyze · Anticipate. Weekly geospatial brief covering remote sensing, GIS, climatology, oceanography, tectonics, volcanology, mining, geology, space geodesy, hazard monitoring, and India." />
 <link rel="canonical" href="https://senthil4ocean.github.io/spatial-drift/" />
-<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+<link rel="manifest" href="manifest.json" />
+<meta name="theme-color" content="#021833" />
 <meta property="og:type" content="website" />
-<meta property="og:site_name" content="Spatial Drift" />
-<meta property="og:title" content="Spatial Drift — Weekly Geospatial Brief" />
-<meta property="og:description" content="Earth science and spatial technology, explained simply." />
+<meta property="og:site_name" content="SpatialDrift" />
+<meta property="og:title" content="SpatialDrift — Weekly Geospatial Brief" />
+<meta property="og:description" content="Explore · Analyze · Anticipate. Earth science and spatial technology, curated weekly." />
 <meta property="og:url" content="https://senthil4ocean.github.io/spatial-drift/" />
-<meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="Spatial Drift — Weekly Geospatial Brief" />
-<meta name="twitter:description" content="Earth science and spatial technology, explained simply." />
-<style>
-  /* ─────────────────── RESET & FONT ─────────────────── */
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body, button, input, textarea, pre, select {
-    font-family: 'Times New Roman', Times, serif;
-  }
-
-  /* ─────────────────── LIGHT THEME (Science Daily palette) ─────────────────── */
-  :root {
-    --bg:           #FFFFFF;
-    --bg-alt:       #F4F4F4;
-    --bg-soft:      #FAFAFA;
-    --panel:        #FFFFFF;
-    --panel-alt:    #F7F7F7;
-    --header-bg:    #003D7A;     /* Science Daily deep blue header */
-    --header-text:  #FFFFFF;
-    --accent:       #003D7A;     /* primary blue */
-    --accent-2:     #0066CC;     /* link blue */
-    --accent-3:     #C8102E;     /* red highlight */
-    --text:         #1A1A1A;
-    --text-2:       #4A4A4A;
-    --text-3:       #7A7A7A;
-    --line:         #D8D8D8;
-    --line-2:       #BCBCBC;
-    --tag-bg:       #E8F0F8;
-    --tag-text:     #003D7A;
-    --hover:        #F0F4F8;
-    --shadow:       0 1px 3px rgba(0,0,0,0.06);
-    --shadow-hover: 0 2px 8px rgba(0,0,0,0.12);
-  }
-
-  /* ─────────────────── DARK THEME (system preference) ─────────────────── */
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg:           #121212;
-      --bg-alt:       #1A1A1A;
-      --bg-soft:      #1E1E1E;
-      --panel:        #1C1C1C;
-      --panel-alt:    #242424;
-      --header-bg:    #001F3F;
-      --header-text:  #FFFFFF;
-      --accent:       #4A9EE5;
-      --accent-2:     #6FB6F0;
-      --accent-3:     #FF6B7A;
-      --text:         #E8E8E8;
-      --text-2:       #BCBCBC;
-      --text-3:       #8A8A8A;
-      --line:         #2E2E2E;
-      --line-2:       #3E3E3E;
-      --tag-bg:       #1F3550;
-      --tag-text:     #6FB6F0;
-      --hover:        #2A2A2A;
-      --shadow:       0 1px 3px rgba(0,0,0,0.4);
-      --shadow-hover: 0 2px 8px rgba(0,0,0,0.6);
-    }
-  }
-
-  /* ─────────────────── MANUAL THEME OVERRIDE ─────────────────── */
-  html[data-theme="light"] {
-    --bg:           #FFFFFF; --bg-alt: #F4F4F4; --bg-soft: #FAFAFA;
-    --panel:        #FFFFFF; --panel-alt: #F7F7F7;
-    --header-bg:    #003D7A; --header-text: #FFFFFF;
-    --accent:       #003D7A; --accent-2: #0066CC; --accent-3: #C8102E;
-    --text:         #1A1A1A; --text-2: #4A4A4A; --text-3: #7A7A7A;
-    --line:         #D8D8D8; --line-2: #BCBCBC;
-    --tag-bg:       #E8F0F8; --tag-text: #003D7A;
-    --hover:        #F0F4F8;
-    --shadow:       0 1px 3px rgba(0,0,0,0.06); --shadow-hover: 0 2px 8px rgba(0,0,0,0.12);
-  }
-  html[data-theme="dark"] {
-    --bg:           #121212; --bg-alt: #1A1A1A; --bg-soft: #1E1E1E;
-    --panel:        #1C1C1C; --panel-alt: #242424;
-    --header-bg:    #001F3F; --header-text: #FFFFFF;
-    --accent:       #4A9EE5; --accent-2: #6FB6F0; --accent-3: #FF6B7A;
-    --text:         #E8E8E8; --text-2: #BCBCBC; --text-3: #8A8A8A;
-    --line:         #2E2E2E; --line-2: #3E3E3E;
-    --tag-bg:       #1F3550; --tag-text: #6FB6F0;
-    --hover:        #2A2A2A;
-    --shadow:       0 1px 3px rgba(0,0,0,0.4); --shadow-hover: 0 2px 8px rgba(0,0,0,0.6);
-  }
-
-  body {
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.55;
-    min-height: 100vh;
-    font-size: 16px;
-    transition: background 0.2s ease, color 0.2s ease;
-  }
-
-  a { color: var(--accent-2); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  button { cursor: pointer; }
-
-  /* ═════════════════════ HEADER STRIP ═════════════════════ */
-  .top-strip {
-    background: var(--header-bg);
-    color: var(--header-text);
-    font-size: 12px;
-    padding: 6px 0;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
-  }
-  .top-strip-inner {
-    max-width: 1280px; margin: 0 auto; padding: 0 20px;
-    display: flex; justify-content: space-between; align-items: center;
-    gap: 16px; flex-wrap: wrap;
-  }
-  .top-strip a { color: var(--header-text); opacity: 0.85; }
-  .top-strip a:hover { opacity: 1; text-decoration: underline; }
-  .top-strip .left, .top-strip .right { display: flex; gap: 12px; align-items: center; }
-  .top-strip .strip-sep { opacity: 0.5; font-weight: 400; }
-  .strip-portfolio-link {
-    color: var(--header-text); opacity: 0.85;
-    font-size: 12px; letter-spacing: 0.08em;
-    text-decoration: none; font-weight: 700;
-    transition: opacity 0.15s;
-  }
-  .strip-portfolio-link:hover { opacity: 1; text-decoration: underline; }
-
-  /* ── Language selector dropdown ── */
-  .lang-selector {
-    position: relative;
-    display: inline-block;
-  }
-  .lang-btn {
-    display: inline-flex; align-items: center; gap: 5px;
-    background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25);
-    color: var(--header-text); padding: 3px 10px;
-    border-radius: 3px; cursor: pointer;
-    font-size: 12px; letter-spacing: 0.05em;
-    font-family: inherit; transition: background 0.15s;
-  }
-  .lang-btn:hover { background: rgba(255,255,255,0.22); }
-  .lang-flag { font-size: 14px; }
-  .lang-chevron { font-size: 9px; opacity: 0.7; }
-  .lang-dropdown {
-    display: none; position: absolute; top: calc(100% + 6px); right: 0;
-    background: var(--panel); border: 1px solid var(--line-2);
-    border-radius: 4px; min-width: 160px;
-    box-shadow: 0 8px 24px rgba(0,0,0,0.18);
-    list-style: none; margin: 0; padding: 4px 0;
-    z-index: 200;
-  }
-  .lang-dropdown.open { display: block; }
-  .lang-option {
-    padding: 8px 14px; font-size: 13px; color: var(--text);
-    cursor: pointer; transition: background 0.1s;
-    display: flex; align-items: center; gap: 8px;
-  }
-  .lang-option:hover { background: var(--hover); }
-  .lang-option.lang-active {
-    color: var(--accent); font-weight: 700;
-    background: var(--tag-bg);
-  }
-
-  .lang-option.lang-divider {
-    font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase;
-    color: var(--text-3); padding: 6px 14px 3px; cursor: default;
-    background: transparent; pointer-events: none;
-  }
-  /* India nav item highlight */
-  .nav-india {
-    border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
-    font-weight: 700;
-  }
-  .nav-india.active { border-color: var(--accent); }
-  /* Global nav item highlight */
-  .nav-global {
-    border: 1px solid color-mix(in srgb, #10b981 40%, transparent);
-    font-weight: 700;
-  }
-  .nav-global.active { border-color: #10b981; }
-  /* Disaster nav item highlight — red, urgency signal */
-  .nav-disaster {
-    border: 1px solid color-mix(in srgb, #dc2626 45%, transparent);
-    font-weight: 700;
-  }
-  .nav-disaster.active { border-color: #dc2626; }
-  .theme-toggle {
-    background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2);
-    color: var(--header-text); padding: 3px 12px; border-radius: 3px;
-    font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
-    font-family: 'Times New Roman', Times, serif; cursor: pointer;
-  }
-  .theme-toggle:hover { background: rgba(255,255,255,0.2); }
-
-  /* ═════════════════════ MASTHEAD ═════════════════════ */
-  .masthead {
-    background: var(--bg);
-    border-bottom: 3px double var(--line-2);
-    padding: 24px 0 20px;
-  }
-  .masthead-inner {
-    max-width: 1280px; margin: 0 auto; padding: 0 20px;
-    display: flex; align-items: center; justify-content: space-between;
-    gap: 24px; flex-wrap: wrap;
-  }
-  .logo-area { display: flex; flex-direction: column; }
-  .logo {
-    font-size: 38px; font-weight: 700;
-    color: var(--accent); line-height: 1; letter-spacing: -0.5px;
-  }
-  .logo .word2 { color: var(--accent-3); }
-  .tagline {
-    font-size: 14px; color: var(--text-2);
-    font-style: italic; margin-top: 4px;
-  }
-  .header-meta {
-    text-align: right; font-size: 14px; color: var(--text-2);
-    line-height: 1.5;
-  }
-  .header-meta .stats {
-    display: inline-flex; align-items: baseline; gap: 8px;
-  }
-  .header-meta .stats .label {
-    font-size: 11px; letter-spacing: 0.15em;
-    text-transform: uppercase; color: var(--text-3);
-    font-weight: 700;
-  }
-  .header-meta .stats #head-update {
-    color: var(--accent); font-weight: 700; font-size: 15px;
-  }
-
-  /* ═════════════════════ NAV BAR ═════════════════════ */
-  .nav-bar {
-    background: var(--bg-alt);
-    border-bottom: 1px solid var(--line);
-    border-top: 1px solid var(--line);
-    padding: 10px 0;
-    position: sticky; top: 0; z-index: 100;
-  }
-  .nav-inner {
-    max-width: 1280px; margin: 0 auto; padding: 0 20px;
-    display: flex; gap: 4px; align-items: center;
-    overflow-x: auto; white-space: nowrap;
-  }
-  .nav-item {
-    padding: 6px 14px;
-    color: var(--text-2);
-    font-size: 14px;
-    border-radius: 2px;
-    transition: all 0.12s;
-    background: transparent; border: none;
-    text-decoration: none;
-  }
-  .nav-item:hover { background: var(--hover); color: var(--accent); text-decoration: none; }
-  .nav-item.active {
-    background: var(--accent); color: var(--header-text);
-    font-weight: 700;
-  }
-  .nav-spacer { flex: 1; }
-  .search-wrap {
-    display: flex; align-items: center; gap: 6px;
-    border: 1px solid var(--line-2); border-radius: 3px;
-    padding: 4px 10px; background: var(--panel);
-    min-width: 220px;
-  }
-  .search-wrap input {
-    border: none; outline: none; background: transparent;
-    color: var(--text); font-size: 14px; flex: 1;
-  }
-  .search-wrap input::placeholder { color: var(--text-3); }
-  .search-icon { color: var(--text-3); font-size: 13px; }
-
-  /* ═════════════════════ MAIN LAYOUT ═════════════════════ */
-  .main-wrap {
-    max-width: 1280px; margin: 0 auto; padding: 24px 20px 60px;
-  }
-
-  /* page heading */
-  .page-heading {
-    margin-bottom: 24px; padding-bottom: 14px;
-    border-bottom: 1px solid var(--line);
-  }
-  .page-heading h1 {
-    font-size: 28px; font-weight: 700;
-    color: var(--text); margin-bottom: 4px;
-  }
-  .page-heading p {
-    color: var(--text-2); font-size: 15px; font-style: italic;
-  }
-
-  /* main grid: feed + sidebar */
-  .main-grid {
-    display: grid; grid-template-columns: 1fr 320px;
-    gap: 28px;
-  }
-  @media (max-width: 960px) {
-    .main-grid { grid-template-columns: 1fr; }
-    .sidebar { order: -1; }
-  }
-
-  /* ═════════════════════ FEATURED STORY (top of feed) ═════════════════════ */
-  .featured {
-    background: var(--panel); border: 1px solid var(--line);
-    border-radius: 4px; overflow: hidden;
-    margin-bottom: 24px;
-    box-shadow: var(--shadow);
-  }
-  .featured-band {
-    background: var(--accent); color: var(--header-text);
-    padding: 6px 14px; font-size: 11px; letter-spacing: 0.15em;
-    text-transform: uppercase; font-weight: 700;
-    display: flex; justify-content: space-between; align-items: center;
-  }
-  .featured-content { padding: 18px 22px 22px; }
-  .featured-domain {
-    color: var(--accent-3); font-size: 12px;
-    text-transform: uppercase; letter-spacing: 0.1em;
-    font-weight: 700; margin-bottom: 6px;
-  }
-  .featured-title {
-    font-size: 24px; line-height: 1.25;
-    color: var(--text); margin-bottom: 10px; font-weight: 700;
-    cursor: pointer;
-  }
-  .featured-title:hover { color: var(--accent-2); }
-  .featured-summary {
-    font-size: 16px; color: var(--text-2);
-    line-height: 1.6; margin-bottom: 14px;
-  }
-  .featured-meta {
-    display: flex; gap: 16px; flex-wrap: wrap;
-    font-size: 13px; color: var(--text-3);
-    padding-top: 10px; border-top: 1px solid var(--line);
-  }
-  .featured-meta a { color: var(--accent-2); font-weight: 700; }
-
-  /* ═════════════════════ DOMAIN SECTIONS ═════════════════════ */
-  .domain-section { margin-bottom: 32px; }
-  .domain-header {
-    display: flex; align-items: center; justify-content: space-between;
-    padding-bottom: 8px; margin-bottom: 14px;
-    border-bottom: 2px solid var(--accent);
-  }
-  .domain-title {
-    font-size: 20px; font-weight: 700;
-    color: var(--text);
-  }
-  .domain-title .emoji { margin-right: 6px; }
-  .domain-count {
-    font-size: 12px; color: var(--text-3);
-    letter-spacing: 0.1em; text-transform: uppercase;
-  }
-
-  .articles-list {
-    display: grid; grid-template-columns: 1fr 1fr;
-    gap: 16px;
-  }
-  @media (max-width: 720px) {
-    .articles-list { grid-template-columns: 1fr; }
-  }
-
-  .article {
-    padding: 14px 16px;
-    background: var(--panel);
-    border: 1px solid var(--line);
-    border-radius: 3px;
-    cursor: pointer;
-    transition: all 0.12s;
-    position: relative;
-  }
-  .article:hover {
-    background: var(--hover);
-    border-color: var(--accent);
-    box-shadow: var(--shadow-hover);
-  }
-  .article-tag {
-    display: inline-block; margin-bottom: 6px;
-    font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;
-    color: var(--tag-text); font-weight: 700;
-    padding: 2px 8px; background: var(--tag-bg); border-radius: 2px;
-  }
-  .article-title {
-    font-size: 16px; line-height: 1.35;
-    color: var(--text); font-weight: 700;
-    margin-bottom: 8px;
-  }
-  .article:hover .article-title { color: var(--accent-2); }
-  .article-summary {
-    font-size: 14px; color: var(--text-2);
-    line-height: 1.5; margin-bottom: 10px;
-  }
-  .article-meta {
-    display: flex; gap: 10px; font-size: 12px;
-    color: var(--text-3); flex-wrap: wrap;
-    padding-top: 8px; border-top: 1px dotted var(--line);
-  }
-  .article-meta .pipe { color: var(--text-3); opacity: 0.5; }
-  .article-meta .src { color: var(--accent); font-weight: 700; }
-  .article-meta a {
-    color: var(--accent-2); margin-left: auto;
-    font-weight: 700;
-  }
-  .article-sig {
-    font-size: 12px; color: var(--accent-3);
-    font-style: italic; margin-top: 6px;
-    padding: 6px 8px; background: var(--bg-alt);
-    border-left: 2px solid var(--accent-3); border-radius: 2px;
-  }
-  .domain-empty {
-    grid-column: 1 / -1;
-    padding: 20px; text-align: center;
-    font-style: italic; color: var(--text-3);
-    background: var(--bg-soft); border: 1px dashed var(--line-2);
-    border-radius: 3px; font-size: 14px;
-  }
-
-  /* ═════════════════════ SIDEBAR ═════════════════════ */
-  .sidebar {
-    display: flex; flex-direction: column; gap: 20px;
-  }
-  .sidebar-box {
-    background: var(--panel); border: 1px solid var(--line);
-    border-radius: 3px; overflow: hidden;
-    box-shadow: var(--shadow);
-  }
-  .sidebar-title {
-    background: var(--accent); color: var(--header-text);
-    font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase;
-    padding: 8px 14px; font-weight: 700;
-  }
-  .sidebar-body { padding: 12px 14px; }
-
-  /* trending list */
-  .trend-list { list-style: none; }
-  .trend-list li {
-    padding: 8px 0; border-bottom: 1px dotted var(--line);
-    font-size: 14px; line-height: 1.4;
-  }
-  .trend-list li:last-child { border-bottom: none; }
-  .trend-list a {
-    color: var(--text); display: block;
-    cursor: pointer;
-  }
-  .trend-list a:hover { color: var(--accent-2); text-decoration: none; }
-  .trend-num {
-    color: var(--accent-3); font-weight: 700;
-    font-size: 16px; margin-right: 6px;
-  }
-  .trend-meta {
-    font-size: 11px; color: var(--text-3);
-    text-transform: uppercase; letter-spacing: 0.08em;
-    margin-top: 2px;
-  }
-
-  /* quick actions */
-  .qa-buttons {
-    display: flex; flex-direction: column; gap: 8px;
-  }
-  .qa-btn {
-    background: var(--panel-alt); border: 1px solid var(--line);
-    color: var(--text); padding: 10px 12px;
-    font-size: 14px; text-align: left; border-radius: 2px;
-    transition: all 0.1s;
-    display: flex; align-items: center; gap: 8px;
-    width: 100%; font-family: 'Times New Roman', Times, serif;
-  }
-  .qa-btn:hover { background: var(--hover); border-color: var(--accent); }
-  .qa-btn .ico { color: var(--accent); font-weight: 700; }
-
-  /* Content Studio sidebar */
-  .cs-hint {
-    font-size: 12.5px; color: var(--text-3);
-    margin-bottom: 12px; font-style: italic;
-  }
-  .cs-buttons {
-    display: flex; flex-direction: column; gap: 6px;
-    margin-bottom: 12px;
-  }
-  .cs-btn {
-    width: 100%; padding: 11px 12px;
-    background: var(--panel-alt); border: 1px solid var(--line);
-    color: var(--text); font-size: 14px; font-weight: 700;
-    text-align: left; border-radius: 2px;
-    display: flex; align-items: center; gap: 10px;
-    transition: all 0.12s;
-    font-family: 'Times New Roman', Times, serif;
-  }
-  .cs-btn:hover {
-    background: var(--accent); color: var(--header-text);
-    border-color: var(--accent); transform: translateX(2px);
-  }
-  .cs-btn .cs-num {
-    color: var(--accent-3); font-size: 18px; font-weight: 700;
-  }
-  .cs-btn:hover .cs-num { color: var(--header-text); }
-  .cs-key-btn, .cs-refresh-btn {
-    margin-top: 6px; font-size: 13px; padding: 8px 12px;
-  }
-
-  /* stats card */
-  .stat-line {
-    display: flex; justify-content: space-between; align-items: center;
-    padding: 8px 6px; font-size: 14px;
-    border-bottom: 1px dotted var(--line);
-    width: 100%; background: transparent; border-left: none;
-    border-right: none; border-top: none;
-    color: var(--text);
-    font-family: 'Times New Roman', Times, serif;
-  }
-  .stat-line:last-child { border-bottom: none; }
-  .stat-line .label { color: var(--text-2); }
-  .stat-line .val { color: var(--accent); font-weight: 700; }
-  .stat-clickable {
-    cursor: pointer; text-align: left;
-    transition: background 0.1s, padding 0.1s;
-  }
-  .stat-clickable:hover {
-    background: var(--hover); padding-left: 10px;
-  }
-  .stat-clickable:hover .label { color: var(--accent-2); }
-
-  /* ═════════════════════ FOOTER ═════════════════════ */
-  .footer {
-    background: var(--bg-alt); border-top: 1px solid var(--line);
-    padding: 18px 0; margin-top: 48px;
-    font-size: 13px; color: var(--text-3);
-  }
-  .footer-inner {
-    max-width: 1280px; margin: 0 auto; padding: 0 20px;
-    display: flex; justify-content: space-between; align-items: center;
-    flex-wrap: wrap; gap: 16px;
-  }
-  .footer-tagline {
-    font-size: 13px; color: var(--text-2);
-    font-style: italic;
-  }
-  .sources-btn {
-    background: var(--panel-alt); border: 1px solid var(--line-2);
-    color: var(--text-2); padding: 6px 14px;
-    font-size: 12px; letter-spacing: 0.08em;
-    border-radius: 3px;
-    font-family: 'Times New Roman', Times, serif;
-    cursor: pointer; transition: all 0.12s;
-  }
-  .sources-btn:hover {
-    background: var(--accent); color: var(--header-text);
-    border-color: var(--accent);
-  }
-
-  /* Sources modal grid */
-  .sources-body { padding: 18px 22px 22px; background: var(--panel); overflow-y: auto; max-height: 70vh; }
-  .sources-intro {
-    font-size: 13.5px; color: var(--text-2); line-height: 1.6;
-    margin-bottom: 18px; font-style: italic;
-  }
-  .sources-grid {
-    display: flex; flex-direction: column; gap: 14px;
-  }
-  .sources-domain-block {
-    border: 1px solid var(--line); border-radius: 3px;
-    background: var(--panel-alt); padding: 12px 14px;
-  }
-  .sources-domain-title {
-    font-size: 13px; font-weight: 700; color: var(--accent);
-    margin-bottom: 6px; padding-bottom: 5px;
-    border-bottom: 1px solid var(--line);
-    letter-spacing: 0.04em;
-  }
-  .sources-source-list {
-    font-size: 12.5px; color: var(--text-2); line-height: 1.7;
-  }
-  .sources-source-list .src-pill {
-    display: inline-block; padding: 1px 8px;
-    background: var(--tag-bg); color: var(--tag-text);
-    border-radius: 10px; margin: 2px 3px;
-    font-size: 11.5px;
-  }
-
-  /* ═════════════════════ STUDIO MODAL ═════════════════════ */
-  .modal-overlay {
-    position: fixed; inset: 0;
-    background: rgba(0,0,0,0.5); backdrop-filter: blur(3px);
-    display: flex; align-items: center; justify-content: center;
-    padding: 20px; z-index: 1000;
-    opacity: 0; pointer-events: none;
-    transition: opacity 0.2s;
-  }
-  .modal-overlay.show { opacity: 1; pointer-events: auto; }
-  .modal {
-    background: var(--panel); border: 1px solid var(--line-2);
-    border-radius: 4px; max-width: 720px; width: 100%;
-    max-height: 90vh; overflow: hidden;
-    display: flex; flex-direction: column;
-    transform: translateY(10px);
-    transition: transform 0.2s;
-    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
-  }
-  .modal-overlay.show .modal { transform: none; }
-  .modal-header {
-    background: var(--accent); color: var(--header-text);
-    padding: 12px 18px;
-    display: flex; justify-content: space-between; align-items: center;
-  }
-  .modal-title {
-    font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase;
-    font-weight: 700;
-  }
-  .modal-close {
-    background: transparent; border: none; color: var(--header-text);
-    font-size: 22px; line-height: 1; padding: 0 4px;
-  }
-  .modal-source {
-    padding: 12px 18px; background: var(--bg-alt);
-    border-bottom: 1px solid var(--line);
-    font-size: 14px; color: var(--text-2); font-style: italic;
-  }
-  .modal-source strong { color: var(--text); }
-  .modal-tabs {
-    display: flex; border-bottom: 1px solid var(--line);
-    background: var(--panel-alt);
-  }
-  .modal-tab {
-    flex: 1; padding: 11px 8px;
-    background: transparent; border: none;
-    font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase;
-    color: var(--text-3); font-weight: 700;
-    border-bottom: 2px solid transparent;
-  }
-  .modal-tab.active {
-    color: var(--accent); border-bottom-color: var(--accent);
-    background: var(--panel);
-  }
-  .modal-tab:hover:not(.active) { color: var(--text-2); }
-  .modal-content {
-    flex: 1; padding: 22px; overflow-y: auto;
-    min-height: 260px; background: var(--panel);
-  }
-  .modal-content pre {
-    font-size: 15px; line-height: 1.7;
-    color: var(--text); white-space: pre-wrap;
-    word-break: break-word; margin: 0;
-  }
-  .loading-state {
-    display: flex; flex-direction: column; align-items: center;
-    justify-content: center; height: 240px; gap: 14px;
-  }
-  .spinner {
-    width: 32px; height: 32px; border-radius: 50%;
-    border: 2px solid var(--line);
-    border-top-color: var(--accent);
-    animation: spin 0.7s linear infinite;
-  }
-  @keyframes spin { to { transform: rotate(360deg); } }
-  .loading-text {
-    font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase;
-    color: var(--accent);
-  }
-  .modal-footer {
-    padding: 12px 18px; background: var(--panel-alt);
-    border-top: 1px solid var(--line);
-    display: flex; justify-content: space-between; gap: 10px;
-  }
-  .modal-btn {
-    padding: 8px 18px; border-radius: 3px;
-    background: var(--accent); color: var(--header-text);
-    border: 1px solid var(--accent);
-    font-size: 13px; letter-spacing: 0.08em; font-weight: 700;
-    text-transform: uppercase;
-  }
-  .modal-btn:hover { background: var(--accent-2); border-color: var(--accent-2); }
-  .modal-btn.alt {
-    background: transparent; color: var(--text-2);
-    border-color: var(--line-2);
-  }
-  .modal-btn.alt:hover {
-    background: var(--hover); color: var(--text);
-    border-color: var(--text-3);
-  }
-
-
-  /* ── Article Picker modal (Content Studio sidebar flow) ── */
-  .picker-body { padding: 16px 18px 20px; background: var(--panel); overflow-y: auto; max-height: 70vh; }
-  .picker-search-wrap {
-    display: flex; align-items: center; gap: 8px;
-    padding: 8px 14px; margin-bottom: 16px;
-    border: 1px solid var(--line-2); border-radius: 999px;
-    background: var(--bg-alt);
-  }
-  .picker-search-wrap input {
-    flex: 1; border: none; outline: none; background: transparent;
-    font-size: 14px; color: var(--text); font-family: 'Times New Roman', Times, serif;
-  }
-  .picker-section { margin-bottom: 18px; }
-  .picker-section:last-child { margin-bottom: 0; }
-  .picker-section-title {
-    font-size: 11px; font-weight: 700; letter-spacing: 0.15em;
-    text-transform: uppercase; color: var(--accent);
-    padding-bottom: 8px; margin-bottom: 8px;
-    border-bottom: 2px solid var(--accent);
-  }
-  .picker-list { display: flex; flex-direction: column; gap: 6px; }
-  .picker-item {
-    padding: 10px 12px; background: var(--panel-alt);
-    border: 1px solid var(--line); border-radius: 3px;
-    cursor: pointer; transition: all 0.12s;
-    font-family: 'Times New Roman', Times, serif;
-    text-align: left; width: 100%; color: var(--text);
-  }
-  .picker-item:hover {
-    background: var(--hover); border-color: var(--accent);
-    transform: translateX(2px);
-  }
-  .picker-item-title {
-    font-size: 14px; font-weight: 700; line-height: 1.35;
-    color: var(--text); margin-bottom: 4px;
-  }
-  .picker-item:hover .picker-item-title { color: var(--accent-2); }
-  .picker-item-meta {
-    font-size: 11px; color: var(--text-3);
-    text-transform: uppercase; letter-spacing: 0.08em;
-  }
-  .picker-item-meta .src { color: var(--accent); font-weight: 700; }
-  .picker-empty {
-    padding: 24px; text-align: center; color: var(--text-3);
-    font-style: italic; font-size: 13px;
-  }
-
-  /* ── Highlights detail modal ── */
-  .highlights-body { padding: 16px 18px 20px; background: var(--panel); overflow-y: auto; max-height: 70vh; }
-  .highlights-list { display: flex; flex-direction: column; gap: 8px; }
-  .highlights-row {
-    display: block; padding: 12px 14px;
-    background: var(--panel-alt); border: 1px solid var(--line);
-    border-radius: 3px; text-decoration: none; color: var(--text);
-    transition: all 0.12s;
-  }
-  .highlights-row:hover {
-    background: var(--hover); border-color: var(--accent);
-    text-decoration: none;
-  }
-  .highlights-row .h-title {
-    font-size: 14px; font-weight: 700; color: var(--text);
-    line-height: 1.4; margin-bottom: 5px;
-  }
-  .highlights-row:hover .h-title { color: var(--accent-2); }
-  .highlights-row .h-meta {
-    font-size: 11px; color: var(--text-3);
-    text-transform: uppercase; letter-spacing: 0.08em;
-  }
-  .highlights-row .h-meta .src { color: var(--accent); font-weight: 700; }
-  .highlights-row .h-meta .arrow { margin-left: auto; color: var(--accent-2); }
-
-  /* ═════════════════════ LOADING / EMPTY ═════════════════════ */
-  .loading-full, .empty-full {
-    padding: 80px 24px; text-align: center;
-    background: var(--panel); border: 1px solid var(--line);
-    border-radius: 4px;
-  }
-  .loading-full .spinner, .empty-full .icon {
-    margin: 0 auto 16px;
-  }
-  .empty-full .icon { font-size: 32px; }
-  .empty-full p {
-    font-size: 15px; color: var(--text-2); line-height: 1.6;
-  }
-  .empty-full p.small {
-    font-size: 12px; color: var(--text-3); margin-top: 8px;
-  }
-  .empty-full code {
-    font-family: 'Courier New', monospace; font-size: 13px;
-    background: var(--bg-alt); padding: 2px 6px;
-    border-radius: 2px; color: var(--accent);
-  }
-
-  /* scrollbar */
-  ::-webkit-scrollbar { width: 8px; height: 8px; }
-  ::-webkit-scrollbar-track { background: var(--bg-alt); }
-  ::-webkit-scrollbar-thumb { background: var(--line-2); border-radius: 4px; }
-  ::-webkit-scrollbar-thumb:hover { background: var(--text-3); }
-</style>
+<meta property="og:image" content="https://senthil4ocean.github.io/spatial-drift/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="SpatialDrift — Weekly Geospatial Brief" />
+<meta name="twitter:description" content="Explore · Analyze · Anticipate. Earth science and spatial technology, curated weekly." />
+<meta name="twitter:image" content="https://senthil4ocean.github.io/spatial-drift/assets/og-image.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
 
-<!-- ═══════════ TOP STRIP ═══════════ -->
-<div class="top-strip">
+<a class="skip-link" href="#feed-column">Skip to stories</a>
+
+<!-- ═══════════ TOP UTILITY STRIP ═══════════ -->
+<div class="top-strip no-print">
   <div class="top-strip-inner">
     <div class="left">
-      <a href="https://senthil4ocean.github.io/Portfolio-Website/" class="strip-portfolio-link">← Portfolio</a>
-      <span class="strip-sep">|</span>
-      <span>Weekly Geospatial Brief</span>
+      <span class="live-dot" aria-hidden="true"></span>
+      <span class="strip-label">Weekly Geospatial Brief</span>
+      <span class="strip-sep" aria-hidden="true">|</span>
+      <span class="strip-meta">Every Monday · 07:23 IST</span>
     </div>
     <div class="right">
-      <!-- Language selector dropdown -->
-      <div class="lang-selector" id="lang-selector">
-        <button class="lang-btn" id="lang-btn" aria-haspopup="listbox" aria-expanded="false">
-          <span class="lang-flag" id="lang-flag">🌐</span>
-          <span class="lang-label" id="lang-label">English</span>
-          <span class="lang-chevron">▾</span>
-        </button>
-        <ul class="lang-dropdown" id="lang-dropdown" role="listbox">
-          <li class="lang-option lang-active" data-lang="all" role="option">🌐 All Regions</li>
-          <li class="lang-option lang-divider" role="separator">— Regions —</li>
-          <li class="lang-option" data-lang="in"  role="option">🇮🇳 India</li>
-          <li class="lang-option" data-lang="ru"  role="option">🇷🇺 Russia</li>
-          <li class="lang-option" data-lang="zh"  role="option">🇨🇳 China</li>
-          <li class="lang-option" data-lang="ja"  role="option">🇯🇵 Japan</li>
-          <li class="lang-option" data-lang="ko"  role="option">🇰🇷 Korea</li>
-          <li class="lang-option" data-lang="au"  role="option">🇦🇺 Australia / NZ</li>
-          <li class="lang-option" data-lang="sa"  role="option">🌎 South America</li>
-          <li class="lang-option" data-lang="isl" role="option">🏝️ Islands &amp; Pacific</li>
-          <li class="lang-option lang-divider" role="separator">— Languages —</li>
-          <li class="lang-option" data-lang="en"  role="option">🇬🇧 English</li>
-          <li class="lang-option" data-lang="fr"  role="option">🇫🇷 French</li>
-          <li class="lang-option" data-lang="de"  role="option">🇩🇪 German</li>
-          <li class="lang-option" data-lang="es"  role="option">🇪🇸 Spanish</li>
-          <li class="lang-option" data-lang="pt"  role="option">🇧🇷 Portuguese</li>
-        </ul>
-      </div>
-      <span class="strip-sep">|</span>
-      <button class="theme-toggle" id="theme-toggle">◐ Theme</button>
-      <span class="strip-sep">|</span>
-      <span id="strip-date">—</span>
-      <span class="strip-sep">|</span>
-      <span id="strip-time">—</span>
+      <span class="strip-clock" id="strip-date">—</span>
+      <span class="strip-sep" aria-hidden="true">|</span>
+      <span class="strip-clock" id="strip-time">—</span>
+      <span class="strip-sep" aria-hidden="true">|</span>
+      <button class="strip-btn" id="print-btn" type="button" title="Print or save edition as PDF">⎙ Print</button>
+      <button class="strip-btn" id="theme-toggle" type="button" aria-label="Toggle color theme">◐ Theme</button>
     </div>
   </div>
 </div>
@@ -838,1111 +54,248 @@
 <!-- ═══════════ MASTHEAD ═══════════ -->
 <header class="masthead">
   <div class="masthead-inner">
-    <div class="logo-area">
-      <div class="logo">Spatial <span class="word2">Drift</span></div>
-      <div class="tagline">Explore · Analyze · Anticipate</div>
-    </div>
-    <div class="header-meta">
-      <div class="stats">
-        <span class="label">Last update:</span>
-        <span id="head-update">—</span>
+    <a href="./" class="brand-link" aria-label="SpatialDrift home">
+      <img src="assets/logo.png" alt="SpatialDrift logo" class="brand-mark" width="60" height="60" />
+      <div class="brand-copy">
+        <div class="logo">Spatial<span class="word2">Drift</span></div>
+        <div class="tagline">Explore · Analyze · Anticipate</div>
       </div>
+    </a>
+    <div class="masthead-actions no-print">
+      <button class="subscribe-btn" id="subscribe-btn" type="button" aria-haspopup="dialog">
+        <svg class="tg-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor">
+          <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"></path>
+        </svg>
+        <span id="subscribe-btn-label">Subscribe</span>
+      </button>
     </div>
   </div>
 </header>
 
-<!-- ═══════════ NAV BAR ═══════════ -->
-<nav class="nav-bar">
-  <div class="nav-inner">
-    <button class="nav-item active" data-filter="all">All</button>
-    <button class="nav-item" data-filter="🛰️ Remote Sensing & GIS">Remote Sensing & GIS</button>
-    <button class="nav-item" data-filter="🌡️ Climatology & Atmospheric Science">Climatology</button>
-    <button class="nav-item" data-filter="🌊 Oceanography & Marine Science">Oceanography</button>
-    <button class="nav-item" data-filter="🏔️ Plate Tectonics & Seismology">Tectonics</button>
-    <button class="nav-item" data-filter="🌋 Volcanology">Volcanology</button>
-    <button class="nav-item" data-filter="⛏️ Mining & Geology">Mining & Geology</button>
-    <button class="nav-item" data-filter="🚀 Space & Geodesy">Space</button>
-    <button class="nav-item" data-filter="🧊 Cryosphere & Polar Science">Cryosphere</button>
-    <button class="nav-item nav-disaster" data-filter="🆘 Disaster & Hazard Monitoring">🆘 Disasters</button>
-    <button class="nav-item nav-india" data-filter="🇮🇳 India">🇮🇳 India</button>
-    <button class="nav-item nav-global" data-filter="🌐 Global Geospatial Intelligence">🌐 Global</button>
-    <div class="nav-spacer"></div>
+<!-- ═══════════ STICKY NAV & FILTER BAR ═══════════ -->
+<nav class="nav-bar no-print" aria-label="Domains and filters">
+  <div class="nav-inner" id="domain-nav">
+    <button class="nav-item active" type="button" data-filter="all">All Domains</button>
+    <button class="nav-item" type="button" data-filter="🛰️ Remote Sensing & GIS">Remote Sensing &amp; GIS</button>
+    <button class="nav-item" type="button" data-filter="🌡️ Climatology & Atmospheric Science">Climatology &amp; Atmospheric Science</button>
+    <button class="nav-item" type="button" data-filter="🌊 Oceanography & Marine Science">Oceanography &amp; Marine Science</button>
+    <button class="nav-item" type="button" data-filter="🏔️ Plate Tectonics & Seismology">Plate Tectonics &amp; Seismology</button>
+    <button class="nav-item" type="button" data-filter="🌋 Volcanology">Volcanology</button>
+    <button class="nav-item" type="button" data-filter="⛏️ Mining & Geology">Mining &amp; Geology</button>
+    <button class="nav-item" type="button" data-filter="🚀 Space & Geodesy">Space &amp; Geodesy</button>
+    <button class="nav-item" type="button" data-filter="🧊 Cryosphere & Polar Science">Cryosphere &amp; Polar Science</button>
+    <button class="nav-item nav-disaster" type="button" data-filter="🆘 Disaster & Hazard Monitoring">Disaster &amp; Hazard Monitoring</button>
+    <button class="nav-item nav-india" type="button" data-filter="🇮🇳 India">India</button>
+    <button class="nav-item nav-global" type="button" data-filter="🌐 Global Geospatial Intelligence">Global Geospatial Intelligence</button>
+    <button class="nav-item nav-saved" type="button" data-filter="__saved__">★ Saved <span class="saved-badge" id="saved-count">0</span></button>
+  </div>
+  <div class="filter-bar">
     <div class="search-wrap">
-      <span class="search-icon">⌕</span>
-      <input id="search-input" type="text" placeholder="Search articles..." />
+      <span class="search-icon" aria-hidden="true">⌕</span>
+      <label class="sr-only" for="search-input">Search articles</label>
+      <input id="search-input" type="search" placeholder="Search headlines, summaries, or sources…" autocomplete="off" />
+      <button id="search-clear" class="search-clear" type="button" aria-label="Clear search">×</button>
     </div>
+    <label class="sr-only" for="source-filter">Filter by source</label>
+    <select id="source-filter" class="filter-select" aria-label="Filter by source">
+      <option value="all">All sources</option>
+    </select>
+    <label class="sr-only" for="sort-select">Sort stories</label>
+    <select id="sort-select" class="filter-select" aria-label="Sort stories">
+      <option value="domain">Sort: By Domain</option>
+      <option value="newest">Sort: Newest First</option>
+      <option value="oldest">Sort: Oldest First</option>
+      <option value="title">Sort: Title A–Z</option>
+      <option value="source">Sort: Source A–Z</option>
+    </select>
+    <button id="filter-reset" class="filter-reset" type="button">✕ Reset</button>
+    <span class="filter-summary" id="filter-summary"></span>
   </div>
 </nav>
 
 <!-- ═══════════ MAIN ═══════════ -->
 <main class="main-wrap">
+  <div id="archive-banner" class="archive-banner" hidden>
+    <span>Viewing archived edition: <strong id="archive-banner-date">—</strong></span>
+    <button id="archive-return-btn" class="archive-return-btn" type="button">← Return to Latest Edition</button>
+  </div>
 
   <div class="page-heading">
-    <h1 id="page-title">Latest Geospatial Brief</h1>
-    <p id="page-sub">Weekly Earth-science and spatial-tech stories, explained simply. Pick an article to build a free caption, short-video or WhatsApp share template.</p>
+    <div>
+      <h1 id="page-title">Latest Geospatial Brief</h1>
+      <p id="page-sub">Weekly Earth-science and spatial-technology coverage curated directly from original publishers.</p>
+    </div>
+    <div id="saved-toolbar" class="saved-toolbar no-print" hidden>
+      <button id="export-md" class="toolbar-btn" type="button">Export Markdown</button>
+      <button id="export-csv" class="toolbar-btn" type="button">Export CSV</button>
+      <button id="clear-saved" class="toolbar-btn danger" type="button">Clear Saved</button>
+    </div>
   </div>
 
   <div class="main-grid">
-
     <!-- FEED COLUMN -->
-    <section id="feed-column">
+    <section id="feed-column" aria-live="polite">
       <div id="feed-content">
         <div class="loading-full">
-          <div class="spinner"></div>
-          <p>Loading latest intelligence...</p>
+          <div class="spinner" aria-hidden="true"></div>
+          <p>Loading latest edition…</p>
         </div>
       </div>
     </section>
 
     <!-- SIDEBAR COLUMN -->
-    <aside class="sidebar">
-
-      <!-- Trending Now -->
+    <aside class="sidebar no-print" aria-label="Top stories, highlights, and archives">
+      <!-- Top Stories -->
       <div class="sidebar-box">
-        <div class="sidebar-title">Top Stories</div>
+        <div class="sidebar-title">
+          <span>Top Stories</span>
+          <span class="sidebar-sub">Latest 5</span>
+        </div>
         <div class="sidebar-body">
           <ul class="trend-list" id="trend-list">
-            <li style="color:var(--text-3); font-style:italic;">Loading...</li>
+            <li style="color:var(--text-3); font-style:italic;">Loading…</li>
           </ul>
         </div>
       </div>
 
-      <!-- Content Studio (sidebar) — replaces Quick Actions -->
+      <!-- Edition Highlights (extended titles) -->
       <div class="sidebar-box">
-        <div class="sidebar-title">Content Studio</div>
+        <div class="sidebar-title">
+          <span>Edition Highlights</span>
+          <span class="sidebar-sub">Quick filter</span>
+        </div>
         <div class="sidebar-body">
-          <p class="cs-hint">Pick what to create from your articles.</p>
-          <div class="cs-buttons">
-            <button class="cs-btn" data-cs="instagram"><span class="cs-num">①</span> Social Caption</button>
-            <button class="cs-btn" data-cs="youtube"><span class="cs-num">②</span> Short Video</button>
-            <button class="cs-btn" data-cs="whatsapp"><span class="cs-num">③</span> WhatsApp Share</button>
-          </div>
-          <button class="qa-btn cs-refresh-btn" id="qa-refresh"><span class="ico">↻</span> Refresh Data</button>
+          <button class="stat-line stat-clickable" type="button" data-stat="research">
+            <span class="label">Peer-Reviewed Studies &amp; Research</span>
+            <span class="val" id="stat-research">0</span>
+          </button>
+          <button class="stat-line stat-clickable" type="button" data-stat="discovery">
+            <span class="label">New Discoveries &amp; Insights</span>
+            <span class="val" id="stat-discovery">0</span>
+          </button>
+          <button class="stat-line stat-clickable" type="button" data-stat="technology">
+            <span class="label">Satellites, AI &amp; Geospatial Tech</span>
+            <span class="val" id="stat-technology">0</span>
+          </button>
+          <button class="stat-line stat-clickable" type="button" data-stat="hazards">
+            <span class="label">Active Hazards &amp; Climate Alerts</span>
+            <span class="val" id="stat-hazards">0</span>
+          </button>
+          <button class="stat-line stat-clickable" type="button" data-stat="links">
+            <span class="label">Verified Publisher Links</span>
+            <span class="val" id="stat-links">0</span>
+          </button>
         </div>
       </div>
 
-      <!-- Latest Highlights — rows clickable to show matching articles -->
+      <!-- Dedicated Archives Section -->
       <div class="sidebar-box">
-        <div class="sidebar-title">Latest Highlights</div>
+        <div class="sidebar-title">
+          <span>Archives</span>
+          <span class="sidebar-sub" id="archive-count">—</span>
+        </div>
         <div class="sidebar-body">
-          <button class="stat-line stat-clickable" data-stat="research"><span class="label">Research articles</span><span class="val" id="stat-research">0</span></button>
-          <button class="stat-line stat-clickable" data-stat="discovery"><span class="label">Discoveries</span><span class="val" id="stat-discovery">0</span></button>
-          <button class="stat-line stat-clickable" data-stat="technology"><span class="label">Technology</span><span class="val" id="stat-technology">0</span></button>
-          <button class="stat-line stat-clickable" data-stat="links"><span class="label">Live links</span><span class="val" id="stat-links">0</span></button>
+          <ul class="archive-list" id="archive-sidebar-list">
+            <li style="color:var(--text-3); font-style:italic;">Loading editions…</li>
+          </ul>
+          <button class="qa-btn" id="open-archive-btn" type="button">Browse All Editions</button>
         </div>
       </div>
-
     </aside>
-
   </div>
 </main>
 
 <!-- ═══════════ FOOTER ═══════════ -->
 <footer class="footer">
   <div class="footer-inner">
-    <div class="footer-tagline">Spatial Drift — Weekly Geospatial Brief</div>
-    <button class="sources-btn" id="sources-btn">📚 Sources</button>
-  </div>
-  <div class="footer-inner" style="display:block; margin-top:10px; font-size:0.9em; line-height:1.5;">
-    <strong>About Spatial Drift:</strong> A weekly brief on Earth science and spatial technology, explained simply.
-    Stories are aggregated from curated publisher feeds; every article links to its original publisher, who retains credit for their work.
-    No account is needed to read this page, and this page does not add visitor tracking.
-    <a href="https://senthil4ocean.github.io/Portfolio-Website/">Portfolio</a>
+    <div class="footer-left">
+      <img src="assets/favicon-64.png" alt="" class="footer-logo" width="28" height="28" />
+      <span class="footer-copy">© 2026 <strong>SpatialDrift</strong></span>
+    </div>
+    <div class="footer-center">
+      <span class="footer-date">Last updated: <strong id="foot-update">—</strong></span>
+    </div>
+    <div class="footer-right no-print">
+      <a class="author-btn" href="https://senthil4ocean.github.io/Portfolio-Website/" target="_blank" rel="noopener">Author</a>
+    </div>
   </div>
 </footer>
 
-<!-- ═══════════ SOURCES MODAL ═══════════ -->
-<div class="modal-overlay" id="sources-overlay">
-  <div class="modal" style="max-width:680px;">
+<!-- ═══════════ SUBSCRIBE MODAL (TELEGRAM) ═══════════ -->
+<div class="modal-overlay no-print" id="subscribe-overlay" role="dialog" aria-modal="true" aria-labelledby="subscribe-title">
+  <div class="modal modal-compact">
     <div class="modal-header">
-      <span class="modal-title">📚 Trusted Sources</span>
-      <button class="modal-close" id="sources-close">×</button>
+      <span class="modal-title" id="subscribe-title">Subscribe to SpatialDrift</span>
+      <button class="modal-close" id="subscribe-close" type="button" aria-label="Close subscribe modal">×</button>
     </div>
-    <div class="sources-body">
-      <p class="sources-intro">SPATIAL DRIFT is a weekly brief aggregated from curated publisher RSS feeds across geospatial domains. Coverage spans space agencies, geological surveys, climate organisations, industry publications, and mainstream science news. Every story links to its original source.</p>
-      <div class="sources-grid" id="sources-grid"></div>
+    <div class="modal-body tg-modal-body">
+      <div id="tg-join-view">
+        <img src="assets/logo.png" alt="SpatialDrift" class="tg-modal-logo" width="68" height="68" />
+        <h3 class="tg-modal-heading">Join SpatialDrift on Telegram</h3>
+        <p class="modal-intro">Get the weekly geospatial brief delivered every Monday morning at 07:23 IST — straight from verified Earth-science and satellite sources.</p>
+        <a class="tg-join-btn" id="tg-join-link" href="https://t.me/spatialdrift" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor">
+            <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"></path>
+          </svg>
+          <span>Subscribe on Telegram (@spatialdrift)</span>
+        </a>
+        <p class="tg-hint">Tap <strong>Join</strong> inside Telegram to receive every weekly brief and our pinned welcome message.</p>
+      </div>
+
+      <div id="tg-done-view" hidden>
+        <div class="tg-check-circle" aria-hidden="true">✓</div>
+        <h3 class="tg-modal-heading">Subscribed!</h3>
+        <p class="modal-intro">SpatialDrift is opening in Telegram. Tap <strong>Join</strong> inside <strong>@spatialdrift</strong> to complete your subscription and see the welcome message.</p>
+        <div class="tg-done-actions">
+          <a class="modal-btn" href="https://t.me/spatialdrift" target="_blank" rel="noopener">Open @spatialdrift Again</a>
+          <button class="modal-btn alt" id="tg-done-close" type="button">Back to Brief</button>
+        </div>
+      </div>
+
+      <div class="sub-card tg-install-card" id="install-card" hidden>
+        <div class="sub-card-head">
+          <strong>Install SpatialDrift App</strong>
+        </div>
+        <p class="sub-desc">Add SpatialDrift to your home screen or desktop for fast offline access to the latest edition.</p>
+        <button class="modal-btn alt" id="pwa-install-btn" type="button">Install App</button>
+      </div>
     </div>
   </div>
 </div>
 
-<!-- ═══════════ STUDIO MODAL ═══════════ -->
-<div class="modal-overlay" id="studio-overlay">
+<!-- ═══════════ ARCHIVES MODAL ═══════════ -->
+<div class="modal-overlay no-print" id="archives-overlay" role="dialog" aria-modal="true" aria-labelledby="archives-title">
   <div class="modal">
     <div class="modal-header">
-      <span class="modal-title">✎ Content Studio</span>
-      <button class="modal-close" id="studio-close">×</button>
+      <span class="modal-title" id="archives-title">Edition Archives</span>
+      <button class="modal-close" id="archives-close" type="button" aria-label="Close archives modal">×</button>
     </div>
-    <div class="modal-source" id="studio-source">Select an article first.</div>
-    <div class="modal-tabs">
-      <button class="modal-tab active" data-type="instagram">① Social Caption</button>
-      <button class="modal-tab" data-type="youtube">② Short Video</button>
-      <button class="modal-tab" data-type="whatsapp">③ WhatsApp</button>
-    </div>
-    <div class="modal-content" id="studio-content"></div>
-    <div class="modal-footer">
-      <button class="modal-btn alt" id="studio-regen">↻ Rebuild Template</button>
-      <button class="modal-btn" id="studio-copy">⎘ Copy to Clipboard</button>
-    </div>
-  </div>
-</div>
-
-<!-- ═══════════ ARTICLE PICKER MODAL (Content Studio) ═══════════ -->
-<div class="modal-overlay" id="picker-overlay">
-  <div class="modal" style="max-width:680px;">
-    <div class="modal-header">
-      <span class="modal-title" id="picker-title">✎ Pick an article</span>
-      <button class="modal-close" id="picker-close">×</button>
-    </div>
-    <div class="picker-body">
+    <div class="modal-body">
       <div class="picker-search-wrap">
-        <span class="search-icon">⌕</span>
-        <input id="picker-search" type="text" placeholder="Filter articles by title or domain…" />
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <label class="sr-only" for="archive-search-input">Search across all archived editions</label>
+        <input id="archive-search-input" type="search" placeholder="Search headlines across all past editions…" />
       </div>
-      <div class="picker-section" id="picker-recent-section" style="display:none;">
-        <div class="picker-section-title">Recently Read (last 5)</div>
-        <div class="picker-list" id="picker-recent-list"></div>
-      </div>
-      <div class="picker-section">
-        <div class="picker-section-title" id="picker-all-title">All Articles</div>
-        <div class="picker-list" id="picker-all-list"></div>
-      </div>
+      <div id="archive-search-results" class="archive-search-results" hidden></div>
+      <div class="picker-section-title" id="archive-modal-list-title">All Published Editions</div>
+      <div class="archive-grid" id="archive-modal-grid"></div>
     </div>
   </div>
 </div>
 
 <!-- ═══════════ HIGHLIGHTS DETAIL MODAL ═══════════ -->
-<div class="modal-overlay" id="highlights-overlay">
-  <div class="modal" style="max-width:680px;">
+<div class="modal-overlay no-print" id="highlights-overlay" role="dialog" aria-modal="true" aria-labelledby="highlights-title">
+  <div class="modal">
     <div class="modal-header">
       <span class="modal-title" id="highlights-title">Articles</span>
-      <button class="modal-close" id="highlights-close">×</button>
+      <button class="modal-close" id="highlights-close" type="button" aria-label="Close highlights modal">×</button>
     </div>
-    <div class="highlights-body">
+    <div class="modal-body">
       <div class="highlights-list" id="highlights-list"></div>
     </div>
   </div>
 </div>
 
-<script>
-/* ═══════════════════════════════════════════════════
-   THEME — system aware with manual override
-═══════════════════════════════════════════════════ */
-(function() {
-  const saved = localStorage.getItem('sd_theme'); // 'light' | 'dark' | null
-  if (saved === 'light' || saved === 'dark') {
-    document.documentElement.setAttribute('data-theme', saved);
-  }
-  document.getElementById('theme-toggle').onclick = () => {
-    const current = document.documentElement.getAttribute('data-theme');
-    let next;
-    if (!current) {
-      // First click: toggle opposite of system
-      const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      next = systemDark ? 'light' : 'dark';
-    } else if (current === 'light') {
-      next = 'dark';
-    } else {
-      next = 'light';
-    }
-    document.documentElement.setAttribute('data-theme', next);
-    localStorage.setItem('sd_theme', next);
-  };
-})();
-
-/* ═══════════════════════════════════════════════════
-   STATE
-═══════════════════════════════════════════════════ */
-const state = {
-  data: null,
-  activeDomain: "all",
-  filterText: "",
-  activeLang: "all",   // language filter: "all" | "en" | "in" | "fr" | "de" | "es" | "pt"
-  selectedArticle: null,
-  outputType: "instagram",
-  generated: "",
-  generating: false,
-  pickerFilter: "",
-  // Last 5 articles the user clicked through to source. Persists across sessions.
-  recentReads: JSON.parse(localStorage.getItem("sd_recent_reads") || "[]"),
-};
-
-/* ═══════════════════════════════════════════════════
-   RECENT READS TRACKING (last 5 articles clicked)
-═══════════════════════════════════════════════════ */
-function addToRecent(article) {
-  if (!article || !article.title) return;
-  // Keep a slim version (no domain prefix duplication, no oversize blobs)
-  const slim = {
-    title: article.title,
-    summary: article.summary || "",
-    source: article.source || "",
-    date: article.date || "",
-    url: article.url || "",
-    significance: article.significance || "",
-    _domain: article._domain || "",
-    _readAt: Date.now(),
-  };
-  // Remove existing entry with same title (so it bubbles to top)
-  state.recentReads = state.recentReads.filter(r => r.title !== slim.title);
-  state.recentReads.unshift(slim);
-  // Cap at 5
-  state.recentReads = state.recentReads.slice(0, 5);
-  try {
-    localStorage.setItem("sd_recent_reads", JSON.stringify(state.recentReads));
-  } catch (e) { /* localStorage full or disabled — silently continue */ }
-}
-
-/* ═══════════════════════════════════════════════════
-   FREE SHARE TEMPLATES (no API key, no paid service)
-   Built locally in the browser from the article fields.
-═══════════════════════════════════════════════════ */
-function whyItMatters(a) {
-  if (a && a.significance && a.significance.trim()) return a.significance.trim();
-  const dom = ((a && a._domain) || "").toLowerCase();
-  if (dom.includes("india")) return "Why it matters: direct relevance for India — its coasts, cities, farms and infrastructure.";
-  if (dom.includes("ocean")) return "Why it matters: ocean change shapes coasts, fisheries, weather and coastal risk.";
-  if (dom.includes("climat")) return "Why it matters: it helps us read a changing climate and plan for its impacts.";
-  if (dom.includes("remote") || dom.includes("gis")) return "Why it matters: better maps and satellite data mean better decisions on the ground.";
-  if (dom.includes("space")) return "Why it matters: space systems quietly power navigation, timing and Earth observation.";
-  if (dom.includes("disaster")) return "Why it matters: early, map-based warning saves lives and reduces damage.";
-  if (dom.includes("cryosphere")) return "Why it matters: ice loss affects sea level, rivers and water security.";
-  if (dom.includes("volcan") || dom.includes("tectonic")) return "Why it matters: understanding Earth's hazards helps communities prepare.";
-  return "Why it matters: Earth science, explained simply — so the map makes sense.";
-}
-function hashtagsFor(a) {
-  const base = ["#SpatialDrift", "#EarthScience", "#Geospatial", "#ScienceExplained"];
-  const dom = ((a && a._domain) || "").toLowerCase();
-  if (dom.includes("india")) base.push("#India", "#ISRO");
-  if (dom.includes("ocean")) base.push("#OceanScience", "#CoastalScience");
-  if (dom.includes("climat")) base.push("#ClimateScience");
-  if (dom.includes("remote") || dom.includes("gis")) base.push("#RemoteSensing", "#GIS");
-  if (dom.includes("space")) base.push("#SpaceTech", "#Satellite");
-  return [...new Set(base)].join(" ");
-}
-const TEMPLATES = {
-  instagram: (a) => `${a.title} 🛰️\n\n${a.summary || ""}\n\n${whyItMatters(a)}\n\nSource: ${a.source || "Original publisher"}${a.url ? "\n" + a.url : ""}\n\nWhat do you think? Comment below 👇\nFollow Spatial Drift for Earth science, explained simply.\n\n${hashtagsFor(a)}`,
-  youtube: (a) => `TITLE:\n${a.title} | Spatial Drift\n\nHOOK (first 2 seconds):\n${a.title}\n\nSCRIPT OUTLINE (50–60s):\n1. Hook: ${a.title}\n2. What happened: ${a.summary || ""}\n3. The science, simply: ${whyItMatters(a)}\n4. Close: Follow Spatial Drift for Earth science, explained simply.\n\nDESCRIPTION:\n${a.summary || ""}\nSource: ${a.source || "Original publisher"}${a.url ? "\n" + a.url : ""}\n\n${hashtagsFor(a)} #Shorts`,
-  whatsapp: (a) => `🌍 *Spatial Drift — Weekly Geospatial Brief*\n\n*${a.title}*\n${a.summary || ""}\n\n${whyItMatters(a)}\n\nSource: ${a.source || "Original publisher"}${a.url ? "\n" + a.url : ""}\n\nRead more: senthil4ocean.github.io/spatial-drift/`,
-};
-
-/* ═══════════════════════════════════════════════════
-   LIVE CLOCK (system time)
-═══════════════════════════════════════════════════ */
-function updateLiveClock() {
-  const now = new Date();
-  const dateStr = now.toLocaleDateString(undefined, {
-    weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'
-  });
-  const timeStr = now.toLocaleTimeString(undefined, {
-    hour: '2-digit', minute: '2-digit', second: '2-digit'
-  });
-  const stripDate = document.getElementById('strip-date');
-  const stripTime = document.getElementById('strip-time');
-  if (stripDate) stripDate.textContent = dateStr;
-  if (stripTime) stripTime.textContent = timeStr;
-}
-updateLiveClock();
-setInterval(updateLiveClock, 1000);
-
-/* ═══════════════════════════════════════════════════
-   LOAD DATA
-═══════════════════════════════════════════════════ */
-async function loadArticles() {
-  try {
-    const resp = await fetch("articles.json?t=" + Date.now());
-    if (!resp.ok) throw new Error("Could not fetch articles.json");
-    state.data = await resp.json();
-    render();
-  } catch (e) {
-    showNoData(e.message);
-  }
-}
-
-function showNoData(msg) {
-  document.getElementById("feed-content").innerHTML = `
-    <div class="empty-full">
-      <div class="icon">📡</div>
-      <p><strong>No data available yet.</strong></p>
-      <p>Run the GitHub Action once to populate <code>articles.json</code>.</p>
-      <p class="small">${esc(msg)}</p>
-    </div>`;
-}
-
-/* ═══════════════════════════════════════════════════
-   RENDER MAIN
-═══════════════════════════════════════════════════ */
-function render() {
-  renderHeader();
-  renderFeed();
-  renderTrending();
-  renderHighlights();
-  bindNavEvents();
-}
-
-function renderHeader() {
-  const d = state.data;
-  const el = document.getElementById('head-update');
-  if (d.generated_iso) {
-    const local = new Date(d.generated_iso);
-    const datePart = local.toLocaleDateString(undefined, {
-      weekday: 'short', day: 'numeric', month: 'short', year: 'numeric'
-    });
-    const timePart = local.toLocaleTimeString(undefined, {
-      hour: '2-digit', minute: '2-digit', hour12: true
-    });
-    el.textContent = `${datePart} · ${timePart}`;
-  } else {
-    el.textContent = 'awaiting first run';
-  }
-}
-
-function renderFeed() {
-  const feed = document.getElementById("feed-content");
-  const domains = state.activeDomain === "all"
-    ? state.data.domains
-    : state.data.domains.filter(d => d.label === state.activeDomain);
-
-  // search filter
-  const q = (state.filterText || '').toLowerCase();
-  const filterArt = a =>
-    !q ||
-    (a.title || "").toLowerCase().includes(q) ||
-    (a.summary || "").toLowerCase().includes(q);
-
-  // language / region filter
-  // Region codes map to domain labels OR source patterns OR lang fields
-  const filterLang = a => {
-    if (state.activeLang === 'all') return true;
-    const dom = (a._domain || '').toLowerCase();
-    const src = (a.source || '').toLowerCase();
-    const lang = (a.lang || 'en').toLowerCase();
-    switch (state.activeLang) {
-      // Region-based: show the dedicated domain
-      case 'in':  return dom.includes('india');
-      case 'isl': return dom.includes('global geospatial') &&
-                         (src.includes('pacific') || src.includes('caribbean') ||
-                          src.includes('island') || src.includes('sopac') ||
-                          src.includes('sprep') || src.includes('spc'));
-      // Region-based AND lang-based hybrids
-      case 'ru':  return lang === 'ru' || src.includes('roscosmos') ||
-                         src.includes('ria novosti') || src.includes('tass') ||
-                         src.includes('scanex');
-      case 'zh':  return lang === 'zh' || src.includes('cnsa') ||
-                         src.includes('xinhua') || src.includes('chinese academy') ||
-                         src.includes('ministry of natural resources china');
-      case 'ja':  return lang === 'ja' || src.includes('jaxa') ||
-                         src.includes('gsi') || src.includes('gsj') ||
-                         src.includes('jamstec') || src.includes('nhk') ||
-                         src.includes('japan times');
-      case 'ko':  return lang === 'ko' || src.includes('kari') ||
-                         src.includes('ngii') || src.includes('kigam') ||
-                         src.includes('yonhap');
-      case 'au':  return lang === 'en-au' || src.includes('geoscience australia') ||
-                         src.includes('csiro') || src.includes('bureau of meteorology') ||
-                         src.includes('linz') || src.includes('niwa') ||
-                         src.includes('the conversation australia');
-      case 'sa':  return lang === 'es' || lang === 'pt' ||
-                         src.includes('inpe') || src.includes('conae') ||
-                         src.includes('igm chile') || src.includes('embrapa') ||
-                         src.includes('agência brasil') || src.includes('el país');
-      // Pure language codes
-      case 'fr':  return lang === 'fr';
-      case 'de':  return lang === 'de';
-      case 'es':  return lang === 'es';
-      case 'pt':  return lang === 'pt';
-      case 'en':  return lang === 'en' || lang === '';
-      default: return true;
-    }
-  };
-
-  // collect all filtered articles
-  const allArts = [];
-  domains.forEach(dom => {
-    dom.articles.filter(filterArt).filter(a => filterLang({...a, _domain: dom.label})).forEach(a => {
-      allArts.push({ ...a, _domain: dom.label });
-    });
-  });
-
-  if (allArts.length === 0) {
-    feed.innerHTML = `
-      <div class="empty-full">
-        <div class="icon">🔍</div>
-        <p>No articles match your filter.</p>
-      </div>`;
-    return;
-  }
-
-  // ── FEATURED article: first article from first non-empty domain ──
-  const featured = allArts[0];
-  const featHasUrl = isValidUrl(featured.url);
-
-  let html = `
-    <div class="featured">
-      <div class="featured-band">
-        <span>▶ Featured Story</span>
-        <span>${esc(featured.date || '')}</span>
-      </div>
-      <div class="featured-content">
-        <div class="featured-domain">${esc(featured._domain || '')}</div>
-        ${featHasUrl
-          ? `<a class="featured-title-link" href="${escAttr(featured.url)}" target="_blank" rel="noopener" data-recent="${escAttr(featured.title)}"><h2 class="featured-title">${esc(featured.title)}</h2></a>`
-          : `<h2 class="featured-title">${esc(featured.title)}</h2>`}
-        <p class="featured-summary">${esc(featured.summary || '')}</p>
-        <div class="featured-meta">
-          <span><strong style="color:var(--accent)">${esc(featured.source || 'Unknown')}</strong></span>
-          <span style="color:var(--accent-3); font-style:italic;">${esc(whyItMatters(featured))}</span>
-          ${featHasUrl ? `<a href="${escAttr(featured.url)}" target="_blank" rel="noopener" data-recent="${escAttr(featured.title)}" style="margin-left:auto;">Open source →</a>` : ''}
-        </div>
-      </div>
-    </div>`;
-
-  // ── DOMAIN SECTIONS (filtered to current selection) ──
-  domains.forEach(dom => {
-    const articles = dom.articles.filter(filterArt);
-    if (articles.length === 0 && state.activeDomain === "all") return;
-
-    html += `<section class="domain-section">
-      <div class="domain-header">
-        <div class="domain-title">${esc(dom.label)}</div>
-        <div class="domain-count">${dom.count} ${dom.count === 1 ? 'article' : 'articles'}</div>
-      </div>
-      <div class="articles-list">`;
-
-    if (articles.length === 0) {
-      html += `<div class="domain-empty">No fresh items this cycle.</div>`;
-    } else {
-      articles.forEach((a) => {
-        if (a === featured) return;
-        const hasUrl = isValidUrl(a.url);
-        // Entire card is a link when URL exists; falls back to non-clickable card otherwise.
-        const openTag = hasUrl
-          ? `<a class="article article-link" href="${escAttr(a.url)}" target="_blank" rel="noopener" data-recent="${escAttr(a.title)}">`
-          : `<article class="article">`;
-        const closeTag = hasUrl ? `</a>` : `</article>`;
-        html += `
-          ${openTag}
-            <span class="article-tag">${esc(dom.label)}</span>
-            <h3 class="article-title">${esc(a.title)}</h3>
-            <p class="article-summary">${esc(a.summary || '')}</p>
-            <div class="article-sig">⟶ ${esc(whyItMatters({...a, _domain: dom.label}))}</div>
-            <div class="article-meta">
-              <span class="src">${esc(a.source || 'Unknown')}</span>
-              <span class="pipe">|</span>
-              <span>${esc(a.date || '')}</span>
-              ${hasUrl ? `<span class="art-open-hint">Open source →</span>` : ''}
-            </div>
-          ${closeTag}`;
-      });
-    }
-    html += `</div></section>`;
-  });
-
-  feed.innerHTML = html;
-
-  // Track recent reads — when any source link is clicked, remember it for the studio picker
-  feed.querySelectorAll('[data-recent]').forEach(el => {
-    el.addEventListener('click', () => {
-      const title = el.getAttribute('data-recent');
-      const article = allArts.find(x => x.title === title);
-      if (article) addToRecent(article);
-    });
-  });
-}
-
-function renderTrending() {
-  const all = state.data.domains.flatMap(d => d.articles.map(a => ({...a, _domain: d.label})));
-  const top = all.slice(0, 5);
-  const ul = document.getElementById('trend-list');
-  if (top.length === 0) {
-    ul.innerHTML = `<li style="color:var(--text-3); font-style:italic;">No articles yet</li>`;
-    return;
-  }
-  ul.innerHTML = top.map((a, i) => {
-    const hasUrl = isValidUrl(a.url);
-    const inner = `<span class="trend-num">${i + 1}.</span>${esc(a.title.slice(0, 80))}${a.title.length > 80 ? '…' : ''}<div class="trend-meta">${esc(a._domain)}</div>`;
-    if (hasUrl) {
-      return `<li><a href="${escAttr(a.url)}" target="_blank" rel="noopener" data-recent="${escAttr(a.title)}">${inner}</a></li>`;
-    }
-    return `<li><span class="no-link">${inner}</span></li>`;
-  }).join('');
-  // Track clicks on Top Stories source links into recent reads
-  ul.querySelectorAll('[data-recent]').forEach(el => {
-    el.addEventListener('click', () => {
-      const title = el.getAttribute('data-recent');
-      const art = top.find(x => x.title === title);
-      if (art) addToRecent(art);
-    });
-  });
-}
-
-function renderHighlights() {
-  const arts = state.data.domains.flatMap(d => d.articles);
-  const keywords = {
-    research: /\b(research|study|paper|findings?|scientist|published|university)\b/i,
-    discovery: /\b(discover|first|new|breakthrough|unveil|reveal|found)\b/i,
-    technology: /\b(satellite|technology|launch|deploy|sensor|AI|platform|tool|system)\b/i,
-  };
-  let r = 0, d = 0, t = 0, links = 0;
-  arts.forEach(a => {
-    const text = (a.title || "") + " " + (a.summary || "");
-    if (keywords.research.test(text)) r++;
-    if (keywords.discovery.test(text)) d++;
-    if (keywords.technology.test(text)) t++;
-    if (isValidUrl(a.url)) links++;
-  });
-  document.getElementById('stat-research').textContent = r;
-  document.getElementById('stat-discovery').textContent = d;
-  document.getElementById('stat-technology').textContent = t;
-  document.getElementById('stat-links').textContent = links;
-}
-
-function syncNav() {
-  document.querySelectorAll('.nav-item').forEach(n => {
-    const isActive = n.getAttribute('data-filter') === state.activeDomain;
-    n.classList.toggle('active', isActive);
-  });
-}
-
-function bindNavEvents() {
-  document.querySelectorAll('.nav-item').forEach(btn => {
-    btn.onclick = () => {
-      state.activeDomain = btn.getAttribute('data-filter');
-      syncNav();
-      renderFeed();
-      document.querySelector('.main-wrap').scrollIntoView({behavior:'smooth', block:'start'});
-    };
-  });
-}
-
-/* ═══════════════════════════════════════════════════
-   STUDIO MODAL
-═══════════════════════════════════════════════════ */
-function openStudio() {
-  const a = state.selectedArticle;
-  if (!a) return;
-  document.getElementById('studio-source').innerHTML = `<strong>From:</strong> ${esc(a.title)}`;
-  // Sync tab highlight to current outputType (set by the sidebar picker)
-  document.querySelectorAll('.modal-tab').forEach(t => {
-    t.classList.toggle('active', t.getAttribute('data-type') === state.outputType);
-  });
-  document.getElementById('studio-overlay').classList.add('show');
-  state.generated = "";
-  generateContent();
-}
-function closeStudio() {
-  document.getElementById('studio-overlay').classList.remove('show');
-  state.selectedArticle = null;
-}
-document.getElementById('studio-close').onclick = closeStudio;
-document.getElementById('studio-overlay').onclick = (e) => {
-  if (e.target.id === 'studio-overlay') closeStudio();
-};
-document.querySelectorAll('.modal-tab').forEach(t => {
-  t.onclick = () => {
-    document.querySelectorAll('.modal-tab').forEach(x => x.classList.remove('active'));
-    t.classList.add('active');
-    state.outputType = t.getAttribute('data-type');
-    state.generated = "";
-    generateContent();
-  };
-});
-document.getElementById('studio-regen').onclick = () => {
-  state.generated = "";
-  generateContent();
-};
-document.getElementById('studio-copy').onclick = () => {
-  if (!state.generated) return;
-  navigator.clipboard.writeText(state.generated);
-  const btn = document.getElementById('studio-copy');
-  btn.textContent = '✓ Copied!';
-  setTimeout(() => btn.textContent = '⎘ Copy to Clipboard', 1800);
-};
-
-function generateContent() {
-  const a = state.selectedArticle;
-  if (!a) return;
-  const make = TEMPLATES[state.outputType] || TEMPLATES.instagram;
-  state.generated = make(a);
-  state.generating = false;
-  renderStudioContent();
-}
-
-function renderStudioContent() {
-  const c = document.getElementById('studio-content');
-  if (state.generating) {
-    c.innerHTML = `
-      <div class="loading-state">
-        <div class="spinner"></div>
-        <span class="loading-text">Building template...</span>
-      </div>`;
-  } else {
-    c.innerHTML = `<pre>${esc(state.generated)}</pre>`;
-  }
-}
-
-/* ═══════════════════════════════════════════════════
-   SIDEBAR ACTIONS
-═══════════════════════════════════════════════════ */
-document.getElementById('qa-refresh').onclick = () => loadArticles();
-
-// Content Studio sidebar buttons — open the article picker
-document.querySelectorAll('.cs-btn').forEach(btn => {
-  btn.onclick = () => {
-    const type = btn.getAttribute('data-cs');
-    openPicker(type);
-  };
-});
-
-/* ═══════════════════════════════════════════════════
-   ARTICLE PICKER (Content Studio flow)
-═══════════════════════════════════════════════════ */
-function openPicker(outputType) {
-  state.outputType = outputType;
-  state.pickerFilter = "";
-  const titles = {
-    instagram: "① Pick an article for Social Caption",
-    youtube:   "② Pick an article for Short Video",
-    whatsapp:  "③ Pick an article for WhatsApp Share",
-  };
-  document.getElementById('picker-title').textContent = titles[outputType] || "Pick an article";
-  document.getElementById('picker-search').value = "";
-  renderPicker();
-  document.getElementById('picker-overlay').classList.add('show');
-  setTimeout(() => document.getElementById('picker-search').focus(), 100);
-}
-function closePicker() {
-  document.getElementById('picker-overlay').classList.remove('show');
-}
-document.getElementById('picker-close').onclick = closePicker;
-document.getElementById('picker-overlay').onclick = (e) => {
-  if (e.target.id === 'picker-overlay') closePicker();
-};
-document.getElementById('picker-search').oninput = (e) => {
-  state.pickerFilter = e.target.value;
-  renderPicker();
-};
-
-function renderPicker() {
-  if (!state.data) return;
-  const q = (state.pickerFilter || '').toLowerCase().trim();
-
-  // ── Recent reads section ──
-  const recentSection = document.getElementById('picker-recent-section');
-  const recentList = document.getElementById('picker-recent-list');
-  const recents = state.recentReads.filter(a =>
-    !q || (a.title || "").toLowerCase().includes(q) ||
-          (a._domain || "").toLowerCase().includes(q) ||
-          (a.source || "").toLowerCase().includes(q)
-  );
-  if (recents.length > 0) {
-    recentSection.style.display = '';
-    recentList.innerHTML = recents.map((a, i) => renderPickerItem(a, 'recent-' + i)).join('');
-    recentList.querySelectorAll('[data-pidx]').forEach(el => {
-      el.onclick = () => {
-        const idx = parseInt(el.getAttribute('data-pidx').split('-')[1], 10);
-        pickArticleAndGenerate(recents[idx]);
-      };
-    });
-  } else {
-    recentSection.style.display = 'none';
-  }
-
-  // ── All articles (filtered by active domain in main view) ──
-  const allTitle = document.getElementById('picker-all-title');
-  const domainScope = state.activeDomain === "all" ? "All Articles" : `Articles in ${state.activeDomain}`;
-  allTitle.textContent = domainScope;
-
-  const domains = state.activeDomain === "all"
-    ? state.data.domains
-    : state.data.domains.filter(d => d.label === state.activeDomain);
-  const all = [];
-  domains.forEach(dom => {
-    dom.articles.forEach(a => all.push({ ...a, _domain: dom.label }));
-  });
-  const filtered = q
-    ? all.filter(a =>
-        (a.title || "").toLowerCase().includes(q) ||
-        (a.summary || "").toLowerCase().includes(q) ||
-        (a._domain || "").toLowerCase().includes(q) ||
-        (a.source || "").toLowerCase().includes(q))
-    : all;
-
-  const list = document.getElementById('picker-all-list');
-  if (filtered.length === 0) {
-    list.innerHTML = `<div class="picker-empty">No articles match your filter.</div>`;
-    return;
-  }
-  list.innerHTML = filtered.map((a, i) => renderPickerItem(a, 'all-' + i)).join('');
-  list.querySelectorAll('[data-pidx]').forEach(el => {
-    el.onclick = () => {
-      const idx = parseInt(el.getAttribute('data-pidx').split('-')[1], 10);
-      pickArticleAndGenerate(filtered[idx]);
-    };
-  });
-}
-function renderPickerItem(a, idx) {
-  return `
-    <button class="picker-item" data-pidx="${esc(idx)}">
-      <div class="picker-item-title">${esc(a.title)}</div>
-      <div class="picker-item-meta">
-        <span class="src">${esc(a.source || 'Unknown')}</span>
-        &nbsp;·&nbsp;<span>${esc(a._domain || '')}</span>
-        &nbsp;·&nbsp;<span>${esc(a.date || '')}</span>
-      </div>
-    </button>`;
-}
-function pickArticleAndGenerate(article) {
-  closePicker();
-  state.selectedArticle = article;
-  state.generated = "";
-  openStudio();
-}
-
-/* ═══════════════════════════════════════════════════
-   TODAY'S HIGHLIGHTS — clickable rows
-═══════════════════════════════════════════════════ */
-const HIGHLIGHT_PATTERNS = {
-  research:   { label: 'Research articles', regex: /\b(research|study|paper|findings?|scientist|published|university)\b/i },
-  discovery:  { label: 'Discoveries',        regex: /\b(discover|first|new|breakthrough|unveil|reveal|found)\b/i },
-  technology: { label: 'Technology',         regex: /\b(satellite|technology|launch|deploy|sensor|AI|platform|tool|system)\b/i },
-  links:      { label: 'Live links',         regex: null },
-};
-
-document.querySelectorAll('.stat-clickable').forEach(btn => {
-  btn.onclick = () => {
-    const which = btn.getAttribute('data-stat');
-    openHighlights(which);
-  };
-});
-
-function openHighlights(which) {
-  const cfg = HIGHLIGHT_PATTERNS[which];
-  if (!cfg || !state.data) return;
-  const arts = state.data.domains.flatMap(d => d.articles.map(a => ({...a, _domain: d.label})));
-  const matches = which === 'links'
-    ? arts.filter(a => isValidUrl(a.url))
-    : arts.filter(a => cfg.regex.test((a.title || "") + " " + (a.summary || "")));
-
-  document.getElementById('highlights-title').textContent = `${cfg.label} (${matches.length})`;
-  const list = document.getElementById('highlights-list');
-  if (matches.length === 0) {
-    list.innerHTML = `<div class="picker-empty">No matching articles in this cycle.</div>`;
-  } else {
-    list.innerHTML = matches.map(a => {
-      const hasUrl = isValidUrl(a.url);
-      const inner = `
-        <div class="h-title">${esc(a.title)}</div>
-        <div class="h-meta">
-          <span class="src">${esc(a.source || 'Unknown')}</span>
-          &nbsp;·&nbsp;<span>${esc(a._domain || '')}</span>
-          &nbsp;·&nbsp;<span>${esc(a.date || '')}</span>
-          ${hasUrl ? '<span class="arrow"> · Open source →</span>' : ''}
-        </div>`;
-      if (hasUrl) {
-        return `<a class="highlights-row" href="${escAttr(a.url)}" target="_blank" rel="noopener" data-recent="${escAttr(a.title)}">${inner}</a>`;
-      }
-      return `<div class="highlights-row">${inner}</div>`;
-    }).join('');
-    // Track clicks from highlights modal into recent reads
-    list.querySelectorAll('[data-recent]').forEach(el => {
-      el.addEventListener('click', () => {
-        const t = el.getAttribute('data-recent');
-        const art = matches.find(x => x.title === t);
-        if (art) addToRecent(art);
-      });
-    });
-  }
-  document.getElementById('highlights-overlay').classList.add('show');
-}
-function closeHighlights() {
-  document.getElementById('highlights-overlay').classList.remove('show');
-}
-document.getElementById('highlights-close').onclick = closeHighlights;
-document.getElementById('highlights-overlay').onclick = (e) => {
-  if (e.target.id === 'highlights-overlay') closeHighlights();
-};
-
-/* ═══════════════════════════════════════════════════
-   SOURCES MODAL (footer)
-═══════════════════════════════════════════════════ */
-// Per-domain trusted source pool, mirrors the Python script.
-const TRUSTED_SOURCES = {
-  "🛰️ Remote Sensing & GIS": [
-    "Nature", "Science", "Remote Sensing of Environment",
-    "IEEE Transactions on Geoscience and Remote Sensing", "MDPI Remote Sensing",
-    "ISPRS Journal of Photogrammetry and Remote Sensing",
-    "International Journal of Geographical Information Science",
-    "Cartography and Geographic Information Science", "Transactions in GIS",
-    "NASA", "ESA", "ISRO", "JAXA", "USGS", "NOAA", "Copernicus",
-    "CNES", "DLR", "KARI (Korea Aerospace Research Institute)",
-    "CNSA (China National Space Administration)", "Roscosmos",
-    "Planet Labs", "Maxar Technologies", "Airbus Defence and Space",
-    "Esri", "Google Maps Platform", "Microsoft Planetary Computer",
-    "OpenStreetMap Foundation", "QGIS", "OGC (Open Geospatial Consortium)",
-    "SpaceNews", "Geospatial World", "GIM International", "Directions Magazine",
-    "Eos (AGU)", "MIT Technology Review", "TechCrunch", "IEEE Spectrum",
-    "Reuters", "BBC Science", "Phys.org", "ScienceDaily"
-  ],
-  "🌡️ Climatology & Atmospheric Science": [
-    "Nature Climate Change", "Science", "Nature Geoscience", "PNAS",
-    "Geophysical Research Letters", "Atmospheric Chemistry and Physics",
-    "Journal of Climate", "Climate Dynamics",
-    "IPCC", "WMO", "NOAA", "NASA Climate", "ECMWF",
-    "UK Met Office", "Copernicus Climate Change Service",
-    "Bureau of Meteorology Australia", "Japan Meteorological Agency",
-    "China Meteorological Administration",
-    "Reuters", "BBC Science", "AP News", "Phys.org", "ScienceDaily",
-    "Carbon Brief", "Inside Climate News"
-  ],
-  "🌊 Oceanography & Marine Science": [
-    "Nature", "Nature Geoscience", "Science",
-    "Journal of Geophysical Research: Oceans", "Ocean Science",
-    "Limnology and Oceanography", "Marine Geology",
-    "NOAA", "NASA Earth Science", "Scripps Institution of Oceanography",
-    "Woods Hole Oceanographic Institution", "WMO",
-    "JAMSTEC", "NIWA (NZ)", "CSIRO",
-    "Reuters", "BBC Science", "AP News", "Phys.org",
-    "Eos (AGU)", "ScienceDaily", "Smithsonian Ocean"
-  ],
-  "🏔️ Plate Tectonics & Seismology": [
-    "Nature Geoscience", "Science", "Geophysical Research Letters",
-    "Seismological Research Letters", "Earth and Planetary Science Letters",
-    "Journal of Geophysical Research: Solid Earth",
-    "USGS Earthquake Hazards", "EMSC", "IRIS", "GFZ Potsdam",
-    "GNS Science (NZ)", "Geoscience Australia",
-    "JMA (Japan Met Agency)", "China Earthquake Networks Center",
-    "KIGAM (Korea Institute of Geoscience and Mineral Resources)",
-    "Reuters", "BBC Science", "AP News", "Phys.org", "ScienceDaily", "Eos (AGU)"
-  ],
-  "🌋 Volcanology": [
-    "Nature Geoscience", "Science", "Journal of Volcanology and Geothermal Research",
-    "Bulletin of Volcanology",
-    "USGS Volcano Hazards Program", "Smithsonian Global Volcanism Program",
-    "INGV (Italy)", "Icelandic Met Office", "VolcanoDiscovery",
-    "JMA (Japan Met Agency)", "Indonesian PVMBG", "Philippine PHIVOLCS",
-    "GNS Science (NZ)", "Geoscience Australia",
-    "Reuters", "BBC Science", "AP News", "Phys.org", "ScienceDaily", "Eos (AGU)"
-  ],
-  "⛏️ Mining & Geology": [
-    "Mining.com", "Mining Magazine", "Mining Journal", "Mining Weekly",
-    "Reuters Mining", "Bloomberg Metals & Mining", "S&P Global Market Intelligence",
-    "USGS Mineral Resources", "BGS (British Geological Survey)",
-    "Geological Survey of Canada", "Geoscience Australia",
-    "KIGAM (Korea Institute of Geoscience and Mineral Resources)",
-    "Geological Survey of Japan (GSJ)", "China Geological Survey",
-    "Nature Geoscience", "Economic Geology", "Ore Geology Reviews",
-    "Geology (GSA)", "Earth and Planetary Science Letters",
-    "Geological Society of America Bulletin",
-    "Quaternary Science Reviews", "Journal of Sedimentary Research",
-    "Financial Times Mining", "Wall Street Journal",
-    "Reuters", "BBC Science", "Smithsonian", "National Geographic",
-    "Phys.org", "ScienceDaily", "Eos (AGU)"
-  ],
-  "🚀 Space & Geodesy": [
-    "SpaceNews", "Spaceflight Now", "Ars Technica Space", "The Space Review",
-    "NASA", "ESA", "ISRO", "JAXA", "CNES", "DLR", "CSA", "Roscosmos",
-    "CNSA (China National Space Administration)",
-    "KARI (Korea Aerospace Research Institute)",
-    "SpaceX", "Blue Origin", "Rocket Lab",
-    "Reuters", "BBC Science", "AP News", "Nature Astronomy",
-    "Sky and Telescope", "Phys.org", "ScienceDaily"
-  ],
-  "🧊 Cryosphere & Polar Science": [
-    "Nature Geoscience", "Nature Climate Change", "Science",
-    "The Cryosphere", "Journal of Glaciology",
-    "Geophysical Research Letters", "Polar Research",
-    "NASA Cryosphere", "NSIDC (National Snow and Ice Data Center)",
-    "NCAR", "Alfred Wegener Institute", "Norwegian Polar Institute",
-    "British Antarctic Survey", "Scott Polar Research Institute",
-    "Reuters", "BBC Science", "AP News", "Phys.org", "ScienceDaily", "Eos (AGU)"
-  ],
-  "🆘 Disaster & Hazard Monitoring": [
-    "UNDRR (UN Office for Disaster Risk Reduction)", "ReliefWeb",
-    "GDACS (Global Disaster Alert and Coordination System)",
-    "IFRC (International Federation of Red Cross)",
-    "WHO Health Emergencies", "IAEA (radiation/nuclear incidents)",
-    "OCHA (UN Office for the Coordination of Humanitarian Affairs)",
-    "NDMA India (National Disaster Management Authority)",
-    "FEMA (US Federal Emergency Management Agency)",
-    "JMA (Japan Meteorological Agency)",
-    "China Earthquake Administration", "NEMA (Nigeria)",
-    "Philippine PHIVOLCS", "Indonesian BNPB",
-    "Emergency Management Australia", "NEMA (New Zealand)",
-    "Defesa Civil Brasil",
-    "USGS Earthquake Hazards", "EMSC", "GNS Science (NZ)",
-    "Copernicus Emergency Management Service", "NASA Disasters Program",
-    "NOAA National Hurricane Center",
-    "Reuters", "AP News", "BBC Science", "Al Jazeera",
-    "Xinhua Science", "RIA Novosti Science", "NHK World Science",
-    "Yonhap News Science", "Agência Brasil", "Agencia EFE Science",
-    "Down to Earth", "The Hindu",
-    "Phys.org", "ScienceDaily"
-  ],
-  "🇮🇳 India": [
-    "ISRO", "NRSC (National Remote Sensing Centre)", "Survey of India",
-    "Ministry of Science and Technology India", "National Informatics Centre India",
-    "The Hindu", "Times of India", "Hindustan Times",
-    "Down to Earth", "The Wire Science", "India Today Science",
-    "Economic Times Tech", "Business Standard Tech", "Livemint",
-    "Geospatial World", "GIM International",
-    "GeoIntelligence India", "Geospatial Media India",
-    "PIB (Press Information Bureau)", "NITI Aayog"
-  ],
-  "🌐 Global Geospatial Intelligence": [
-    "Roscosmos", "RIA Novosti Science", "TASS Science", "SCANEX (Russia)",
-    "CNSA (China National Space Administration)", "Chinese Academy of Sciences",
-    "Ministry of Natural Resources China", "Xinhua Science",
-    "National Geomatics Center of China", "Journal of Remote Sensing China",
-    "JAXA", "Geospatial Information Authority of Japan (GSI)",
-    "Geological Survey of Japan (GSJ)", "JAMSTEC",
-    "NHK World Science", "Japan Times Science",
-    "KARI (Korea Aerospace Research Institute)",
-    "NGII (National Geographic Information Institute Korea)",
-    "KIGAM (Korea Institute of Geoscience and Mineral Resources)",
-    "Yonhap News Science",
-    "Geoscience Australia", "CSIRO", "Bureau of Meteorology Australia",
-    "LINZ (Land Information New Zealand)", "NIWA (NZ)",
-    "The Conversation Australia",
-    "INPE Brazil", "Embrapa Territorial", "CONAE (Argentina)", "IGM Chile",
-    "Agência Brasil", "El País Ciencia", "Agencia EFE Science",
-    "Pacific Community (SPC)",
-    "Pacific Islands Applied Geoscience Commission (SOPAC)",
-    "Secretariat of the Pacific Regional Environment Programme (SPREP)",
-    "Caribbean Community Climate Change Centre",
-    "Al Jazeera Science", "Reuters", "AP News", "Phys.org"
-  ]
-};
-
-function renderSourcesGrid() {
-  const grid = document.getElementById('sources-grid');
-  let html = "";
-  for (const [domain, sources] of Object.entries(TRUSTED_SOURCES)) {
-    html += `<div class="sources-domain-block">
-      <div class="sources-domain-title">${esc(domain)} <span style="color:var(--text-3); font-weight:400; font-size:11px;">· ${sources.length} sources</span></div>
-      <div class="sources-source-list">
-        ${sources.map(s => `<span class="src-pill">${esc(s)}</span>`).join('')}
-      </div>
-    </div>`;
-  }
-  grid.innerHTML = html;
-}
-
-document.getElementById('sources-btn').onclick = () => {
-  renderSourcesGrid();
-  document.getElementById('sources-overlay').classList.add('show');
-};
-document.getElementById('sources-close').onclick = () => {
-  document.getElementById('sources-overlay').classList.remove('show');
-};
-document.getElementById('sources-overlay').onclick = (e) => {
-  if (e.target.id === 'sources-overlay') {
-    document.getElementById('sources-overlay').classList.remove('show');
-  }
-};
-
-/* ═══════════════════════════════════════════════════
-   SEARCH
-═══════════════════════════════════════════════════ */
-document.getElementById('search-input').oninput = (e) => {
-  state.filterText = e.target.value;
-  renderFeed();
-};
-
-/* ═══════════════════════════════════════════════════
-   LANGUAGE SELECTOR
-═══════════════════════════════════════════════════ */
-const LANG_META = {
-  all: { flag: '🌐', label: 'All Regions' },
-  in:  { flag: '🇮🇳', label: 'India' },
-  ru:  { flag: '🇷🇺', label: 'Russia' },
-  zh:  { flag: '🇨🇳', label: 'China' },
-  ja:  { flag: '🇯🇵', label: 'Japan' },
-  ko:  { flag: '🇰🇷', label: 'Korea' },
-  au:  { flag: '🇦🇺', label: 'Australia / NZ' },
-  sa:  { flag: '🌎', label: 'South America' },
-  isl: { flag: '🏝️', label: 'Islands & Pacific' },
-  en:  { flag: '🇬🇧', label: 'English' },
-  fr:  { flag: '🇫🇷', label: 'French' },
-  de:  { flag: '🇩🇪', label: 'German' },
-  es:  { flag: '🇪🇸', label: 'Spanish' },
-  pt:  { flag: '🇧🇷', label: 'Portuguese' },
-};
-
-const langBtn      = document.getElementById('lang-btn');
-const langDropdown = document.getElementById('lang-dropdown');
-const langFlag     = document.getElementById('lang-flag');
-const langLabel    = document.getElementById('lang-label');
-
-langBtn.onclick = (e) => {
-  e.stopPropagation();
-  const isOpen = langDropdown.classList.toggle('open');
-  langBtn.setAttribute('aria-expanded', isOpen);
-};
-
-// Close on outside click
-document.addEventListener('click', () => {
-  langDropdown.classList.remove('open');
-  langBtn.setAttribute('aria-expanded', 'false');
-});
-
-langDropdown.querySelectorAll('.lang-option').forEach(opt => {
-  opt.onclick = (e) => {
-    e.stopPropagation();
-    const lang = opt.getAttribute('data-lang');
-    state.activeLang = lang;
-    // Update button display
-    const meta = LANG_META[lang] || LANG_META.all;
-    langFlag.textContent = meta.flag;
-    langLabel.textContent = meta.label;
-    // Update active state
-    langDropdown.querySelectorAll('.lang-option').forEach(o => o.classList.remove('lang-active'));
-    opt.classList.add('lang-active');
-    // Close dropdown and re-render
-    langDropdown.classList.remove('open');
-    langBtn.setAttribute('aria-expanded', 'false');
-    // If a region-specific domain exists, auto-switch nav to it
-    const REGION_DOMAIN_MAP = {
-      'in':  '🇮🇳 India',
-      'isl': '🌐 Global Geospatial Intelligence',
-      'ru':  '🌐 Global Geospatial Intelligence',
-      'zh':  '🌐 Global Geospatial Intelligence',
-      'ja':  '🌐 Global Geospatial Intelligence',
-      'ko':  '🌐 Global Geospatial Intelligence',
-      'au':  '🌐 Global Geospatial Intelligence',
-      'sa':  '🌐 Global Geospatial Intelligence',
-    };
-    const targetDomain = REGION_DOMAIN_MAP[lang];
-    if (targetDomain) {
-      state.activeDomain = targetDomain;
-      syncNav();
-    } else if (lang === 'all' &&
-               (state.activeDomain === '🇮🇳 India' ||
-                state.activeDomain === '🌐 Global Geospatial Intelligence')) {
-      state.activeDomain = 'all';
-      syncNav();
-    }
-    renderFeed();
-  };
-});
-
-/* ═══════════════════════════════════════════════════
-   UTILS
-═══════════════════════════════════════════════════ */
-function esc(s) {
-  if (s == null) return "";
-  return String(s)
-    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
-}
-function escAttr(s) { return esc(s); }
-function isValidUrl(u) {
-  return typeof u === 'string' && (u.startsWith('http://') || u.startsWith('https://'));
-}
-
-/* ═══════════════════════════════════════════════════
-   INIT
-═══════════════════════════════════════════════════ */
-loadArticles();
-</script>
+<script src="js/app.js"></script>
 </body>
 </html>

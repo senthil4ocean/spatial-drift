@@ -1,0 +1,53 @@
+{
+  "updated_date": "24 December 2026",
+  "editions": [
+    {
+      "id": "2026-12-24",
+      "file": "archive/articles-2026-12-24.json",
+      "display_date": "24 December 2026",
+      "total_articles": 128
+    },
+    {
+      "id": "2026-12-16",
+      "file": "archive/articles-2026-12-16.json",
+      "display_date": "16 December 2026",
+      "total_articles": 60
+    },
+    {
+      "id": "2026-12-01",
+      "file": "archive/articles-2026-12-01.json",
+      "display_date": "01 December 2026",
+      "total_articles": 60
+    },
+    {
+      "id": "2026-11-15",
+      "file": "archive/articles-2026-11-15.json",
+      "display_date": "15 November 2026",
+      "total_articles": 63
+    },
+    {
+      "id": "2026-11-01",
+      "file": "archive/articles-2026-11-01.json",
+      "display_date": "01 November 2026",
+      "total_articles": 62
+    },
+    {
+      "id": "2026-10-15",
+      "file": "archive/articles-2026-10-15.json",
+      "display_date": "15 October 2026",
+      "total_articles": 62
+    },
+    {
+      "id": "2026-10-01",
+      "file": "archive/articles-2026-10-01.json",
+      "display_date": "01 October 2026",
+      "total_articles": 65
+    },
+    {
+      "id": "2026-09-19",
+      "file": "archive/articles-2026-09-19.json",
+      "display_date": "19 September 2026",
+      "total_articles": 67
+    }
+  ]
+}

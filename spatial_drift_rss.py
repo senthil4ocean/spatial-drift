@@ -1,44 +1,41 @@
 #!/usr/bin/env python3
 # ==============================================================================
-#  SPATIAL DRIFT — RSS harvester  (no AI, no API key, no per-token cost)
+#  SPATIAL DRIFT — Weekly RSS Harvester (no AI, no API key, no per-token cost)
 # ==============================================================================
 #
-#  WHY THIS EXISTS
-#  ---------------
-#  The original spatial_drift_alert.py called the Anthropic API with the
-#  server-side web_search tool. That cost money per run and stopped working
-#  when the key died (the 15 Sep 2026 edition shipped 0 articles).
+#  Harvests real Earth-science, remote sensing, GIS, hazard, mining, space,
+#  and India geospatial articles directly from publisher RSS/Atom feeds.
 #
-#  This script replaces the *harvesting* half with plain RSS/Atom feeds:
-#    - Real articles, real URLs, real publication dates, straight from the
-#      publishers. Nothing is generated, so nothing can be hallucinated.
-#    - Zero cost. No key. No quota.
-#    - Writes the SAME articles.json schema the website already reads, so the
-#      GitHub Pages site and your portfolio keep working untouched.
-#    - Sends the SAME Telegram message format as before.
+#  Schedule: Weekly — every Monday at 01:53 UTC (07:23 AM IST).
 #
-#  What it does NOT do: write the one-line "significance" analysis, or
-#  translate non-English items. That judgement needs a model. Those live in
-#  the Claude dashboard artifact, which is refreshed by a scheduled Claude
-#  task on your subscription. This script is the free, always-on backbone.
-#
-#  FEED VERIFICATION
-#  -----------------
-#  Every feed marked  # verified  below was fetched and confirmed to be a real,
-#  working feed on 19 Sep 2026. Feeds marked  # unverified  are published feed
-#  URLs that could not be reached from the sandbox used to write this script
-#  (its egress is allow-listed) but should work from GitHub Actions. If one is
-#  dead, the run does not fail: it is skipped and named in the FEED REPORT at
-#  the end of the log. Prune anything that reports FAIL twice in a row.
+#  Changes in v2.1 (Dec 2026 audit):
+#    - Switched cadence to weekly (RECENCY_DAYS=8 for 1-day cron safety buffer).
+#    - Removed 3 feeds that returned 0 articles across all 7 editions
+#      (Mining Weekly, PIB India, broken Down To Earth /rss/all) and NRCan
+#      Geospatial (1 article in 7 editions, now empty XML).
+#    - Replaced with verified active feeds (Mining Technology, International
+#      Mining, Northern Miner, BGS, ScienceDaily Geology, Down To Earth S3,
+#      Mongabay India, The Hindu Environment, Livemint Science, ISRO/NRSC
+#      Google News RSS, Geoawesomeness, GIM International, Geo Week News,
+#      GIS Lounge, LIDAR Magazine, OpenStreetMap Blog, GPS World, Copernicus
+#      Climate Change, Global EO Agencies Google News RSS, EarthSky).
+#    - Moved Mongabay (global) to SHARED so off-topic wildlife items don't leak
+#      into Global Geospatial Intelligence.
+#    - Added global per-source cap (MAX_PER_SOURCE_GLOBAL=4) alongside
+#      MAX_PER_SOURCE=2 per domain for stronger source diversity.
+#    - Cleaned WordPress RSS boilerplate ("The post ... appeared first on ...").
+#    - Exported published_iso and live feed_health into articles.json so the
+#      website Sources modal & Feed Health card stay synced automatically.
+#    - Automatically updates docs/sitemap.xml <lastmod>.
 #
 #  ENV
 #  ---
-#    TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID   required to send; otherwise the
-#                                           message is printed and not sent
-#    RECENCY_DAYS      default 15
-#    MAX_PER_DOMAIN    default 8
-#    MAX_PER_SOURCE    default 2
-#    SKIP_TELEGRAM     set to 1 to build JSON only
+#    TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID   required to send; otherwise printed
+#    RECENCY_DAYS            default 8 (weekly + 1 day buffer)
+#    MAX_PER_DOMAIN          default 8
+#    MAX_PER_SOURCE          default 2 (per domain)
+#    MAX_PER_SOURCE_GLOBAL   default 4 (across entire edition)
+#    SKIP_TELEGRAM           set to 1 to build JSON only
 # ==============================================================================
 
 import os
@@ -47,8 +44,11 @@ import sys
 import json
 import time
 import html
-import hashlib
+import shutil
+import concurrent.futures
 from pathlib import Path
+from email.utils import format_datetime
+from xml.sax.saxutils import escape as xml_esc
 from datetime import datetime, timezone, timedelta
 
 try:
@@ -62,88 +62,126 @@ except ImportError:
 
 # ------------------------------------------------------------------ settings --
 IST = timezone(timedelta(hours=5, minutes=30))
-RECENCY_DAYS   = int(os.environ.get("RECENCY_DAYS", "15"))
-MAX_PER_DOMAIN = int(os.environ.get("MAX_PER_DOMAIN", "8"))
-MAX_PER_SOURCE = int(os.environ.get("MAX_PER_SOURCE", "2"))
-SKIP_TELEGRAM  = os.environ.get("SKIP_TELEGRAM", "") == "1"
-TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
-TELEGRAM_CHAT_ID   = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
-TELEGRAM_MSG_LIMIT = 4096
-FETCH_TIMEOUT = 30
-UA = "Mozilla/5.0 (compatible; SpatialDriftBot/2.0; +https://github.com/senthil4ocean/spatial-drift)"
+RECENCY_DAYS          = int(os.environ.get("RECENCY_DAYS", "8"))
+MAX_PER_DOMAIN        = int(os.environ.get("MAX_PER_DOMAIN", "12"))
+MAX_PER_SOURCE        = int(os.environ.get("MAX_PER_SOURCE", "2"))
+MAX_PER_SOURCE_GLOBAL = int(os.environ.get("MAX_PER_SOURCE_GLOBAL", "4"))
+MAX_PER_GNEWS_DOMAIN  = int(os.environ.get("MAX_PER_GNEWS_DOMAIN", "8"))
+SKIP_TELEGRAM         = os.environ.get("SKIP_TELEGRAM", "") == "1"
+TELEGRAM_BOT_TOKEN      = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+TELEGRAM_CHAT_ID        = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+TELEGRAM_TOP_PER_DOMAIN = int(os.environ.get("TELEGRAM_TOP_PER_DOMAIN", "2"))
+TELEGRAM_MSG_LIMIT      = 4096
+TELEGRAM_SAFE_LIMIT     = 3900
+FETCH_TIMEOUT         = 18
+FETCH_WORKERS         = 8
+SITE_URL              = "https://senthil4ocean.github.io/spatial-drift/"
+UA = "Mozilla/5.0 (compatible; SpatialDriftBot/2.1; +https://github.com/senthil4ocean/spatial-drift)"
 
-ROOT        = Path(__file__).resolve().parent
-DATA_DIR    = ROOT / "data"
-DOCS_DIR    = ROOT / "docs"
-ARCHIVE_DIR = DATA_DIR / "archive"
+ROOT             = Path(__file__).resolve().parent
+DATA_DIR         = ROOT / "data"
+DOCS_DIR         = ROOT / "docs"
+ARCHIVE_DIR      = DATA_DIR / "archive"
+DOCS_ARCHIVE_DIR = DOCS_DIR / "archive"
 
 # --------------------------------------------------------------------- feeds --
-# Feeds whose entire output belongs to one domain.
+# Feeds whose entire output belongs to one domain (verified Dec 2026 unless noted).
 DEDICATED = {
-    "Plate Tectonics & Seismology": [
-        ("USGS Earthquakes M4.5+", "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.atom"),  # verified
-    ],
-    "Volcanology": [
-        ("Smithsonian GVP Weekly Volcanic Activity", "https://volcano.si.edu/news/WeeklyVolcanoRSS.xml"),  # verified
-        ("The Watchers", "https://watchers.news/feed/"),  # verified
-    ],
-    "Disaster & Hazard Monitoring": [
-        ("GDACS", "https://www.gdacs.org/xml/rss.xml"),  # verified
-        ("Copernicus Emergency Management Service", "https://mapping.emergency.copernicus.eu/latest/feed/"),  # verified
-        ("ReliefWeb", "https://reliefweb.int/updates/rss.xml"),  # unverified - 403 from sandbox, works publicly
-    ],
-    "Mining & Geology": [
-        ("MINING.COM", "https://www.mining.com/feed/"),  # verified
-        ("Mining Weekly", "https://www.miningweekly.com/page/rss-feed/feed:latest-news"),  # verified
-        ("Natural Resources Canada Geospatial", "https://natural-resources.canada.ca/science-data/science-research/geomatics/geospatial-news/rss.xml"),  # verified
-    ],
-    "Space & Geodesy": [
-        ("Spaceflight Now", "https://spaceflightnow.com/feed/"),  # verified
-        ("NASA JPL", "https://www.jpl.nasa.gov/feeds/news/"),  # verified
-        ("Phys.org Space", "https://phys.org/rss-feed/space-news/"),  # verified
-        ("ScienceDaily Space", "https://www.sciencedaily.com/rss/space_time.xml"),  # verified
-        ("SpaceNews", "https://spacenews.com/feed/"),  # unverified - robots-blocked from sandbox
-    ],
     "Remote Sensing & GIS": [
-        ("NASA Science Earth", "https://science.nasa.gov/feed/?science_org=19791%2C22453"),  # verified
-        ("ESA Observing the Earth", "https://www.esa.int/rssfeed/Our_Activities/Observing_the_Earth"),  # verified
-        ("Geospatial World", "https://www.geospatialworld.net/feed/"),  # verified
-    ],
-    "Oceanography & Marine Science": [
-        ("NOAA Ocean Service", "https://oceanservice.noaa.gov/rss/nosnews.xml"),  # verified
-        ("Woods Hole (WHOI)", "https://www.whoi.edu/feed/"),  # verified
-    ],
-    "Cryosphere & Polar Science": [
-        ("The Cryosphere (Copernicus)", "https://tc.copernicus.org/xml/rss2_0.xml"),  # verified
+        ("Geoawesomeness", "https://geoawesomeness.com/feed/"),                                          # verified 2026-12-24
+        ("GIM International", "https://www.gim-international.com/rss"),                                  # verified 2026-12-24
+        ("Geo Week News", "https://www.geoweeknews.com/feed"),                                           # verified 2026-12-24
+        ("GIS Lounge", "https://www.gislounge.com/feed/"),                                               # verified 2026-12-24
+        ("LIDAR Magazine", "https://lidarmag.com/feed/"),                                                # verified 2026-12-24
+        ("OpenStreetMap Blog", "https://blog.openstreetmap.org/feed/"),                                  # verified 2026-12-24
+        ("Geospatial World", "https://www.geospatialworld.net/feed/"),                                   # verified 2026-12-24
+        ("NASA Science Earth", "https://science.nasa.gov/feed/?science_org=19791%2C22453"),              # active in archives
+        ("ESA Observing the Earth", "https://www.esa.int/rssfeed/Our_Activities/Observing_the_Earth"),   # watch: 404 on 2026-12-24
     ],
     "Climatology & Atmospheric Science": [
-        ("Nature Climate Change", "https://www.nature.com/nclimate.rss"),  # verified
-        ("Carbon Brief", "https://www.carbonbrief.org/feed/"),  # verified
+        ("Nature Climate Change", "https://www.nature.com/nclimate.rss"),                                # verified (RSS 1.0)
+        ("Carbon Brief", "https://www.carbonbrief.org/feed/"),                                           # verified 2026-12-24
+        ("Copernicus Climate Change", "https://climate.copernicus.eu/rss.xml"),                          # verified 2026-12-24
+    ],
+    "Oceanography & Marine Science": [
+        ("NOAA Ocean Service", "https://oceanservice.noaa.gov/rss/nosnews.xml"),                         # active in archives
+        ("Woods Hole (WHOI)", "https://www.whoi.edu/feed/"),                                             # active in archives
+        ("ScienceDaily Oceanography", "https://www.sciencedaily.com/rss/earth_climate/oceanography.xml"),  # verified 2026-12-24
+        ("Oceanography (Google News)", "https://news.google.com/rss/search?q=(oceanography+OR+%22sea+level%22+OR+%22deep+sea%22+OR+%22coral+reef%22+OR+AMOC)+when:8d&hl=en-US&gl=US&ceid=US:en"),  # verified 2026-12-24
+    ],
+    "Plate Tectonics & Seismology": [
+        ("USGS Earthquakes M4.5+", "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.atom"),  # verified 2026-12-24
+        ("USGS Significant Earthquakes", "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_month.atom"),  # verified 2026-12-24
+        ("ScienceDaily Earthquakes", "https://www.sciencedaily.com/rss/earth_climate/earthquakes.xml"),  # verified 2026-12-24
+        ("Seismology (Google News)", "https://news.google.com/rss/search?q=(earthquake+OR+seismic+OR+subduction+OR+tectonic+OR+tsunami)+(research+OR+USGS)+when:8d&hl=en-US&gl=US&ceid=US:en"),  # verified 2026-12-24
+    ],
+    "Volcanology": [
+        ("Smithsonian GVP Weekly Volcanic Activity", "https://volcano.si.edu/news/WeeklyVolcanoRSS.xml"),  # verified 2026-12-24
+        ("The Watchers", "https://watchers.news/feed/"),                                                 # verified 2026-12-24
+        ("ScienceDaily Volcanoes", "https://www.sciencedaily.com/rss/earth_climate/volcanoes.xml"),      # verified 2026-12-24
+        ("Volcanology (Google News)", "https://news.google.com/rss/search?q=(volcano+OR+eruption+OR+magma+OR+caldera+OR+lava)+(USGS+OR+monitoring+OR+research+OR+satellite+OR+observatory+OR+ash)+when:8d&hl=en-US&gl=US&ceid=US:en"),  # verified 2026-12-24
+    ],
+    "Mining & Geology": [
+        # Removed: Mining Weekly (0 items in 7 runs), NRCan Geospatial (1 item in 7 runs, empty XML)
+        ("MINING.COM", "https://www.mining.com/feed/"),                                                  # verified 2026-12-24
+        ("Mining Technology", "https://www.mining-technology.com/feed/"),                                # verified 2026-12-24
+        ("International Mining", "https://im-mining.com/feed/"),                                         # verified 2026-12-24
+        ("The Northern Miner", "https://www.northernminer.com/feed/"),                                   # verified 2026-12-24
+        ("British Geological Survey", "https://www.bgs.ac.uk/feed/"),                                    # verified 2026-12-24
+        ("ScienceDaily Geology", "https://www.sciencedaily.com/rss/earth_climate/geology.xml"),          # verified 2026-12-24
+    ],
+    "Space & Geodesy": [
+        ("Spaceflight Now", "https://spaceflightnow.com/feed/"),                                         # verified 2026-12-24
+        ("NASA JPL", "https://www.jpl.nasa.gov/feeds/news/"),                                            # verified 2026-12-24
+        ("GPS World", "https://www.gpsworld.com/feed/"),                                                 # verified 2026-12-24
+        ("Phys.org Space", "https://phys.org/rss-feed/space-news/"),                                     # verified 2026-12-24
+        ("ScienceDaily Space", "https://www.sciencedaily.com/rss/space_time.xml"),                       # verified 2026-12-24
+        ("SpaceNews", "https://spacenews.com/feed/"),                                                    # active in archives
+        ("Space & Geodesy (Google News)", "https://news.google.com/rss/search?q=(geodesy+OR+GNSS+OR+Galileo+OR+BeiDou+OR+NavIC+OR+%22synthetic+aperture+radar%22+OR+Landsat+OR+Sentinel)+when:8d&hl=en-US&gl=US&ceid=US:en"),  # verified 2026-12-24
+    ],
+    "Cryosphere & Polar Science": [
+        ("The Cryosphere (Copernicus)", "https://tc.copernicus.org/xml/rss2_0.xml"),                     # verified 2026-12-24
+        ("Eye on the Arctic", "https://www.rcinet.ca/eye-on-the-arctic/feed/"),                          # verified 2026-12-24
+        ("ScienceDaily Ice & Polar", "https://www.sciencedaily.com/rss/earth_climate/ice_ages.xml"),     # verified 2026-12-24
+        ("Cryosphere & Polar (Google News)", "https://news.google.com/rss/search?q=(%22ice+sheet%22+OR+%22sea+ice%22+OR+permafrost+OR+glacier+OR+Antarctic+OR+Greenland)+(melt+OR+study+OR+climate+OR+satellite+OR+research+OR+NASA+OR+ESA)+when:8d&hl=en-US&gl=US&ceid=US:en"),  # verified 2026-12-24
+    ],
+    "Disaster & Hazard Monitoring": [
+        ("GDACS", "https://www.gdacs.org/xml/rss.xml"),                                                  # verified 2026-12-24
+        ("Copernicus Emergency Management Service", "https://mapping.emergency.copernicus.eu/latest/feed/"),  # verified 2026-12-24
+        ("ReliefWeb", "https://reliefweb.int/updates/rss.xml"),                                          # active in archives
+        ("ScienceDaily Natural Disasters", "https://www.sciencedaily.com/rss/earth_climate/natural_disasters.xml"),  # verified 2026-12-24
+        ("Disaster Monitoring (Google News)", "https://news.google.com/rss/search?q=(flood+OR+landslide+OR+cyclone+OR+hurricane+OR+typhoon+OR+wildfire)+(satellite+OR+mapping+OR+%22early+warning%22+OR+evacuation+OR+emergency)+when:8d&hl=en-US&gl=US&ceid=US:en"),  # verified 2026-12-24
     ],
     "India": [
-        # India is the weakest feed area: ISRO publishes no feed, and several
-        # Indian outlets block automated fetches. These are published feed URLs
-        # that should work from GitHub Actions; check the FEED REPORT.
-        ("PIB India", "https://www.pib.gov.in/ViewRss.aspx?reg=1&lang=1"),  # unverified - feed valid, was empty at check
-        ("The Hindu Sci-Tech", "https://www.thehindu.com/sci-tech/feeder/default.rss"),  # unverified - blocked from sandbox
-        ("Down To Earth", "https://www.downtoearth.org.in/rss/all"),  # unverified
-        ("Indian Express Technology", "https://indianexpress.com/section/technology/feed/"),  # unverified - blocked from sandbox
+        # Removed: PIB India (0 items in 7 runs, HTTP 403), old Down To Earth /rss/all (0 items, HTTP 404),
+        # and generic gadget-heavy Indian Express Technology / The Hindu Sci-Tech (replaced with Science & Environment feeds).
+        ("The Hindu Science", "https://www.thehindu.com/sci-tech/science/feeder/default.rss"),                  # verified 2026-12-24
+        ("The Hindu Environment", "https://www.thehindu.com/sci-tech/energy-and-environment/feeder/default.rss"),  # verified 2026-12-24
+        ("Down To Earth", "https://prod-qt-images.s3.amazonaws.com/production/downtoearth/feed.xml"),            # verified 2026-12-24
+        ("Mongabay India", "https://india.mongabay.com/feed/"),                                                  # verified 2026-12-24
+        ("Livemint Science", "https://www.livemint.com/rss/science"),                                            # verified 2026-12-24
+        ("ISRO & NRSC (Google News)", "https://news.google.com/rss/search?q=(ISRO+OR+NRSC+OR+Bhuvan+OR+NavIC+OR+SVAMITVA)+India+when:8d&hl=en-IN&gl=IN&ceid=IN:en"),  # verified 2026-12-24
+        ("India Geospatial (Google News)", "https://news.google.com/rss/search?q=India+(geospatial+OR+GIS+OR+%22remote+sensing%22+OR+%22earth+observation%22+OR+landslide+OR+cyclone)+when:8d&hl=en-IN&gl=IN&ceid=IN:en"),  # verified 2026-12-24
     ],
     "Global Geospatial Intelligence": [
-        ("Mongabay", "https://news.mongabay.com/feed/"),  # verified
+        # Moved Mongabay global to SHARED so non-geospatial wildlife stories require keyword match.
+        ("Global EO Agencies (Google News)", "https://news.google.com/rss/search?q=(ESA+OR+NASA+OR+JAXA+OR+CNSA+OR+INPE+OR+CSIRO+OR+Copernicus)+(%22earth+observation%22+OR+satellite+OR+geospatial+OR+mapping)+when:8d&hl=en-US&gl=US&ceid=US:en"),  # verified 2026-12-24
+        ("Global Satellite Mapping (Google News)", "https://news.google.com/rss/search?q=(%22earth+observation%22+OR+%22geospatial+intelligence%22+OR+%22satellite+mapping%22+OR+%22digital+twin%22+Earth)+when:8d&hl=en-US&gl=US&ceid=US:en"),  # verified 2026-12-24
     ],
 }
 
 # General science feeds, routed to a domain by keyword match.
 SHARED = [
-    ("Phys.org Earth", "https://phys.org/rss-feed/earth-news/"),                 # verified
-    ("ScienceDaily Earth & Climate", "https://www.sciencedaily.com/rss/earth_climate.xml"),  # verified
-    ("Nature", "https://www.nature.com/nature.rss"),                             # verified
-    ("Nature Geoscience", "https://www.nature.com/ngeo.rss"),                    # verified
-    ("Eos (AGU)", "https://eos.org/feed"),                                       # verified
+    ("Phys.org Earth", "https://phys.org/rss-feed/earth-news/"),                                         # verified 2026-12-24
+    ("ScienceDaily Earth & Climate", "https://www.sciencedaily.com/rss/earth_climate.xml"),              # verified 2026-12-24
+    ("Nature", "https://www.nature.com/nature.rss"),                                                     # verified (RSS 1.0)
+    ("Nature Geoscience", "https://www.nature.com/ngeo.rss"),                                            # verified (RSS 1.0)
+    ("Eos (AGU)", "https://eos.org/feed"),                                                               # verified 2026-12-24
+    ("EarthSky", "https://earthsky.org/feed/"),                                                          # verified 2026-12-24
+    ("Mongabay", "https://news.mongabay.com/feed/"),                                                     # verified 2026-12-24
 ]
 
-# Domain order, emoji, and the keywords used to route SHARED items.
+# Domain display order, emoji, and keywords used to route SHARED items.
 DOMAINS = [
     ("🛰️", "Remote Sensing & GIS",
      "satellite imagery|earth observation|remote sensing|lidar|synthetic aperture|\\bsar\\b|hyperspectral|"
@@ -158,7 +196,7 @@ DOMAINS = [
      "altimetry|argo float|fisher|seagrass|mangrove|plankton|reef"),
     ("🏔️", "Plate Tectonics & Seismology",
      "earthquake|seismic|seismolog|tectonic|fault|subduction|mantle|rupture|aftershock|tsunami|"
-     "crustal deformation|magnitude [0-9]|geodesy|\\bgnss\\b"),
+     "crustal deformation|magnitude [0-9]|\\bgnss\\b"),
     ("🌋", "Volcanology",
      "volcan|eruption|lava|magma|ash plume|pyroclastic|caldera|fumarole|\\bvei\\b"),
     ("⛏️", "Mining & Geology",
@@ -182,31 +220,60 @@ DOMAINS = [
      "brazil|\\binpe\\b|argentina|conae|australia|csiro|new zealand|\\blinz\\b|pacific island|caribbean"),
 ]
 
-# ROUTING PRIORITY — which domain claims a shared-feed item when several match.
-#
-# This is deliberately NOT the display order above. The thematic domains use
-# broad keywords ("remote sensing", "satellite imagery"), so if they were tried
-# first they would swallow the region-scoped domains: an ISRO remote-sensing
-# story would file under Remote Sensing & GIS and never reach India. Most
-# specific first, broadest (Remote Sensing & GIS) last.
+# Routing priority for SHARED items: specific events & regions first, then
+# Remote Sensing & GIS before broader science catch-alls.
 ROUTE_ORDER = [
-    "Disaster & Hazard Monitoring",      # event-driven, unambiguous
+    "Disaster & Hazard Monitoring",
     "Volcanology",
     "Plate Tectonics & Seismology",
-    "India",                             # region-scoped, and the reader's priority
+    "India",
     "Global Geospatial Intelligence",
+    "Remote Sensing & GIS",
     "Cryosphere & Polar Science",
     "Oceanography & Marine Science",
     "Climatology & Atmospheric Science",
     "Space & Geodesy",
     "Mining & Geology",
-    "Remote Sensing & GIS",              # broadest — catch-all
 ]
 
-# The Global domain must not hoover up every story that merely mentions a
-# country, so it requires a region term AND a geospatial term.
-GLOBAL_GEO_TERMS = ("satellit|remote sensing|earth observation|geospatial|mapping|cartograph|"
-                    "\\bgis\\b|geodes|survey|imagery|\\bsar\\b|lidar|land cover|deforestation")
+GLOBAL_GEO_TERMS = (
+    "satellit|remote sensing|earth observation|geospatial|mapping|cartograph|"
+    "\\bgis\\b|geodes|survey|imagery|\\bsar\\b|lidar|land cover|deforestation"
+)
+
+# Optional relevance filter regex for feeds that occasionally include off-topic
+# lifestyle/promotional items.
+SOURCE_FILTER = {
+    "The Hindu Science": re.compile(
+        r"earth|climate|ocean|marine|weather|monsoon|space|isro|satellite|asteroid|planet|"
+        r"earthquake|volcan|glacier|geolog|mineral|forest|biodivers|flood|drought|cyclone|"
+        r"emission|carbon|environment|soil|river|coastal|mapping|gis|lidar|radar|science",
+        re.IGNORECASE,
+    ),
+    "Livemint Science": re.compile(
+        r"earth|climate|ocean|space|isro|nasa|satellite|earthquake|volcan|glacier|geolog|"
+        r"mineral|monsoon|cyclone|flood|emission|environment|arctic|antarctic|solar",
+        re.IGNORECASE,
+    ),
+}
+
+# Promotional / spam title patterns to skip (e.g., "call for submissions")
+SKIP_TITLE_RE = re.compile(
+    r"(share your story|looking for authentic content|webinar registration|sponsored post|register now for|santa.?s|glacier bank|trading cards)",
+    re.IGNORECASE,
+)
+
+# Metaphorical keyword exclusions so science/news puns don't enter physical domains
+DOMAIN_EXCLUSIONS = {
+    "Plate Tectonics & Seismology": re.compile(
+        r"\b(molecular|economic|political|cultural|financial|literary|electoral|social|corporate|protein|enzyme)\s+(earthquake|seismic|tsunami|fault line)s?\b",
+        re.IGNORECASE,
+    ),
+    "Volcanology": re.compile(
+        r"\b(political|economic|social)\s+(volcano|eruption)s?\b",
+        re.IGNORECASE,
+    ),
+}
 
 # --------------------------------------------------------------- utilities ----
 def now_ist():
@@ -215,12 +282,22 @@ def now_ist():
 def esc_html(t):
     return html.escape(str(t or ""), quote=False)
 
+BOILERPLATE_PATTERNS = [
+    re.compile(r"\s*The post\s+.+?\s+appeared first on\s+.+?\.?\s*$", re.IGNORECASE),
+    re.compile(r"\s*Read more\s+on\s+.+?\.?\s*$", re.IGNORECASE),
+    re.compile(r"\s*Continue reading\s*(\.\.\.|…)?\s*$", re.IGNORECASE),
+    re.compile(r"\s*\[(?:\.\.\.|…)\]\s*$"),
+    re.compile(r"\s*\[\s*…\s*\]\s*"),
+]
+
 def clean_text(t, limit=420):
     if not t:
         return ""
-    t = re.sub(r"<[^>]+>", " ", str(t))          # strip markup
+    t = re.sub(r"<[^>]+>", " ", str(t))          # strip HTML markup
     t = html.unescape(t)
     t = re.sub(r"\s+", " ", t).strip()
+    for pat in BOILERPLATE_PATTERNS:
+        t = pat.sub("", t).strip()
     if len(t) > limit:
         cut = t[:limit].rsplit(" ", 1)[0]
         t = cut + "…"
@@ -244,26 +321,174 @@ def entry_datetime(e):
 
 def fetch_feed(url):
     """Fetch with a real UA, then hand the bytes to feedparser."""
-    r = requests.get(url, timeout=FETCH_TIMEOUT,
-                     headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*"})
+    r = requests.get(
+        url,
+        timeout=FETCH_TIMEOUT,
+        headers={
+            "User-Agent": UA,
+            "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*",
+        },
+    )
     r.raise_for_status()
     return feedparser.parse(r.content)
 
-# ------------------------------------------------------------------ harvest ---
-feed_report = []   # (source, url, status, item_count)
+def extract_publisher(entry, fallback_source, raw_title):
+    """For Google News RSS items, extract real publisher name from <source> and strip trailing suffix."""
+    pub_name = fallback_source
+    cleaned_title = raw_title
+    if "Google News" in fallback_source:
+        src_obj = entry.get("source")
+        src_title = ""
+        if isinstance(src_obj, dict):
+            src_title = (src_obj.get("title") or "").strip()
+        elif hasattr(src_obj, "get"):
+            src_title = (src_obj.get("title") or "").strip()
+        if src_title:
+            pub_name = src_title
+            suffix = f" - {src_title}"
+            if cleaned_title.endswith(suffix):
+                cleaned_title = cleaned_title[: -len(suffix)].strip()
+        elif " - " in cleaned_title:
+            parts = cleaned_title.rsplit(" - ", 1)
+            if 2 <= len(parts[1]) <= 45:
+                cleaned_title, pub_name = parts[0].strip(), parts[1].strip()
+    return pub_name, cleaned_title
 
-def harvest(source, url):
+def build_rss_feed(payload, all_articles_sorted):
+    """Generate standards-compliant RSS 2.0 feed (docs/feed.xml)."""
+    now_rfc = format_datetime(datetime.now(timezone.utc))
+    items_xml = []
+    for a in all_articles_sorted[:50]:
+        link = a.get("url") or SITE_URL
+        title = a.get("title") or ""
+        desc = a.get("summary") or ""
+        src = a.get("source") or ""
+        dom = a.get("_domain") or ""
+        meta_line = f"{src} · {dom}" if src and dom else (src or dom)
+        full_desc = f"{desc}\n\n{meta_line}".strip() if desc else meta_line
+        pub_rfc = now_rfc
+        if a.get("published_iso"):
+            try:
+                pub_rfc = format_datetime(datetime.fromisoformat(a["published_iso"].replace("Z", "+00:00")))
+            except Exception:
+                pass
+        guid_str = link
+        items_xml.append(
+            "    <item>\n"
+            f"      <title>{xml_esc(title)}</title>\n"
+            f"      <link>{xml_esc(link)}</link>\n"
+            f"      <guid isPermaLink=\"true\">{xml_esc(guid_str)}</guid>\n"
+            f"      <pubDate>{pub_rfc}</pubDate>\n"
+            f"      <category>{xml_esc(dom)}</category>\n"
+            f"      <description>{xml_esc(full_desc)}</description>\n"
+            "    </item>"
+        )
+    rss = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        '  <channel>\n'
+        '    <title>SpatialDrift — Weekly Geospatial Brief</title>\n'
+        f'    <link>{xml_esc(SITE_URL)}</link>\n'
+        f'    <atom:link href="{xml_esc(SITE_URL + "feed.xml")}" rel="self" type="application/rss+xml" />\n'
+        '    <description>Explore · Analyze · Anticipate. Weekly Earth science, remote sensing, GIS, hazard monitoring, space geodesy, and India geospatial brief.</description>\n'
+        '    <language>en</language>\n'
+        f'    <lastBuildDate>{now_rfc}</lastBuildDate>\n'
+        f'    <image><url>{xml_esc(SITE_URL + "assets/icon-192.png")}</url><title>SpatialDrift</title><link>{xml_esc(SITE_URL)}</link></image>\n'
+        + "\n".join(items_xml) + "\n"
+        '  </channel>\n'
+        '</rss>\n'
+    )
+    (DOCS_DIR / "feed.xml").write_text(rss, encoding="utf-8")
+
+def build_json_feed(payload, all_articles_sorted):
+    """Generate JSON Feed 1.1 (docs/feed.json)."""
+    jf = {
+        "version": "https://jsonfeed.org/version/1.1",
+        "title": "SpatialDrift — Weekly Geospatial Brief",
+        "home_page_url": SITE_URL,
+        "feed_url": SITE_URL + "feed.json",
+        "icon": SITE_URL + "assets/icon-512.png",
+        "favicon": SITE_URL + "assets/favicon-64.png",
+        "description": "Explore · Analyze · Anticipate. Weekly Earth science and spatial technology brief.",
+        "language": "en",
+        "items": [
+            {
+                "id": a.get("url") or f"{SITE_URL}#{norm_title(a.get('title'))}",
+                "url": a.get("url") or SITE_URL,
+                "title": a.get("title") or "",
+                "content_text": a.get("summary") or a.get("title") or "",
+                "date_published": a.get("published_iso") or payload.get("generated_at_utc"),
+                "tags": [t for t in [a.get("_domain"), a.get("source")] if t],
+            }
+            for a in all_articles_sorted[:50]
+        ],
+    }
+    (DOCS_DIR / "feed.json").write_text(json.dumps(jf, ensure_ascii=False, indent=2), encoding="utf-8")
+
+def sync_public_archive():
+    """Mirror data/archive/*.json to docs/archive/ (stripping private feed_health) and write index.json."""
+    DOCS_ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
+    entries = []
+    for src_path in sorted(ARCHIVE_DIR.glob("articles-*.json"), reverse=True):
+        try:
+            obj = json.loads(src_path.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        edition_id = src_path.stem.replace("articles-", "")
+        public_obj = {k: v for k, v in obj.items() if k != "feed_health"}
+        dest = DOCS_ARCHIVE_DIR / src_path.name
+        dest.write_text(json.dumps(public_obj, ensure_ascii=False, indent=2), encoding="utf-8")
+        # Format clean date label without time
+        date_label = edition_id
+        try:
+            dt = datetime.strptime(edition_id, "%Y-%m-%d")
+            date_label = dt.strftime("%d %B %Y")
+        except Exception:
+            pass
+        entries.append({
+            "id": edition_id,
+            "file": f"archive/{src_path.name}",
+            "display_date": date_label,
+            "total_articles": (obj.get("stats") or {}).get("total_articles", 0),
+        })
+    manifest = {
+        "updated_date": datetime.now(IST).strftime("%d %B %Y"),
+        "editions": entries,
+    }
+    (DOCS_ARCHIVE_DIR / "index.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+    return len(entries)
+
+def update_sitemap(iso_date):
+    sitemap_path = DOCS_DIR / "sitemap.xml"
+    xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        '  <url>\n'
+        f'    <loc>{SITE_URL}</loc>\n'
+        f'    <lastmod>{iso_date}</lastmod>\n'
+        '    <changefreq>weekly</changefreq>\n'
+        '    <priority>1.0</priority>\n'
+        '  </url>\n'
+        '</urlset>\n'
+    )
+    sitemap_path.write_text(xml, encoding="utf-8")
+
+# ------------------------------------------------------------------ harvest ---
+feed_report = []   # dicts: {source, url, domain, status, in_window}
+
+def harvest(source, url, domain_label="Shared Science Feeds"):
     """Return a list of normalised article dicts from one feed. Never raises."""
     try:
         parsed = fetch_feed(url)
     except Exception as exc:
-        feed_report.append((source, url, f"FAIL {type(exc).__name__}", 0))
+        st = f"FAIL {type(exc).__name__}"
+        feed_report.append({"source": source, "url": url, "domain": domain_label, "status": st, "in_window": 0})
         print(f"    ✖  {source}: {type(exc).__name__}")
         return []
 
     entries = parsed.get("entries") or []
     if not entries:
-        feed_report.append((source, url, "EMPTY", 0))
+        feed_report.append({"source": source, "url": url, "domain": domain_label, "status": "EMPTY", "in_window": 0})
         print(f"    ·  {source}: feed parsed but empty")
         return []
 
@@ -277,22 +502,26 @@ def harvest(source, url):
         dt = entry_datetime(e)
         if dt is None:
             undated += 1
-            continue                      # no date means we cannot vouch for recency
+            continue
         if dt < cutoff:
             continue
         summary = clean_text(e.get("summary") or e.get("description") or "")
+        # Avoid repeating the exact title as summary (common in Google News RSS)
+        if norm_title(summary) and norm_title(summary)[:45] == norm_title(title)[:45]:
+            summary = ""
         out.append({
-            "title":   title,
-            "summary": summary,
-            "source":  source,
-            "date":    dt.astimezone(IST).strftime("%d %B %Y"),
-            "url":     link,
-            "significance": "",           # left blank: analysis belongs to the Claude dashboard
-            "lang":    "en",
-            "_dt":     dt,
-            "_text":   (title + " " + summary).lower(),
+            "title":         title,
+            "summary":       summary,
+            "source":        source,
+            "date":          dt.astimezone(IST).strftime("%d %B %Y"),
+            "published_iso": dt.astimezone(timezone.utc).isoformat(),
+            "url":           link,
+            "significance":  "",
+            "lang":          "en",
+            "_dt":           dt,
+            "_text":         (title + " " + summary).lower(),
         })
-    feed_report.append((source, url, "OK", len(out)))
+    feed_report.append({"source": source, "url": url, "domain": domain_label, "status": "OK", "in_window": len(out)})
     note = f" ({undated} undated skipped)" if undated else ""
     print(f"    ✓  {source}: {len(out)} in window{note}")
     return out
@@ -300,26 +529,93 @@ def harvest(source, url):
 def main():
     started = time.time()
     ts = now_ist()
-    print("=" * 62)
-    print(f"SPATIAL DRIFT — RSS harvest  {ts.strftime('%Y-%m-%d %H:%M IST')}")
-    print(f"window={RECENCY_DAYS}d  max/domain={MAX_PER_DOMAIN}  max/source={MAX_PER_SOURCE}")
-    print("=" * 62)
+    print("=" * 66, flush=True)
+    print(f"SPATIAL DRIFT — Weekly RSS Harvest  {ts.strftime('%Y-%m-%d %H:%M IST')}", flush=True)
+    print(f"window={RECENCY_DAYS}d  max/domain={MAX_PER_DOMAIN}  max/source={MAX_PER_SOURCE}  max/source_global={MAX_PER_SOURCE_GLOBAL}", flush=True)
+    print("=" * 66, flush=True)
 
-    # 1. dedicated feeds, bucketed straight into their domain
-    buckets = {label: [] for _, label, _ in DOMAINS}
-    for _, label, _ in DOMAINS:
-        feeds = DEDICATED.get(label, [])
-        if not feeds:
-            continue
-        print(f"\n  {label} — {len(feeds)} dedicated feed(s)")
-        for source, url in feeds:
-            buckets[label].extend(harvest(source, url))
-
-    # 2. shared feeds, routed by keyword
-    print(f"\n  Shared science feeds — {len(SHARED)}")
-    shared_items = []
+    # Build ordered fetch jobs so feed_report stays grouped neatly by domain
+    jobs = []
+    for emoji, label, _ in DOMAINS:
+        for source, url in DEDICATED.get(label, []):
+            jobs.append((label, f"{emoji} {label}", source, url))
     for source, url in SHARED:
-        shared_items.extend(harvest(source, url))
+        jobs.append(("__SHARED__", "Shared Science Feeds", source, url))
+
+    # Fetch all feeds concurrently while preserving job order for reporting
+    print(f"\n  Fetching {len(jobs)} feeds ({FETCH_WORKERS} concurrent workers)…", flush=True)
+    harvested_by_idx = {}
+    report_by_idx = {}
+
+    def _run_job(idx, job):
+        target, domain_label, source, url = job
+        try:
+            parsed = fetch_feed(url)
+        except Exception as exc:
+            st = f"FAIL {type(exc).__name__}"
+            return idx, target, [], {"source": source, "url": url, "domain": domain_label, "status": st, "in_window": 0}, f"    ✖  {source}: {type(exc).__name__}"
+
+        entries = parsed.get("entries") or []
+        if not entries:
+            return idx, target, [], {"source": source, "url": url, "domain": domain_label, "status": "EMPTY", "in_window": 0}, f"    ·  {source}: feed parsed but empty"
+
+        cutoff = datetime.now(timezone.utc) - timedelta(days=RECENCY_DAYS)
+        out, undated = [], 0
+        for e in entries:
+            link  = (e.get("link") or "").strip()
+            raw_title = clean_text(e.get("title"), 240)
+            pub_source, title = extract_publisher(e, source, raw_title)
+            if not title or not is_valid_url(link):
+                continue
+            if SKIP_TITLE_RE.search(title):
+                continue
+            dt = entry_datetime(e)
+            if dt is None:
+                undated += 1
+                continue
+            if dt < cutoff:
+                continue
+            summary = clean_text(e.get("summary") or e.get("description") or "")
+            if norm_title(summary) and norm_title(summary)[:45] == norm_title(title)[:45]:
+                summary = ""
+            text_blob = (title + " " + summary).lower()
+            src_pat = SOURCE_FILTER.get(source)
+            if src_pat and not src_pat.search(text_blob):
+                continue
+            out.append({
+                "title":         title,
+                "summary":       summary,
+                "source":        pub_source,
+                "_feed_source":  source,
+                "date":          dt.astimezone(IST).strftime("%d %B %Y"),
+                "published_iso": dt.astimezone(timezone.utc).isoformat(),
+                "url":           link,
+                "significance":  "",
+                "lang":          "en",
+                "_dt":           dt,
+                "_text":         text_blob,
+            })
+        note = f" ({undated} undated skipped)" if undated else ""
+        return idx, target, out, {"source": source, "url": url, "domain": domain_label, "status": "OK", "in_window": len(out)}, f"    ✓  {source}: {len(out)} in window{note}"
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=FETCH_WORKERS) as ex:
+        futures = [ex.submit(_run_job, idx, job) for idx, job in enumerate(jobs)]
+        for fut in concurrent.futures.as_completed(futures):
+            idx, target, items, rep, line = fut.result()
+            harvested_by_idx[idx] = (target, items)
+            report_by_idx[idx] = rep
+            print(line, flush=True)
+
+    buckets = {label: [] for _, label, _ in DOMAINS}
+    shared_items = []
+    feed_report.clear()
+    for idx in range(len(jobs)):
+        target, items = harvested_by_idx[idx]
+        feed_report.append(report_by_idx[idx])
+        if target == "__SHARED__":
+            shared_items.extend(items)
+        else:
+            buckets[target].extend(items)
 
     patterns = {label: pattern for _, label, pattern in DOMAINS}
     unrouted = 0
@@ -328,9 +624,10 @@ def main():
         for label in ROUTE_ORDER:
             if not re.search(patterns[label], item["_text"]):
                 continue
-            # Global needs a region term AND a geospatial term, or it claims
-            # every story that happens to name a country.
             if label == "Global Geospatial Intelligence" and not re.search(GLOBAL_GEO_TERMS, item["_text"]):
+                continue
+            excl = DOMAIN_EXCLUSIONS.get(label)
+            if excl and excl.search(item["_text"]):
                 continue
             buckets[label].append(item)
             placed = True
@@ -340,29 +637,46 @@ def main():
     if unrouted:
         print(f"    ·  {unrouted} shared item(s) matched no domain keywords — dropped")
 
-    # 3. rank, cap per source, cap per domain, dedupe globally
+    # 3. rank, cap per source (domain + global), cap per domain, dedupe globally
     seen_url, seen_title = set(), set()
+    global_per_source = {}
     results = []
+    print("")
     for emoji, label, _ in DOMAINS:
         items = sorted(buckets[label], key=lambda a: a["_dt"], reverse=True)
-        picked, per_source = [], {}
+        picked, per_source, per_gnews = [], {}, {}
         for a in items:
             key_u = a["url"].split("?")[0].rstrip("/")
             key_t = norm_title(a["title"])
             if key_u in seen_url or key_t in seen_title:
                 continue
-            if per_source.get(a["source"], 0) >= MAX_PER_SOURCE:
+            excl = DOMAIN_EXCLUSIONS.get(label)
+            if excl and excl.search(a.get("_text", "")):
+                continue
+            feed_src = a.get("_feed_source") or a["source"]
+            is_gnews = "Google News" in feed_src
+            # For Google News aggregator feeds, cap by real publisher (so distinct
+            # outlets aren't throttled together) while bounding total per feed query.
+            cap_key = a["source"] if is_gnews else feed_src
+            if per_source.get(cap_key, 0) >= MAX_PER_SOURCE:
+                continue
+            if global_per_source.get(cap_key, 0) >= MAX_PER_SOURCE_GLOBAL:
+                continue
+            if is_gnews and per_gnews.get(feed_src, 0) >= MAX_PER_GNEWS_DOMAIN:
                 continue
             seen_url.add(key_u)
             seen_title.add(key_t)
-            per_source[a["source"]] = per_source.get(a["source"], 0) + 1
+            per_source[cap_key] = per_source.get(cap_key, 0) + 1
+            global_per_source[cap_key] = global_per_source.get(cap_key, 0) + 1
+            if is_gnews:
+                per_gnews[feed_src] = per_gnews.get(feed_src, 0) + 1
             picked.append({k: v for k, v in a.items() if not k.startswith("_")})
             if len(picked) >= MAX_PER_DOMAIN:
                 break
         results.append((f"{emoji} {label}", picked))
         print(f"  {emoji} {label}: {len(picked)}")
 
-    # 4. write the website JSON, in the schema the site already reads
+    # 4. write website JSON + archive + sitemap
     source_summary = {}
     for _, arts in results:
         for a in arts:
@@ -375,33 +689,51 @@ def main():
         "generated_iso":    ts.isoformat(),
         "display_date":     ts.strftime("%A, %d %B %Y"),
         "display_time":     ts.strftime("%I:%M %p IST"),
+        "cadence":          "weekly",
+        "window_days":      RECENCY_DAYS,
         "stats": {
             "total_articles":    total,
             "domains_total":     len(results),
             "domains_with_news": sum(1 for _, a in results if a),
             "unique_sources":    len(source_summary),
+            "feeds_total":       len(feed_report),
+            "feeds_ok":          sum(1 for f in feed_report if f["status"] == "OK"),
             "elapsed":           f"{int(time.time() - started)}s",
         },
         "source_summary": source_summary,
-        "domains": [{"label": lbl, "count": len(arts), "articles": arts} for lbl, arts in results],
+        "feed_health":    feed_report,
+        "domains":        [{"label": lbl, "count": len(arts), "articles": arts} for lbl, arts in results],
     }
 
     text = json.dumps(payload, ensure_ascii=False, indent=2)
-    for d in (DATA_DIR, DOCS_DIR, ARCHIVE_DIR):
+    for d in (DATA_DIR, DOCS_DIR, ARCHIVE_DIR, DOCS_ARCHIVE_DIR):
         d.mkdir(parents=True, exist_ok=True)
-    for path in (DATA_DIR / "articles.json", DOCS_DIR / "articles.json"):
-        path.write_text(text, encoding="utf-8")
-        print(f"\n  💾 wrote {total} articles → {path.relative_to(ROOT)}")
+    # Full payload (with feed_health) goes to data/ for private inspection
+    (DATA_DIR / "articles.json").write_text(text, encoding="utf-8")
+    print(f"\n  💾 wrote {total} articles (with feed_health) → data/articles.json")
     snap = ARCHIVE_DIR / f"articles-{ts.strftime('%Y-%m-%d')}.json"
     snap.write_text(text, encoding="utf-8")
     print(f"  📦 archived → {snap.relative_to(ROOT)}")
 
-    # 5. feed health report — prune anything that FAILs twice running
+    # Public payload (no feed_health internals) goes to docs/
+    public_payload = {k: v for k, v in payload.items() if k != "feed_health"}
+    public_text = json.dumps(public_payload, ensure_ascii=False, indent=2)
+    (DOCS_DIR / "articles.json").write_text(public_text, encoding="utf-8")
+    print(f"  🌐 wrote public edition → docs/articles.json")
+
+    # Sync public archive browser manifest + snapshots
+    ed_count = sync_public_archive()
+    print(f"  📚 synced {ed_count} archive edition(s) → docs/archive/index.json")
+
+    update_sitemap(ts.strftime("%Y-%m-%d"))
+    print(f"  🗺️  updated → docs/sitemap.xml ({ts.strftime('%Y-%m-%d')})")
+
+    # 5. feed health report
     print("\n  FEED REPORT")
-    for source, url, status, n in feed_report:
-        flag = "ok " if status == "OK" else "!! "
-        print(f"    {flag}{status:18} {n:>3}  {source}")
-    dead = [f"{s} ({st})" for s, _, st, _ in feed_report if st != "OK"]
+    for f in feed_report:
+        flag = "ok " if f["status"] == "OK" else "!! "
+        print(f"    {flag}{f['status']:18} {f['in_window']:>3}  {f['source']}")
+    dead = [f"{f['source']} ({f['status']})" for f in feed_report if f["status"] != "OK"]
 
     # 6. Telegram
     if total == 0:
@@ -418,60 +750,91 @@ def main():
             if len(messages) > 1:
                 time.sleep(2)
     if dead:
-        print(f"\n  ⚠️  {len(dead)} feed(s) not OK: {', '.join(dead[:8])}")
+        print(f"\n  ⚠️  {len(dead)} feed(s) not OK: {', '.join(dead[:10])}")
     print(f"\n  done in {int(time.time() - started)}s")
     return 0
 
 # ----------------------------------------------------------------- telegram ---
+def _safe_tg_url(url):
+    return url.replace("&", "&amp;").replace('"', "%22")
+
+def _short_tg_title(title, limit=130):
+    t = str(title or "").strip()
+    if len(t) > limit:
+        t = t[:limit].rsplit(" ", 1)[0] + "…"
+    return t
+
 def build_messages(results, payload):
     ts = now_ist()
     total = payload["stats"]["total_articles"]
     good  = payload["stats"]["domains_with_news"]
-    links = sum(1 for _, arts in results for a in arts if is_valid_url(a["url"]))
+    per_dom = max(1, TELEGRAM_TOP_PER_DOMAIN)
 
     header = (
-        f"🌍 <b>SPATIAL DRIFT</b>\n"
+        f"🌍 <b>SpatialDrift — Weekly Geospatial Brief</b>\n"
         f"<i>Explore · Analyze · Anticipate</i>\n"
         f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
-        f"🕐 <b>{esc_html(ts.strftime('%I:%M %p IST'))}</b>\n"
-        f"📅 <i>{esc_html(ts.strftime('%A, %d %B %Y'))}</i>\n\n"
-        f"📰 <b>{total}</b> articles · <b>{good}/{len(results)}</b> domains · "
-        f"<b>{links}</b> live links\n\n"
+        f"📅 {esc_html(ts.strftime('%d %B %Y'))}  ·  <b>{total}</b> stories across <b>{good}/{len(results)}</b> domains\n"
+        f"🔗 <a href=\"{SITE_URL}\">Open full edition ({total} stories)</a>\n"
     )
     footer = (
         f"\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
-        f"🌐 <b>SPATIAL DRIFT</b>\n"
-        f"<i>Tap any title to open the article.</i>\n"
-        f"<i>Harvested directly from publisher feeds — every link is a real article.</i>\n"
-        f"<i>Next brief on the 1st or 15th, 7:23 AM IST.</i>"
+        f"🌐 <b>Read all {total} stories:</b> <a href=\"{SITE_URL}\">SpatialDrift</a>\n"
+        f"<i>Updated every Monday · 07:23 AM IST</i>"
     )
 
-    blocks = []
+    # Build atomic chunks per domain header + individual article lines so splits
+    # never cut inside an HTML tag and never exceed Telegram's 4096-char limit.
+    chunks = []
     for label, arts in results:
         if not arts:
-            blocks.append(f"<b>{esc_html(label)}</b>\n<i>— no fresh items this cycle</i>\n")
             continue
-        b = f"<b>{esc_html(label)}</b>\n"
-        for i, a in enumerate(arts, 1):
-            t = esc_html(a["title"])
+        shown = arts[:per_dom]
+        extra = len(arts) - len(shown)
+        chunks.append(f"\n<b>{esc_html(label)}</b>")
+        for i, a in enumerate(shown, 1):
+            t = esc_html(_short_tg_title(a["title"]))
             if is_valid_url(a["url"]):
-                safe = a["url"].replace("&", "&amp;").replace('"', "%22")
-                t = f'<a href="{safe}">{t}</a>'
-            b += f"<b>{i}.</b> {t}\n   <i>📰 {esc_html(a['source'])} · {esc_html(a['date'])}</i>\n"
-        blocks.append(b)
+                t = f'<a href="{_safe_tg_url(a["url"])}">{t}</a>'
+            chunks.append(f"{i}. {t}\n   <i>{esc_html(a['source'])}</i>")
+        if extra > 0:
+            chunks.append(f"   <i>+{extra} more on SpatialDrift</i>")
 
-    whole = header + "\n".join(blocks) + footer
-    if len(whole) <= TELEGRAM_MSG_LIMIT:
+    whole = header + "\n".join(chunks) + "\n" + footer
+    if len(whole) <= TELEGRAM_SAFE_LIMIT:
         return [whole]
 
-    msgs, cur = [], header
-    for b in blocks:
-        if len(cur) + len(b) + len(footer) + 40 > TELEGRAM_MSG_LIMIT:
-            msgs.append(cur + "\n<i>— continued ↓</i>")
-            cur = f"🌍 <b>SPATIAL DRIFT</b> <i>(part {len(msgs)+1})</i>\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n"
-        cur += b + "\n"
-    msgs.append(cur + footer if len(cur) + len(footer) <= TELEGRAM_MSG_LIMIT else cur)
-    return msgs
+    msgs = []
+    cur = header
+    continued_note = "\n\n<i>— continued below ↓</i>"
+    part_num = 1
+    for line in chunks:
+        # Leave room for either footer or continuation note safely under TELEGRAM_SAFE_LIMIT
+        reserve = max(len(footer), len(continued_note)) + 20
+        # If a single ultra-long article line alone would push over the limit, force plain title
+        if len(line) + len(cur) + reserve > TELEGRAM_SAFE_LIMIT:
+            if cur.strip() and cur != header and not cur.endswith("━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"):
+                msgs.append(cur.rstrip() + continued_note)
+                part_num += 1
+                cur = (
+                    f"🌍 <b>SpatialDrift — Weekly Brief</b> <i>(part {part_num})</i>\n"
+                    f"━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+                )
+            # Final safeguard if a single chunk itself is unusually long
+            if len(line) + len(cur) + reserve > TELEGRAM_SAFE_LIMIT:
+                plain = re.sub(r"<[^>]+>", "", line)
+                line = esc_html(plain[:600])
+        cur += "\n" + line
+
+    msgs.append(cur.rstrip() + "\n" + footer)
+    # Hard final guarantee: never return a message >= TELEGRAM_MSG_LIMIT
+    safe_msgs = []
+    for m in msgs:
+        if len(m) < TELEGRAM_MSG_LIMIT:
+            safe_msgs.append(m)
+        else:
+            safe_msgs.append(m[: TELEGRAM_MSG_LIMIT - 80].rsplit("\n", 1)[0] + f"\n\n🌐 <a href=\"{SITE_URL}\">Read full edition</a>")
+    return safe_msgs
 
 def send_telegram(text, retries=3):
     api = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"

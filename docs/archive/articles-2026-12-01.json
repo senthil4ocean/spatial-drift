@@ -1,0 +1,645 @@
+{
+  "generated_at_ist": "2026-12-01 23:39:09 IST",
+  "generated_at_utc": "2026-12-01T18:09:34.843062+00:00",
+  "generated_iso": "2026-12-01T23:39:09.163266+05:30",
+  "display_date": "Tuesday, 01 December 2026",
+  "display_time": "11:39 PM IST",
+  "stats": {
+    "total_articles": 60,
+    "domains_total": 11,
+    "domains_with_news": 11,
+    "unique_sources": 21,
+    "elapsed": "25s"
+  },
+  "source_summary": {
+    "Nature": 4,
+    "Phys.org Earth": 9,
+    "Carbon Brief": 2,
+    "Nature Climate Change": 2,
+    "ScienceDaily Earth & Climate": 8,
+    "Nature Geoscience": 5,
+    "Woods Hole (WHOI)": 2,
+    "Eos (AGU)": 6,
+    "USGS Earthquakes M4.5+": 2,
+    "The Watchers": 2,
+    "Smithsonian GVP Weekly Volcanic Activity": 1,
+    "MINING.COM": 2,
+    "Phys.org Space": 2,
+    "Spaceflight Now": 1,
+    "SpaceNews": 2,
+    "ScienceDaily Space": 1,
+    "The Cryosphere (Copernicus)": 2,
+    "ReliefWeb": 2,
+    "GDACS": 1,
+    "The Hindu Sci-Tech": 2,
+    "Mongabay": 2
+  },
+  "domains": [
+    {
+      "label": "🛰️ Remote Sensing & GIS",
+      "count": 1,
+      "articles": [
+        {
+          "title": "London’s people-first approach to smart-city development",
+          "summary": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03471-8 Digital twins and open-data platforms are part of London’s aim to innovate for citizens.",
+          "source": "Nature",
+          "date": "25 November 2026",
+          "url": "https://www.nature.com/articles/d41586-026-03471-8",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🌡️ Climatology & Atmospheric Science",
+      "count": 8,
+      "articles": [
+        {
+          "title": "Extreme weather is changing how young New Zealanders feel about home",
+          "summary": "Young New Zealanders on the front line of climate change on the East Coast are rethinking their education, careers and futures, new University of Waikato research has found.",
+          "source": "Phys.org Earth",
+          "date": "01 December 2026",
+          "url": "https://phys.org/news/2026-12-extreme-weather-young-zealanders-home.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "New SEM–EDS mapping approach gives scientists a broader view of fine particles collected from air",
+          "summary": "University of Kentucky researchers have developed a systematic approach for examining heterogeneous atmospheric PM2.5 deposits. When scientists use electron microscopy to study atmospheric particulate matter, a seemingly simple decision can influence what they ultimately observe: Where on the filter should they look?",
+          "source": "Phys.org Earth",
+          "date": "01 December 2026",
+          "url": "https://phys.org/news/2026-12-semeds-approach-scientists-broader-view.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Climate change has made powerful El Niño ‘6.5 times more likely’",
+          "summary": "The “super El Niño” currently underway in the Pacific Ocean has been made stronger and more likely by human-caused climate… The post Climate change has made powerful El Niño ‘6.5 times more likely’ appeared first on Carbon Brief .",
+          "source": "Carbon Brief",
+          "date": "01 December 2026",
+          "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Warming erodes predictability belowground",
+          "summary": "Nature Climate Change, Published online: 01 December 2026; doi:10.1038/s41558-026-02817-4 Climate warming may make ecosystem functions harder to predict. Research shows that identical warming treatments can send soil communities along increasingly different trajectories, undermining ecosystem functioning.",
+          "source": "Nature Climate Change",
+          "date": "01 December 2026",
+          "url": "https://www.nature.com/articles/s41558-026-02817-4",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Warming-amplified soil community dispersion impairs grassland ecosystem functioning",
+          "summary": "Nature Climate Change, Published online: 01 December 2026; doi:10.1038/s41558-026-02813-8 The authors use 12 years of experimental data to show impacts of altered temperature, precipitation and biomass on grassland soil communities. Warming increased community dispersion of bacteria, fungi, protists and nematodes, with dispersion negatively correlating with ecosystem multifunctionality.",
+          "source": "Nature Climate Change",
+          "date": "01 December 2026",
+          "url": "https://www.nature.com/articles/s41558-026-02813-8",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
+          "summary": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by… The post Q&A: What does right-wing victory in Spain mean for climate and energy? appeared first on Carbon Brief .",
+          "source": "Carbon Brief",
+          "date": "30 November 2026",
+          "url": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+          "summary": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered population that has declined by more than 90% since the 1980s.",
+          "source": "ScienceDaily Earth & Climate",
+          "date": "28 November 2026",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Chemical processing of sulfur dioxide enhances cloud sensitivity to aerosols",
+          "summary": "Nature Geoscience, Published online: 27 November 2026; doi:10.1038/s41561-026-02140-9 The conversion of sulfur dioxide into aerosol particles greatly enhances the cooling effect of clouds by increasing concentrations of cloud condensation nuclei and cloud droplets, according to observations and simulations of cloud properties within aerosol plumes.",
+          "source": "Nature Geoscience",
+          "date": "27 November 2026",
+          "url": "https://www.nature.com/articles/s41561-026-02140-9",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🌊 Oceanography & Marine Science",
+      "count": 8,
+      "articles": [
+        {
+          "title": "Chesapeake Bay's 2026 dead zone among smallest on record",
+          "summary": "This year's Chesapeake Bay dead zone ranked among the smallest and shortest-lived on record dating to 1985, according to the annual Chesapeake Bay Dead Zone Report Card produced by William & Mary's Virginia Institute of Marine Science (VIMS) in collaboration with FlowWest. Both its peak size and its overall severity across the season ranked in the lowest 10% on record, while its duration ranked among the shortest…",
+          "source": "Phys.org Earth",
+          "date": "01 December 2026",
+          "url": "https://phys.org/news/2026-12-chesapeake-bay-dead-zone-smallest.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Sinking Sargassum brings unexpected amounts of carbon to the deep seafloor",
+          "summary": "In the densest parts of the Great Atlantic Sargassum Belt, sinking Sargassum seaweed leaves much higher quantities of carbon on the seafloor than previously found. An international team led by Linda Amaral-Zettler (NIOZ) tracked the seaweed from the surface to the seafloor and published the results in PNAS. Their findings show that Sargassum is an important link in the Atlantic carbon cycle and a rich but still…",
+          "source": "Phys.org Earth",
+          "date": "01 December 2026",
+          "url": "https://phys.org/news/2026-11-sargassum-unexpected-amounts-carbon-deep.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Fisheries are smarter — but will they be sustainable?",
+          "summary": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03886-3 Use of AI, satellite Internet and robotics can boost catches and protect species in a warming climate, if a balance is struck.",
+          "source": "Nature",
+          "date": "30 November 2026",
+          "url": "https://www.nature.com/articles/d41586-026-03886-3",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Scientists discover signs of a hidden extinction crisis deep beneath the ocean",
+          "summary": "The deep sea has long been considered a safe haven for marine life, but new genetic research suggests a hidden biodiversity crisis may be unfolding far beneath the waves. Scientists analyzing more than a decade of genetic data from five species of deep-sea fish and shrimp in the Gulf discovered troubling signs of extinction risk in every species examined.",
+          "source": "ScienceDaily Earth & Climate",
+          "date": "27 November 2026",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261125045249.htm",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Drones offer a new view of wildlife health. But what are they missing?",
+          "summary": "New scientific review shows why combining drone imagery with physiological measurements is essential to understanding animal health and improving wildlife conservation",
+          "source": "Woods Hole (WHOI)",
+          "date": "26 November 2026",
+          "url": "https://www.whoi.edu/press-room/news-release/drone-data/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Scientists discover mysterious lakes more than a mile beneath the Red Sea",
+          "summary": "More than a mile beneath the surface of the Red Sea, scientists have discovered rare underwater lakes that could reveal secrets about Earth's ancient oceans and the possibility of alien life. Known as brine pools, these extremely salty, oxygen-free environments are surprisingly teeming with microbial life, challenging our understanding of where living organisms can survive.",
+          "source": "ScienceDaily Earth & Climate",
+          "date": "26 November 2026",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261125045259.htm",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "El Niño and La Niña explained: How the Pacific shapes weather",
+          "summary": "ENSO’s El Niño and La Niña phases reshape Pacific winds, waters, weather, and marine productivity, influencing climate worldwide over time.",
+          "source": "Woods Hole (WHOI)",
+          "date": "25 November 2026",
+          "url": "https://www.whoi.edu/ocean-learning-hub/multimedia/el-nino-and-la-nina-explained-how-the-pacific-shapes-weather/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "These Ocean Floats Offer Unique Early-Warning Capabilities. We Shouldn’t Let Them Go.",
+          "summary": "A Biogeochemical Argo (BGC-Argo) float sits on a balcony at the University of Washington’s College of the Environment building while its GPS is tested before deployment at sea. Credit: Mariana Bif",
+          "source": "Eos (AGU)",
+          "date": "24 November 2026",
+          "url": "https://eos.org/opinions/these-ocean-floats-offer-unique-early-warning-capabilities-we-shouldnt-let-them-go",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🏔️ Plate Tectonics & Seismology",
+      "count": 7,
+      "articles": [
+        {
+          "title": "M 4.6 - 13 km ESE of Bagadó, Colombia",
+          "summary": "DYFI? - II Time 2026-12-01 15:27:16 UTC 2026-12-01 15:27:16 UTC at epicenter Location 5.348°N 76.313°W Depth 111.63 km (69.36 mi)",
+          "source": "USGS Earthquakes M4.5+",
+          "date": "01 December 2026",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu0",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
+          "summary": "PAGER - GREEN ShakeMap - VI DYFI? - VI Time 2026-11-28 17:30:29 UTC 2026-11-28 17:30:29 UTC at epicenter Location 33.857°N 118.460°W Depth 12.82 km (7.97 mi)",
+          "source": "USGS Earthquakes M4.5+",
+          "date": "01 December 2026",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Many recent earthquakes are more coincidence than cause for concern, scientists say",
+          "summary": "Fifteen significant earthquakes have rumbled in the last 11 days, with two relatively large ones just 10.5 hours apart Sunday into Monday. While it may seem uncommon, it's not unexpected and not a sign of a larger earthquake to come, seismologists say.",
+          "source": "Phys.org Earth",
+          "date": "01 December 2026",
+          "url": "https://phys.org/news/2026-12-earthquakes-coincidence-scientists.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "A magnitude 7.4 earthquake shakes islands in southwestern Alaska but doesn't cause a tsunami",
+          "summary": "A magnitude 7.4 earthquake rattled Alaska's Rat Islands Sunday evening but did not set off a tsunami.",
+          "source": "Phys.org Earth",
+          "date": "30 November 2026",
+          "url": "https://phys.org/news/2026-11-magnitude-earthquake-islands-southwestern-alaska.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+          "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change in how Earth’s surface evolved.",
+          "source": "ScienceDaily Earth & Climate",
+          "date": "29 November 2026",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "A growing distorted plume at the Pacific LLVP’s margin",
+          "summary": "Nature Geoscience, Published online: 27 November 2026; doi:10.1038/s41561-026-02151-6 Analysis of seismic waves has revealed a growing low-velocity structure in the deepest mantle beneath the Pacific Ocean; its strongly distorted shape may indicate vigorous convection in the region.",
+          "source": "Nature Geoscience",
+          "date": "27 November 2026",
+          "url": "https://www.nature.com/articles/s41561-026-02151-6",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Deep Imaging Reveals Alpine Fault’s Internal Structure",
+          "summary": "New Zealand’s Alpine Fault stretches for hundreds of kilometers across its South Island, separating the snowy mountain peaks from green coastal plains. Credit: Jacques Descloitres/ MODIS Land Rapid Response Team at NASA GSFC , Public Domain",
+          "source": "Eos (AGU)",
+          "date": "26 November 2026",
+          "url": "https://eos.org/articles/deep-imaging-reveals-alpine-faults-internal-structure",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🌋 Volcanology",
+      "count": 5,
+      "articles": [
+        {
+          "title": "Tsunami advisory canceled after M7.4 earthquake hits Alaska’s Rat Islands",
+          "summary": "A shallow M7.4 earthquake struck off the Rat Islands in Alaska’s western Aleutian Islands at 03:07 UTC on November 30, 2026. The National Tsunami Warning Center canceled its advisory after downgrading an initial warning and reported that no destructive tsunami had been recorded. Source",
+          "source": "The Watchers",
+          "date": "30 November 2026",
+          "url": "https://watchers.news/2026/11/30/tsunami-advisory-canceled-after-m7-4-earthquake-hits-alaskas-rat-islands/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Major Thanksgiving coastal flooding cuts off North Wildwood as states of emergency take effect in New Jersey and parts of New York",
+          "summary": "Flooding at stone harbor New Jersey on November 26, 2026. Credit: Zeke Orzech Source",
+          "source": "The Watchers",
+          "date": "26 November 2026",
+          "url": "https://watchers.news/2026/11/26/major-thanksgiving-coastal-flooding-cuts-off-north-wildwood-as-states-of-emergency-take-effect-in-new-jersey-and-parts-of-new-york/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Earth's core may be leaking a 4.5-billion-year-old secret",
+          "summary": "Scientists have discovered an unusual carbon signature in Hawaiian volcanic rocks that suggests some of Earth's carbon originated in ancient meteorites and later escaped from deep within the planet's core. The discovery raises an astonishing possibility: Carbon essential to life may have traveled from space to Earth's depths before emerging through volcanoes billions of years later.",
+          "source": "ScienceDaily Earth & Climate",
+          "date": "23 November 2026",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261123005336.htm",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Bulusan (Philippines) - Report for 12 November-18 November 2026 - New Unrest",
+          "summary": "The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported increased seismicity at Bulusan in a 14 November advisory, noting that a total of 205 volcanic earthquakes were recorded by the seismic network during 0000-1400. The seismicity mostly consisted of volcano-tectonic earthquakes associated with rock fracturing located at depths of less than 20 km beneath the edifice. Weak-to-moderate gas…",
+          "source": "Smithsonian GVP Weekly Volcanic Activity",
+          "date": "19 November 2026",
+          "url": "https://volcano.si.edu/reports_weekly.cfm",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Methane outburst driven by magma–sediment interactions at Fentale Volcano detected by satellite",
+          "summary": "Nature Geoscience, Published online: 19 November 2026; doi:10.1038/s41561-026-02137-4 Satellite detections of methane and carbon dioxide from the non-erupting Fentale Volcano, Ethiopia, coincide with dyke intrusion and localized ground subsidence, suggesting that unrest disrupted an accumulated gas reservoir, derived from underlying hydrocarbon-rich sediment.",
+          "source": "Nature Geoscience",
+          "date": "19 November 2026",
+          "url": "https://www.nature.com/articles/s41561-026-02137-4",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "⛏️ Mining & Geology",
+      "count": 3,
+      "articles": [
+        {
+          "title": "Mining slump deepens Chile’s economic woes",
+          "summary": "Economic activity fell 1.7% as industrial weakness and deteriorating consumer confidence threaten the government’s plans.",
+          "source": "MINING.COM",
+          "date": "01 December 2026",
+          "url": "https://www.mining.com/mining-slump-deepens-chiles-economic-woes/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Vale trims iron ore outlook as copper ambitions grow",
+          "summary": "Production to remain steady for the next year as iron ore demand slows and Vale expands its base metals portfolio.",
+          "source": "MINING.COM",
+          "date": "01 December 2026",
+          "url": "https://www.mining.com/vale-trims-iron-ore-outlook-as-copper-ambitions-grow/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "More than a billion years of Earth's history vanished. Scientists may finally know why",
+          "summary": "Scientists may have finally explained why up to more than a billion years of Earth's geological history are missing from rocks around the world. New research suggests that powerful currents deep inside the planet slowly raised and lowered entire continents, allowing erosion to erase vast stretches of geological history before they were buried and preserved.",
+          "source": "ScienceDaily Earth & Climate",
+          "date": "18 November 2026",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261116023403.htm",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🚀 Space & Geodesy",
+      "count": 8,
+      "articles": [
+        {
+          "title": "Could gravity ever be flipped? New study suggests it could be possible—in the quantum realm",
+          "summary": "Fundamentally, gravity attracts. But what if it could repel? A new paper published Dec. 1 in Physical Review A suggests this could be possible. The idea relies on the phenomenon of quantum superposition, where a particle can exist in a combination of two different locations at the same time.",
+          "source": "Phys.org Space",
+          "date": "01 December 2026",
+          "url": "https://phys.org/news/2026-12-gravity-flipped-quantum-realm.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Radio Science Launches 60th Anniversary Special Collection",
+          "summary": "The DSS43 is a 70-meter-wide (230-feet-wide) radio antenna at the Deep Space Network's Canberra facility in Australia. Credit: NASA",
+          "source": "Eos (AGU)",
+          "date": "01 December 2026",
+          "url": "https://eos.org/editors-vox/radio-science-launches-60th-anniversary-special-collection",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
+          "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
+          "source": "Spaceflight Now",
+          "date": "01 December 2026",
+          "url": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+          "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeared first on SpaceNews .",
+          "source": "SpaceNews",
+          "date": "01 December 2026",
+          "url": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Astronomers find a little red dot blasting out a fast wind",
+          "summary": "Little red dots are a class of small, red objects discovered by the James Webb Space Telescope in the early universe. They show unique spectral features, and no single explanation has fully described their nature. Now, astronomers have spotted an early-universe galaxy that behaves like a little red dot while also exhibiting an outflow. The galaxy, GLIMPSED-329380, lies at redshift 6.64, which translates to a time…",
+          "source": "Phys.org Space",
+          "date": "01 December 2026",
+          "url": "https://phys.org/news/2026-11-astronomers-red-dot-blasting-fast.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "A star exploded nearly 850 years ago but somehow survived",
+          "summary": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary region. A surviving “zombie star” sits almost perfectly at its center, providing intriguing clues…",
+          "source": "ScienceDaily Space",
+          "date": "01 December 2026",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+          "summary": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus […] The post Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering appeared first on SpaceNews .",
+          "source": "SpaceNews",
+          "date": "01 December 2026",
+          "url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "The Moon needs its own official time: scientists can’t agree on what it should be",
+          "summary": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03889-0 Space agencies and metrologists want a standardized lunar time but can't agree on how best to define it.",
+          "source": "Nature",
+          "date": "30 November 2026",
+          "url": "https://www.nature.com/articles/d41586-026-03889-0",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🧊 Cryosphere & Polar Science",
+      "count": 8,
+      "articles": [
+        {
+          "title": "Simulated evidence for ice over 1 Ma in the Dome A region, East Antarctica",
+          "summary": "Simulated evidence for ice over 1 Ma in the Dome A region, East Antarctica Dong Li, Xueyuan Tang, Ailsa Chung, Frédéric Parrenin, and Bo Sun The Cryosphere, 20, 7283–7297, https://doi.org/10.5194/tc-20-7283-2026, 2026 China's first deep ice core drilling at Dome A aims to obtain continuous ice records older than one million years. Using radar data and a one-dimensional ice flow model, we estimated the age of ice…",
+          "source": "The Cryosphere (Copernicus)",
+          "date": "01 December 2026",
+          "url": "https://doi.org/10.5194/tc-20-7283-2026",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "From snowdepth to streamflow: reducing snowfall uncertainty in Alpine headwaters with Sentinel-1-based snowdepth retrievals",
+          "summary": "From snowdepth to streamflow: reducing snowfall uncertainty in Alpine headwaters with Sentinel-1-based snowdepth retrievals Shima Azimi, Manuela Girotto, Riccardo Rigon, Gaia Roati, Silvia Barbetta, and Christian Massari The Cryosphere, 20, 7237–7260, https://doi.org/10.5194/tc-20-7237-2026, 2026 Rain and snow gauges are scarce at high elevations, making snowfall estimates uncertain. We combined satellite snowdepth…",
+          "source": "The Cryosphere (Copernicus)",
+          "date": "01 December 2026",
+          "url": "https://doi.org/10.5194/tc-20-7237-2026",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Ancient geological structures may have shaped hidden valleys on the Antarctic seafloor",
+          "summary": "What lies beneath the ocean in front of Antarctic glaciers may hold clues to both the continent's ancient geological history and its changing ice environment. New seafloor observations from Lützow-Holm Bay, East Antarctica, reveal deep underwater valleys and shallow ridges that may influence how relatively warm ocean water reaches glacier fronts. By comparing the seafloor landscape with airborne magnetic data,…",
+          "source": "Phys.org Earth",
+          "date": "01 December 2026",
+          "url": "https://phys.org/news/2026-11-ancient-geological-hidden-valleys-antarctic.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Degrading Rock Glaciers Place Himalayan Villages’ Water at Risk",
+          "summary": "The Komic rock glacier hosts the world’s highest motorable village, between 4,370 and 4,900 meters above sea level in the western Himalayas. Credit: S. Nawaz Ali and P. Pandey",
+          "source": "Eos (AGU)",
+          "date": "25 November 2026",
+          "url": "https://eos.org/articles/degrading-rock-glaciers-place-himalayan-villages-water-at-risk",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Exchange between ocean and Greenland fjords regulated by recirculating meltwater in glacial troughs",
+          "summary": "Nature Geoscience, Published online: 25 November 2026; doi:10.1038/s41561-026-02147-2 The recirculation of glacial meltwater within a deep Greenland fjord inhibits the inflow of relatively warm ocean water, slowing further glacial melt, according to hydrographic observations and numerical modelling.",
+          "source": "Nature Geoscience",
+          "date": "25 November 2026",
+          "url": "https://www.nature.com/articles/s41561-026-02147-2",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Earth's next ice age may have already begun. Global warming stopped it",
+          "summary": "Scientists have uncovered surprising evidence that Earth’s next ice age may have already begun, only to be stopped by global warming. By studying ancient plants preserved beneath the Barnes Ice Cap in the Canadian Arctic, researchers discovered that the remnants of a massive ice sheet began expanding again about 2,000 years ago, signaling the possible start of a new glacial period. But by the 1960s, rising…",
+          "source": "ScienceDaily Earth & Climate",
+          "date": "24 November 2026",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Antarctica’s ice cliffs are collapsing faster than expected, but there’s a twist",
+          "summary": "A surprising new study suggests Antarctica's towering ice cliffs may be less vulnerable to catastrophic collapse than scientists once feared. After tracking more than 15,000 ice cliffs, researchers discovered that even the tallest cliffs, which can collapse at alarming speeds, often stabilize rather than triggering an unstoppable chain reaction. Underwater ridges, surrounding water, and broken ice appear to provide…",
+          "source": "ScienceDaily Earth & Climate",
+          "date": "19 November 2026",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261117033925.htm",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Kuroshio Extension warming shaped by Gulf Stream variability via the Arctic atmosphere",
+          "summary": "Nature Geoscience, Published online: 17 November 2026; doi:10.1038/s41561-026-02139-2 Variability in the Gulf Stream influences Kuroshio sea surface temperatures through a hemispheric atmospheric circulation response explaining 13% of internal variability and contributing to recent North Pacific warming, according to model simulations.",
+          "source": "Nature Geoscience",
+          "date": "17 November 2026",
+          "url": "https://www.nature.com/articles/s41561-026-02139-2",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🆘 Disaster & Hazard Monitoring",
+      "count": 8,
+      "articles": [
+        {
+          "title": "Russia’s War on Ukraine | Generators and transformers donated to Ukraine - DG ECHO Daily Map | 01/12/2026",
+          "summary": "Country: Ukraine Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
+          "source": "ReliefWeb",
+          "date": "01 December 2026",
+          "url": "https://reliefweb.int/map/ukraine/russias-war-ukraine-generators-and-transformers-donated-ukraine-dg-echo-daily-map-01122026",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Green forest fire notification in India",
+          "summary": "On 16/11/2026, a forest fire started in India, until 01/12/2026.",
+          "source": "GDACS",
+          "date": "01 December 2026",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034185",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "DR Congo: Afrique de l’Ouest et centrale : Derniers événements en bref (du 23 au 30 novembre 2026)",
+          "summary": "Countries: Democratic Republic of the Congo, Guinea, Mali, Niger Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. République démocratique du Congo Les affrontements déplacent au moins 50 000 personnes et perturbent la réponse à Ebola en Ituri Les affrontements du 19 au 26 novembre auraient provoqué le déplacement d'au moins 50 000 personnes dans le territoire…",
+          "source": "ReliefWeb",
+          "date": "01 December 2026",
+          "url": "https://reliefweb.int/report/democratic-republic-congo/afrique-de-louest-et-centrale-derniers-evenements-en-bref-du-23-au-30-novembre-2026",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Hurricane Helene study finds mistrust of authorities and financial barriers shape evacuation",
+          "summary": "When hurricanes hit, residents are told to evacuate—but many simply cannot. Communities with lower median incomes, larger rural populations and higher percentages of Black residents experience greater declines in travel. These patterns point to disparities in residents' ability to evacuate and access essential services in weather emergencies.",
+          "source": "Phys.org Earth",
+          "date": "01 December 2026",
+          "url": "https://phys.org/news/2026-12-hurricane-helene-mistrust-authorities-financial.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "El Niño–fueled storm begins soaking Los Angeles",
+          "summary": "On Tuesday, a powerful El Niño–fueled storm began drenching Los Angeles, where authorities had closed tourist attractions and ordered evacuations as the city and areas around it were threatened by dangerous flooding.",
+          "source": "Phys.org Earth",
+          "date": "01 December 2026",
+          "url": "https://phys.org/news/2026-12-el-niofueled-storm-los-angeles.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "The 18 November 2026 tailings landslide at Deposit-14, Kirandul mining area in the Bailadila hills in India",
+          "summary": "The aftermath of the 18 November 2026 landslide at Deposit-14, Kirandul mining area in the Bailadila hills in India. Image copyright Sentinel Hub, used within the license conditions, captured on 30 November 2026.",
+          "source": "Eos (AGU)",
+          "date": "01 December 2026",
+          "url": "https://eos.org/thelandslideblog/kirandul-landslide-1",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Preparing Homes for Flooding Is More Than a Numbers Game",
+          "summary": "Flood debris litters the grass outside a Pennsylvania home on the banks of the Susquehanna River. Credit: Department of Homeland Security Federal Emergency Management Agency Public Affairs Division , Public Domain",
+          "source": "Eos (AGU)",
+          "date": "30 November 2026",
+          "url": "https://eos.org/research-spotlights/preparing-homes-for-flooding-is-more-than-a-numbers-game",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Orangutans face bleak future after Indonesia’s devastating wildfires",
+          "summary": "Nature, Published online: 26 November 2026; doi:10.1038/d41586-026-03828-z The super El Niño intensified Indonesian fires, which ravaged the habitat of the critically endangered Bornean orangutan.",
+          "source": "Nature",
+          "date": "26 November 2026",
+          "url": "https://www.nature.com/articles/d41586-026-03828-z",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🇮🇳 India",
+      "count": 2,
+      "articles": [
+        {
+          "title": "Anthropic says no immediate threat to online security",
+          "summary": "The findings come as global unease mounts over how well leading labs can control increasingly autonomous systems and how quantum computers may be able to crack cryptography systems that have long protected sensitive user data",
+          "source": "The Hindu Sci-Tech",
+          "date": "01 December 2026",
+          "url": "https://www.thehindu.com/sci-tech/technology/anthropic-says-no-immediate-threat-to-online-security/article71766539.ece",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Lenacapavir in India and the continuing fight for equitable access",
+          "summary": "With generic versions moving closer to regulatory approval, civil society organisations call for government to commit to public procurement, affordable delivery and updated HIV prevention guidelines",
+          "source": "The Hindu Sci-Tech",
+          "date": "01 December 2026",
+          "url": "https://www.thehindu.com/sci-tech/health/lenacapavir-in-india-and-the-continuing-fight-for-equitable-access/article71764345.ece",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🌐 Global Geospatial Intelligence",
+      "count": 2,
+      "articles": [
+        {
+          "title": "In coastal Cameroon, women depend on smoked fish, mangroves and conservation",
+          "summary": "LONDJI, Cameroon — At 43, Bibiche makes a living smoking fish on Cameroon’s coast. The work means long nights beside a fire, rising costs and days when there is barely enough fish to process. She also knows that the mangroves around her village of Londji matter to the fishing that sustains her family. As mangroves […]",
+          "source": "Mongabay",
+          "date": "01 December 2026",
+          "url": "https://news.mongabay.com/2026/12/in-coastal-cameroon-women-depend-on-smoked-fish-mangroves-and-conservation/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Ol Pejeta CEO arrested by Kenyan authorities following seizure of undeclared wildlife parts",
+          "summary": "NAIROBI, Kenya – Kenyan police have arrested Justin Heath, the chief executive officer of Ol Pejeta Conservancy, following the discovery of two elephant tusks, a dried lion skin, seven firearms and hundreds of rounds of ammunition during a search at the wildlife reserve in Laikipia County. In a statement, the Directorate of Criminal Investigations (DCI) […]",
+          "source": "Mongabay",
+          "date": "01 December 2026",
+          "url": "https://news.mongabay.com/2026/12/ol-pejeta-ceo-arrested-by-kenyan-authorities-following-seizure-of-undeclared-wildlife-parts/",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    }
+  ]
+}

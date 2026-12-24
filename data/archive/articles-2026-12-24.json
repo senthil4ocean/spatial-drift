@@ -1,0 +1,1891 @@
+{
+  "generated_at_ist": "2026-12-24 15:58:28 IST",
+  "generated_at_utc": "2026-12-24T10:29:00.994177+00:00",
+  "generated_iso": "2026-12-24T15:58:28.015042+05:30",
+  "display_date": "Thursday, 24 December 2026",
+  "display_time": "03:58 PM IST",
+  "cadence": "weekly",
+  "window_days": 8,
+  "stats": {
+    "total_articles": 128,
+    "domains_total": 11,
+    "domains_with_news": 11,
+    "unique_sources": 87,
+    "feeds_total": 62,
+    "feeds_ok": 57,
+    "elapsed": "32s"
+  },
+  "source_summary": {
+    "Geo Week News": 2,
+    "GIM International": 2,
+    "Geoawesomeness": 2,
+    "LIDAR Magazine": 1,
+    "GIS Lounge": 2,
+    "OpenStreetMap Blog": 1,
+    "Phys.org Earth": 4,
+    "Mongabay": 4,
+    "Nature": 4,
+    "Eos (AGU)": 4,
+    "Nature Climate Change": 2,
+    "Carbon Brief": 2,
+    "Inside Climate News": 1,
+    "The University of Rhode Island": 1,
+    "Hidropolitik Akademi": 1,
+    "Tech Times": 3,
+    "NewsBreak: Local News & Alerts": 1,
+    "NBC 7 San Diego": 1,
+    "ScienceDaily Oceanography": 1,
+    "USGS Earthquakes M4.5+": 2,
+    "KCRA": 1,
+    "Prothom Alo English": 1,
+    "USGS Significant Earthquakes": 2,
+    "cedarnews.net": 2,
+    "https://www.newsage.in/": 1,
+    "CBS News": 1,
+    "Arkansas Radio": 1,
+    "Antigua News": 2,
+    "Volcano Discovery": 2,
+    "Big Island Video News": 1,
+    "USGS (.gov)": 2,
+    "The Watchers": 2,
+    "Smithsonian GVP Weekly Volcanic Activity": 1,
+    "Mining Technology": 2,
+    "MINING.COM": 2,
+    "International Mining": 2,
+    "The Northern Miner": 2,
+    "ScienceDaily Geology": 2,
+    "British Geological Survey": 1,
+    "Hot Springs Sentinel Record": 1,
+    "Spaceflight Now": 1,
+    "Orlando Sentinel": 2,
+    "Phys.org Space": 2,
+    "EDN - Voice of the Engineer": 1,
+    "The Contending": 1,
+    "Sun Sentinel": 1,
+    "Department of the Air Force (.mil)": 1,
+    "Los Angeles Sentinel": 1,
+    "NASA JPL": 1,
+    "Brussels Signal": 1,
+    "Howl.link": 1,
+    "Manila Bulletin": 1,
+    "Phys.org": 1,
+    "The News Pakistan": 1,
+    "ESA": 3,
+    "BigGo Finance": 1,
+    "Chosunbiz": 1,
+    "The Cryosphere (Copernicus)": 2,
+    "GDACS": 1,
+    "Digital Boom": 1,
+    "The Hamilton County Reporter": 1,
+    "PRESS Insider": 1,
+    "Substack": 1,
+    "NZ Herald": 1,
+    "Nacionale": 1,
+    "Wiregrass Daily News": 1,
+    "WSB-TV": 1,
+    "ScienceDaily Natural Disasters": 2,
+    "Pratidin Time": 1,
+    "Down To Earth": 2,
+    "The Week": 1,
+    "Livemint Science": 1,
+    "Indian Masterminds": 2,
+    "Mongabay India": 1,
+    "The Indian Express": 1,
+    "DD News": 2,
+    "Press Information Bureau": 1,
+    "ThePrint": 1,
+    "Via Satellite": 1,
+    "ECOticias.com": 1,
+    "Aerocontact.com": 1,
+    "Tech Review Africa": 1,
+    "Innovation News Network": 1,
+    "KarloBag.eu": 1,
+    "The Daily Galaxy": 1,
+    "Insider Paper": 1,
+    "Institut d'Estudis Espacials de Catalunya - IEEC": 1
+  },
+  "feed_health": [
+    {
+      "source": "Geoawesomeness",
+      "url": "https://geoawesomeness.com/feed/",
+      "domain": "🛰️ Remote Sensing & GIS",
+      "status": "OK",
+      "in_window": 3
+    },
+    {
+      "source": "GIM International",
+      "url": "https://www.gim-international.com/rss",
+      "domain": "🛰️ Remote Sensing & GIS",
+      "status": "OK",
+      "in_window": 7
+    },
+    {
+      "source": "Geo Week News",
+      "url": "https://www.geoweeknews.com/feed",
+      "domain": "🛰️ Remote Sensing & GIS",
+      "status": "OK",
+      "in_window": 9
+    },
+    {
+      "source": "GIS Lounge",
+      "url": "https://www.gislounge.com/feed/",
+      "domain": "🛰️ Remote Sensing & GIS",
+      "status": "OK",
+      "in_window": 4
+    },
+    {
+      "source": "LIDAR Magazine",
+      "url": "https://lidarmag.com/feed/",
+      "domain": "🛰️ Remote Sensing & GIS",
+      "status": "OK",
+      "in_window": 1
+    },
+    {
+      "source": "OpenStreetMap Blog",
+      "url": "https://blog.openstreetmap.org/feed/",
+      "domain": "🛰️ Remote Sensing & GIS",
+      "status": "OK",
+      "in_window": 1
+    },
+    {
+      "source": "Geospatial World",
+      "url": "https://www.geospatialworld.net/feed/",
+      "domain": "🛰️ Remote Sensing & GIS",
+      "status": "OK",
+      "in_window": 0
+    },
+    {
+      "source": "NASA Science Earth",
+      "url": "https://science.nasa.gov/feed/?science_org=19791%2C22453",
+      "domain": "🛰️ Remote Sensing & GIS",
+      "status": "EMPTY",
+      "in_window": 0
+    },
+    {
+      "source": "ESA Observing the Earth",
+      "url": "https://www.esa.int/rssfeed/Our_Activities/Observing_the_Earth",
+      "domain": "🛰️ Remote Sensing & GIS",
+      "status": "FAIL HTTPError",
+      "in_window": 0
+    },
+    {
+      "source": "Nature Climate Change",
+      "url": "https://www.nature.com/nclimate.rss",
+      "domain": "🌡️ Climatology & Atmospheric Science",
+      "status": "OK",
+      "in_window": 4
+    },
+    {
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/feed/",
+      "domain": "🌡️ Climatology & Atmospheric Science",
+      "status": "OK",
+      "in_window": 4
+    },
+    {
+      "source": "Copernicus Climate Change",
+      "url": "https://climate.copernicus.eu/rss.xml",
+      "domain": "🌡️ Climatology & Atmospheric Science",
+      "status": "OK",
+      "in_window": 0
+    },
+    {
+      "source": "NOAA Ocean Service",
+      "url": "https://oceanservice.noaa.gov/rss/nosnews.xml",
+      "domain": "🌊 Oceanography & Marine Science",
+      "status": "OK",
+      "in_window": 0
+    },
+    {
+      "source": "Woods Hole (WHOI)",
+      "url": "https://www.whoi.edu/feed/",
+      "domain": "🌊 Oceanography & Marine Science",
+      "status": "FAIL ConnectTimeout",
+      "in_window": 0
+    },
+    {
+      "source": "ScienceDaily Oceanography",
+      "url": "https://www.sciencedaily.com/rss/earth_climate/oceanography.xml",
+      "domain": "🌊 Oceanography & Marine Science",
+      "status": "OK",
+      "in_window": 6
+    },
+    {
+      "source": "Oceanography (Google News)",
+      "url": "https://news.google.com/rss/search?q=(oceanography+OR+%22sea+level%22+OR+%22deep+sea%22+OR+%22coral+reef%22+OR+AMOC)+when:8d&hl=en-US&gl=US&ceid=US:en",
+      "domain": "🌊 Oceanography & Marine Science",
+      "status": "OK",
+      "in_window": 100
+    },
+    {
+      "source": "USGS Earthquakes M4.5+",
+      "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.atom",
+      "domain": "🏔️ Plate Tectonics & Seismology",
+      "status": "OK",
+      "in_window": 100
+    },
+    {
+      "source": "USGS Significant Earthquakes",
+      "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_month.atom",
+      "domain": "🏔️ Plate Tectonics & Seismology",
+      "status": "OK",
+      "in_window": 18
+    },
+    {
+      "source": "ScienceDaily Earthquakes",
+      "url": "https://www.sciencedaily.com/rss/earth_climate/earthquakes.xml",
+      "domain": "🏔️ Plate Tectonics & Seismology",
+      "status": "OK",
+      "in_window": 1
+    },
+    {
+      "source": "Seismology (Google News)",
+      "url": "https://news.google.com/rss/search?q=(earthquake+OR+seismic+OR+subduction+OR+tectonic+OR+tsunami)+(research+OR+USGS)+when:8d&hl=en-US&gl=US&ceid=US:en",
+      "domain": "🏔️ Plate Tectonics & Seismology",
+      "status": "OK",
+      "in_window": 100
+    },
+    {
+      "source": "Smithsonian GVP Weekly Volcanic Activity",
+      "url": "https://volcano.si.edu/news/WeeklyVolcanoRSS.xml",
+      "domain": "🌋 Volcanology",
+      "status": "OK",
+      "in_window": 14
+    },
+    {
+      "source": "The Watchers",
+      "url": "https://watchers.news/feed/",
+      "domain": "🌋 Volcanology",
+      "status": "OK",
+      "in_window": 10
+    },
+    {
+      "source": "ScienceDaily Volcanoes",
+      "url": "https://www.sciencedaily.com/rss/earth_climate/volcanoes.xml",
+      "domain": "🌋 Volcanology",
+      "status": "OK",
+      "in_window": 1
+    },
+    {
+      "source": "Volcanology (Google News)",
+      "url": "https://news.google.com/rss/search?q=(volcano+OR+eruption+OR+magma+OR+caldera+OR+lava)+(USGS+OR+monitoring+OR+research+OR+satellite+OR+observatory+OR+ash)+when:8d&hl=en-US&gl=US&ceid=US:en",
+      "domain": "🌋 Volcanology",
+      "status": "OK",
+      "in_window": 100
+    },
+    {
+      "source": "MINING.COM",
+      "url": "https://www.mining.com/feed/",
+      "domain": "⛏️ Mining & Geology",
+      "status": "OK",
+      "in_window": 36
+    },
+    {
+      "source": "Mining Technology",
+      "url": "https://www.mining-technology.com/feed/",
+      "domain": "⛏️ Mining & Geology",
+      "status": "OK",
+      "in_window": 10
+    },
+    {
+      "source": "International Mining",
+      "url": "https://im-mining.com/feed/",
+      "domain": "⛏️ Mining & Geology",
+      "status": "OK",
+      "in_window": 12
+    },
+    {
+      "source": "The Northern Miner",
+      "url": "https://www.northernminer.com/feed/",
+      "domain": "⛏️ Mining & Geology",
+      "status": "OK",
+      "in_window": 20
+    },
+    {
+      "source": "British Geological Survey",
+      "url": "https://www.bgs.ac.uk/feed/",
+      "domain": "⛏️ Mining & Geology",
+      "status": "OK",
+      "in_window": 1
+    },
+    {
+      "source": "ScienceDaily Geology",
+      "url": "https://www.sciencedaily.com/rss/earth_climate/geology.xml",
+      "domain": "⛏️ Mining & Geology",
+      "status": "OK",
+      "in_window": 5
+    },
+    {
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/feed/",
+      "domain": "🚀 Space & Geodesy",
+      "status": "OK",
+      "in_window": 7
+    },
+    {
+      "source": "NASA JPL",
+      "url": "https://www.jpl.nasa.gov/feeds/news/",
+      "domain": "🚀 Space & Geodesy",
+      "status": "OK",
+      "in_window": 6
+    },
+    {
+      "source": "GPS World",
+      "url": "https://www.gpsworld.com/feed/",
+      "domain": "🚀 Space & Geodesy",
+      "status": "FAIL HTTPError",
+      "in_window": 0
+    },
+    {
+      "source": "Phys.org Space",
+      "url": "https://phys.org/rss-feed/space-news/",
+      "domain": "🚀 Space & Geodesy",
+      "status": "OK",
+      "in_window": 30
+    },
+    {
+      "source": "ScienceDaily Space",
+      "url": "https://www.sciencedaily.com/rss/space_time.xml",
+      "domain": "🚀 Space & Geodesy",
+      "status": "OK",
+      "in_window": 12
+    },
+    {
+      "source": "SpaceNews",
+      "url": "https://spacenews.com/feed/",
+      "domain": "🚀 Space & Geodesy",
+      "status": "OK",
+      "in_window": 8
+    },
+    {
+      "source": "Space & Geodesy (Google News)",
+      "url": "https://news.google.com/rss/search?q=(geodesy+OR+GNSS+OR+Galileo+OR+BeiDou+OR+NavIC+OR+%22synthetic+aperture+radar%22+OR+Landsat+OR+Sentinel)+when:8d&hl=en-US&gl=US&ceid=US:en",
+      "domain": "🚀 Space & Geodesy",
+      "status": "OK",
+      "in_window": 100
+    },
+    {
+      "source": "The Cryosphere (Copernicus)",
+      "url": "https://tc.copernicus.org/xml/rss2_0.xml",
+      "domain": "🧊 Cryosphere & Polar Science",
+      "status": "OK",
+      "in_window": 8
+    },
+    {
+      "source": "Eye on the Arctic",
+      "url": "https://www.rcinet.ca/eye-on-the-arctic/feed/",
+      "domain": "🧊 Cryosphere & Polar Science",
+      "status": "OK",
+      "in_window": 0
+    },
+    {
+      "source": "ScienceDaily Ice & Polar",
+      "url": "https://www.sciencedaily.com/rss/earth_climate/ice_ages.xml",
+      "domain": "🧊 Cryosphere & Polar Science",
+      "status": "OK",
+      "in_window": 5
+    },
+    {
+      "source": "Cryosphere & Polar (Google News)",
+      "url": "https://news.google.com/rss/search?q=(%22ice+sheet%22+OR+%22sea+ice%22+OR+permafrost+OR+glacier+OR+Antarctic+OR+Greenland)+(melt+OR+study+OR+climate+OR+satellite+OR+research+OR+NASA+OR+ESA)+when:8d&hl=en-US&gl=US&ceid=US:en",
+      "domain": "🧊 Cryosphere & Polar Science",
+      "status": "OK",
+      "in_window": 100
+    },
+    {
+      "source": "GDACS",
+      "url": "https://www.gdacs.org/xml/rss.xml",
+      "domain": "🆘 Disaster & Hazard Monitoring",
+      "status": "OK",
+      "in_window": 151
+    },
+    {
+      "source": "Copernicus Emergency Management Service",
+      "url": "https://mapping.emergency.copernicus.eu/latest/feed/",
+      "domain": "🆘 Disaster & Hazard Monitoring",
+      "status": "OK",
+      "in_window": 1
+    },
+    {
+      "source": "ReliefWeb",
+      "url": "https://reliefweb.int/updates/rss.xml",
+      "domain": "🆘 Disaster & Hazard Monitoring",
+      "status": "EMPTY",
+      "in_window": 0
+    },
+    {
+      "source": "ScienceDaily Natural Disasters",
+      "url": "https://www.sciencedaily.com/rss/earth_climate/natural_disasters.xml",
+      "domain": "🆘 Disaster & Hazard Monitoring",
+      "status": "OK",
+      "in_window": 3
+    },
+    {
+      "source": "Disaster Monitoring (Google News)",
+      "url": "https://news.google.com/rss/search?q=(flood+OR+landslide+OR+cyclone+OR+hurricane+OR+typhoon+OR+wildfire)+(satellite+OR+mapping+OR+%22early+warning%22+OR+evacuation+OR+emergency)+when:8d&hl=en-US&gl=US&ceid=US:en",
+      "domain": "🆘 Disaster & Hazard Monitoring",
+      "status": "OK",
+      "in_window": 100
+    },
+    {
+      "source": "The Hindu Science",
+      "url": "https://www.thehindu.com/sci-tech/science/feeder/default.rss",
+      "domain": "🇮🇳 India",
+      "status": "OK",
+      "in_window": 14
+    },
+    {
+      "source": "The Hindu Environment",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/feeder/default.rss",
+      "domain": "🇮🇳 India",
+      "status": "OK",
+      "in_window": 18
+    },
+    {
+      "source": "Down To Earth",
+      "url": "https://prod-qt-images.s3.amazonaws.com/production/downtoearth/feed.xml",
+      "domain": "🇮🇳 India",
+      "status": "OK",
+      "in_window": 20
+    },
+    {
+      "source": "Mongabay India",
+      "url": "https://india.mongabay.com/feed/",
+      "domain": "🇮🇳 India",
+      "status": "OK",
+      "in_window": 12
+    },
+    {
+      "source": "Livemint Science",
+      "url": "https://www.livemint.com/rss/science",
+      "domain": "🇮🇳 India",
+      "status": "OK",
+      "in_window": 2
+    },
+    {
+      "source": "ISRO & NRSC (Google News)",
+      "url": "https://news.google.com/rss/search?q=(ISRO+OR+NRSC+OR+Bhuvan+OR+NavIC+OR+SVAMITVA)+India+when:8d&hl=en-IN&gl=IN&ceid=IN:en",
+      "domain": "🇮🇳 India",
+      "status": "OK",
+      "in_window": 99
+    },
+    {
+      "source": "India Geospatial (Google News)",
+      "url": "https://news.google.com/rss/search?q=India+(geospatial+OR+GIS+OR+%22remote+sensing%22+OR+%22earth+observation%22+OR+landslide+OR+cyclone)+when:8d&hl=en-IN&gl=IN&ceid=IN:en",
+      "domain": "🇮🇳 India",
+      "status": "OK",
+      "in_window": 51
+    },
+    {
+      "source": "Global EO Agencies (Google News)",
+      "url": "https://news.google.com/rss/search?q=(ESA+OR+NASA+OR+JAXA+OR+CNSA+OR+INPE+OR+CSIRO+OR+Copernicus)+(%22earth+observation%22+OR+satellite+OR+geospatial+OR+mapping)+when:8d&hl=en-US&gl=US&ceid=US:en",
+      "domain": "🌐 Global Geospatial Intelligence",
+      "status": "OK",
+      "in_window": 89
+    },
+    {
+      "source": "Global Satellite Mapping (Google News)",
+      "url": "https://news.google.com/rss/search?q=(%22earth+observation%22+OR+%22geospatial+intelligence%22+OR+%22satellite+mapping%22+OR+%22digital+twin%22+Earth)+when:8d&hl=en-US&gl=US&ceid=US:en",
+      "domain": "🌐 Global Geospatial Intelligence",
+      "status": "OK",
+      "in_window": 41
+    },
+    {
+      "source": "Phys.org Earth",
+      "url": "https://phys.org/rss-feed/earth-news/",
+      "domain": "Shared Science Feeds",
+      "status": "OK",
+      "in_window": 30
+    },
+    {
+      "source": "ScienceDaily Earth & Climate",
+      "url": "https://www.sciencedaily.com/rss/earth_climate.xml",
+      "domain": "Shared Science Feeds",
+      "status": "OK",
+      "in_window": 11
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/nature.rss",
+      "domain": "Shared Science Feeds",
+      "status": "OK",
+      "in_window": 72
+    },
+    {
+      "source": "Nature Geoscience",
+      "url": "https://www.nature.com/ngeo.rss",
+      "domain": "Shared Science Feeds",
+      "status": "OK",
+      "in_window": 2
+    },
+    {
+      "source": "Eos (AGU)",
+      "url": "https://eos.org/feed",
+      "domain": "Shared Science Feeds",
+      "status": "OK",
+      "in_window": 15
+    },
+    {
+      "source": "EarthSky",
+      "url": "https://earthsky.org/feed/",
+      "domain": "Shared Science Feeds",
+      "status": "OK",
+      "in_window": 10
+    },
+    {
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/feed/",
+      "domain": "Shared Science Feeds",
+      "status": "OK",
+      "in_window": 32
+    }
+  ],
+  "domains": [
+    {
+      "label": "🛰️ Remote Sensing & GIS",
+      "count": 10,
+      "articles": [
+        {
+          "title": "CHC Navigation Introduces ES8 GNSS Auto-Steering System with Integrated Display",
+          "summary": "Shanghai, China, December 15, 2026. CHC Navigation (CHCNAV), a global provider of precision agriculture solutions, announced the launch of the ES8, an integrated GNSS auto-steering system featuring a 7-inch touchscreen built into the center of a motorized steering wheel. Designed to simplify installation and daily operation, the ES8 provides automatic guidance for agricultural machinery while",
+          "source": "Geo Week News",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T20:51:15+00:00",
+          "url": "https://www.geoweeknews.com/articles/chc-navigation-introduces-es8-gnss-auto-steering-system-with-integrated-display/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Closing Construction’s Information Gap",
+          "summary": "A crack in a wall or an overdue repair can oftentimes point to a safety concern. However, recognizing the risk depends on having the right information at the right time. When records and construction plans are spread across different teams, important details can be missed. Sunil Pandita, Chief Division Officer of Planning and Design at",
+          "source": "Geo Week News",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T20:38:32+00:00",
+          "url": "https://www.geoweeknews.com/articles/closing-constructions-information-gap/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Lidar drones help to protect Aboriginal heritage in the Blue Mountains",
+          "summary": "Three previously unregistered Aboriginal rock shelters have been identified in Australia's Blue Mountains using drone-based Lidar. Researchers from the Vere Gordon Childe Centre at the University of S...",
+          "source": "GIM International",
+          "date": "22 December 2026",
+          "published_iso": "2026-12-22T13:45:33+00:00",
+          "url": "https://www.gim-international.com/news/lidar-drones-help-to-protect-aboriginal-heritage-in-the-blue-mountains",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "AI is the catalyst; uncertainty is the challenge; dependability is the solution",
+          "summary": "For much of its commercial history, the Earth observation (EO) industry has been defined by what its satellites can see. Spatial resolution, spectral capabilities, revisit frequency and collection capacity have been the principal measures of technological advancement and competitive differentiation. These remain critically important, but as we enter 2027, another measure of progress is becoming",
+          "source": "Geoawesomeness",
+          "date": "22 December 2026",
+          "published_iso": "2026-12-22T12:30:46+00:00",
+          "url": "https://geoawesome.com/ai-is-the-catalyst-uncertainty-is-the-challenge-dependability-is-the-solution/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Key milestones for new 'brains' of Galileo's second-generation satellites",
+          "summary": "In the coming years, 16 Galileo Second Generation satellites are set to join the current fleet, bringing unprecedented positioning, navigation and timing capabilities. Among their new features is an a...",
+          "source": "GIM International",
+          "date": "22 December 2026",
+          "published_iso": "2026-12-22T12:03:00+00:00",
+          "url": "https://www.gim-international.com/news/new-brains-for-galileos-second-generation-satellites-reach-key-milestones",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Beyond the Fence Line",
+          "summary": "Security professionals should view data centers as self-contained ecosystems that demand protection as sophisticated as the advanced technology they house. Yet many of...",
+          "source": "LIDAR Magazine",
+          "date": "22 December 2026",
+          "published_iso": "2026-12-22T02:47:12+00:00",
+          "url": "https://lidarmag.com/2026/12/21/beyond-the-fence-line/?utm_source=rss&utm_medium=rss&utm_campaign=beyond-the-fence-line",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Greenwich Mean Time and the Geography of Time Zones",
+          "summary": "Greenwich Mean Time (GMT) is the time kept at 0° longitude in Greenwich, England. Britain uses it only in winter. Much of West Africa uses it all year.",
+          "source": "GIS Lounge",
+          "date": "22 December 2026",
+          "published_iso": "2026-12-21T19:30:52+00:00",
+          "url": "https://www.geographyrealm.com/geography-time-zones/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Which Country Has the Most Time Zones?",
+          "summary": "Find out which country has the most time zones and how many countries in the world have at least two time zones.",
+          "source": "GIS Lounge",
+          "date": "22 December 2026",
+          "published_iso": "2026-12-21T18:30:36+00:00",
+          "url": "https://www.geographyrealm.com/country-time-zones/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Planet Reports $107.1 Million in Quarterly Revenue, Up 32% Year Over Year",
+          "summary": "Planet’s sales are growing, but bigger satellite deals bring uneven payments and delivery costs. Here is how it compares with BlackSky, Satellogic and Spire.",
+          "source": "Geoawesomeness",
+          "date": "18 December 2026",
+          "published_iso": "2026-12-18T12:46:57+00:00",
+          "url": "https://geoawesome.com/planet-financial-results-earth-observation-peer-comparison/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "OSMF Fundraising 2026/27",
+          "summary": "OSM Moves the World. Let’s Keep OSM Moving! At the beginning of December, we launched our first fundraiser in a couple of years, because OpenStreetMap is free to use, but not free to maintain. When OSM started, one of the idea’s was that by creating a map and opening the data, the data would be",
+          "source": "OpenStreetMap Blog",
+          "date": "17 December 2026",
+          "published_iso": "2026-12-17T15:34:29+00:00",
+          "url": "https://blog.openstreetmap.org/2026/12/17/osmf-fundraising-2026-27/",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🌡️ Climatology & Atmospheric Science",
+      "count": 11,
+      "articles": [
+        {
+          "title": "Rock added to farm fields can remove CO₂ from atmosphere without becoming a source",
+          "summary": "One way to remove carbon dioxide (CO2), the primary greenhouse gas emitted from human activities, from the atmosphere comes from an unusual source: farmers growing crops. Using a practice called enhanced rock weathering, farmers can balance soil acidity and replenish soil nutrients by spreading crushed limestone or silicate rocks like basalt on fields. The rocks consume atmospheric CO2 as they break down.",
+          "source": "Phys.org Earth",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T23:20:02+00:00",
+          "url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Cooling locks CO₂ already captured by amines into ice-like crystals",
+          "summary": "Researchers in Japan have discovered that carbon dioxide (CO2) already captured by amines can be retained in ice-like cage crystals known as clathrate hydrates simply by adding tetrahydrofuran (THF) and cooling the solution. The resulting hydrates incorporate both the amines and their CO2-bound chemical species (such as carbamates), and several of the crystals exhibited a distinct blue color. The finding points to a…",
+          "source": "Phys.org Earth",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T20:00:10+00:00",
+          "url": "https://phys.org/news/2026-12-cooling-captured-amines-ice-crystals.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "The hazy supply chain behind Chiang Mai’s smoke season",
+          "summary": "CHIANG MAI, Thailand — “Our traditional way of life changed,” said Ahliang, bobbing on a wooden boat as plumes of smoke rose along the lake’s shore. The amoeba-shaped lake swells during the monsoon season and all but disappears during the hot, dry season. But in recent years, Thailand’s northern capital Chiang Mai has added a",
+          "source": "Mongabay",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T02:25:35+00:00",
+          "url": "https://news.mongabay.com/2026/12/can-anyone-trace-thailands-corn-a-hazy-supply-chain-undercuts-efforts-to-end-smoke-season/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Climate change is causing more clouds to form at night — amplifying global warming",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04180-y A trend of more high-altitude clouds at night in the tropics could represent a new climate warming feedback mechanism.",
+          "source": "Nature",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T00:00:00+00:00",
+          "url": "https://www.nature.com/articles/d41586-026-04180-y",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04096-7 Highly challenging experiments have revealed the structure of an active methane-producing enzyme — and provide a blueprint for studying oxygen-sensitive proteins.",
+          "source": "Nature",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T00:00:00+00:00",
+          "url": "https://www.nature.com/articles/d41586-026-04096-7",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Ancient Mountain Growth Spurts May Have Sparked Complex Life",
+          "summary": "A new study shows that two surges in mountain growth on Earth, including the period in which these mountains of Norway’s Western Gneiss Region formed, coincided with major rises in atmospheric oxygen. Credit: Matthijs Smit",
+          "source": "Eos (AGU)",
+          "date": "22 December 2026",
+          "published_iso": "2026-12-22T14:12:30+00:00",
+          "url": "https://eos.org/articles/ancient-mountain-growth-spurts-may-have-sparked-complex-life",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Undisturbed forest canopies slow understory warming by more than one-third across Europe",
+          "summary": "Nature Climate Change, Published online: 22 December 2026; doi:10.1038/s41558-026-02824-5 The extent to which forest understory warming is decoupled from contemporary climate warming remains unresolved. The authors show that subcanopy temperatures across Europe warm substantially slower than macroclimate temperatures, but forest disturbances can rapidly erase this thermal decoupling.",
+          "source": "Nature Climate Change",
+          "date": "22 December 2026",
+          "published_iso": "2026-12-22T00:00:00+00:00",
+          "url": "https://www.nature.com/articles/s41558-026-02824-5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Funding for local adaptation",
+          "summary": "Nature Climate Change, Published online: 21 December 2026; doi:10.1038/s41558-026-02843-2 Global climate finance still favours large and complex projects over local ones, yet international talks struggle to reach a common ground. Expanding small, flexible community-driven grants offers a practical way forward.",
+          "source": "Nature Climate Change",
+          "date": "21 December 2026",
+          "published_iso": "2026-12-21T00:00:00+00:00",
+          "url": "https://www.nature.com/articles/s41558-026-02843-2",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
+          "summary": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035. The…",
+          "source": "Carbon Brief",
+          "date": "18 December 2026",
+          "published_iso": "2026-12-18T12:10:52+00:00",
+          "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’",
+          "summary": "The UK has fallen nearly £170m short of a funding pledge to protect forests in developing countries, according to data…",
+          "source": "Carbon Brief",
+          "date": "18 December 2026",
+          "published_iso": "2026-12-18T07:00:00+00:00",
+          "url": "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "In Some Regions, El Niño Is Dramatically Driving Up Dengue Cases",
+          "summary": "The mosquito-borne illness dengue is growing more common in some regions as El Niño persists. Credit: coniferconifer, Flickr , CC BY 2.0",
+          "source": "Eos (AGU)",
+          "date": "16 December 2026",
+          "published_iso": "2026-12-16T17:02:54+00:00",
+          "url": "https://eos.org/research-and-developments/in-some-regions-el-nino-is-dramatically-driving-up-dengue-cases",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🌊 Oceanography & Marine Science",
+      "count": 12,
+      "articles": [
+        {
+          "title": "Hurricanes in Hawai‘i Trigger First Payouts From Novel Coral Reef Insurance",
+          "summary": "",
+          "source": "Inside Climate News",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T10:00:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQklZdWg3M0hkLU5sYTVnV1ZINkxQMmp1Q3pVUUsyZFA0TE0xdkpCeHgzTER1OS1reU9GVHY3clpmcUJzLWZzeEZiM3hfZzB0eWlZQkVkNXhRajBmNVp3Z25nX1JGX1JpSHoxV0F1Y2VhdDdDRDkxSHp2c3ozZWxWWWotQWRnUXNXRVZhdXcwbXlnZGw0b0E?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "GSO’s Top Moments of 2026 – Graduate School of Oceanography",
+          "summary": "",
+          "source": "The University of Rhode Island",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T06:52:27+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xREZZb0xOaXdKanNKMUd1UVJORjBSZ0dlRXZyVnBtWHFEdzAxS2wyOTRfVlJRaVlyNndId1dUNlhvaXA2OXlyYjlGdG16UnkyQjUxSWMySWswMmRYWGpuTV96Y2Q?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Rising Seas, Rising Hopes – A Sea-Level Scientist’s 3 Wishes for Asia",
+          "summary": "",
+          "source": "Hidropolitik Akademi",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T06:36:39+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZTZzUGxRakVjQmRZdEgtZWtxTDVrZUswaGpRTGNlTHRYMFh4RXgwTWpueUdvejUtaWlmaXh0Q0xPZkYxZ0l0Y2M4ekZ6TXh6VEVObUZHeDItaG5aZTlSZFJaSGV2NnQyRVFwbzR0ZFAxMHZBd2dIYVVqV1I4bkpCcEJRRG5McEFZdlNqTks2R3plN1FHTVl1TGdkaVFQR21VZGFhTTZBSm9UZV84YkNmdHY3a1dPNGNyUHYw?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Coral Reef Carbon Sink Study: Sediment Burial Equals 65% of Reef CO2 Release; Export Unmeasured",
+          "summary": "",
+          "source": "Tech Times",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T03:26:42+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRjlYMGxVRDZJTVNyUGpqak5TWG1zeWU3UDVYVXBhQjh3MnRsbDlmenhxRnYxZF9hOVh0MU1tTjdIY01iZVB6ekwwN1E2T3laZm9td3lEZllER2lTNzQzWW9zbXR3dlN4anhuOFgzcWs5elVmbUM1OXVBcGg0eGhubnN3ZlBqOHRaeElOZXczQ2xVVDdiYXdhcXB2Vk9zaVBjVjVmOUxlcmRYYkNBcWN3S2hnc2UwVTZUS1pGVTdxOVhfNlRzSlZjQXZOWVZTZE5YcVYzSlVhS3RFaG5F?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Mexico Coral Reef Loses 94% of Coral to Accumulated Heat, Not Hottest Water, Study Finds",
+          "summary": "",
+          "source": "Tech Times",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T03:22:46+00:00",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTy0yc0t6SmZCRVplUWIwdVJrZG55ZmRuT0FSWHlWUlRTOFJneFBnY2ZtSlE5NEJXZjJqZl9NVnp6TFRaUHlSUkZDZ0hYMGJpYkdvNHMyRjRUMDJpc01TeG5GMTdLcU9nYzVMN3lzLTN2WW1fNUZqZlphZUZMOXpDdnVGMW9RYWZHOVdYWnV5UVh1eXZ0OTUyNG5sWVgtTW12bjZ6UnBKV2FJdlpVVmNhYzBkM1Zfd1VPUGNWcXVSRkFuSEdnbnB1Y19fX1JPdDg?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Sea level risk to global liner shipping emerges where observed exposure meets network criticality",
+          "summary": "",
+          "source": "Nature",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T21:46:16+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FQ2I5NWxZN3JIUlVrWmE3QXBlWTg0SW1VRGE0amJod2hQd1QwWEZrSUdiSThsYXJPaXRtV2dBYndBbk5pYUJsM1k4TjVyeXozRGhCMDA0RngzQlNqZmlR?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "A rare Florida coral reef could face a new threat from shrimp trawlers",
+          "summary": "",
+          "source": "NewsBreak: Local News & Alerts",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T20:17:18+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWkdaMUczWUpKN191eG8xWUdjWTB6d0NVRHh1eHZxMUM0dm9SaHJhc1ZpYkNfZ0EybGgwclV1SDdmaUlNQWRNOGo2blhZcm5admJCTFplYjFUaEY3emNPRGlGYzlRZFF4WlRCTE5XWm92UVlWaExxcEtRNGdyd1NFWlFKZWhoc243UWR1RkdMSGY2a292X3lGQXZhX25DTHRGNDlrQ2hXNE9NYUQ2Tm40TE51dnJRM0d6SVNYS2hzenFaMjBOa1RGQ2Nwd1FoaGpvVmw0aWt6dmZfZw?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "San Diego sees first sea turtle nesting in Mission Beach, Service confirms",
+          "summary": "",
+          "source": "NBC 7 San Diego",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T18:52:09+00:00",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbjh3Wi1YMXNDNGxUd2pZTU50UVA1MHI1UFVhYklNVkpJbjhXYjhzZHZHSTJlb2d6MEVHMVVyTEtOY0dJell6VTZySVI1WDZLb0wxeTItT08wR2hnZVBXZXduQmlLMTZwV002d1BtamVtTjB2T1VETlVEblZKTzE3dWpTX3VYYUttUEkwNlA0ODEtdDR6ZjdnanRlOFVkZWV5RU1HZkhxa281R210VUHSAbYBQVVfeXFMTjdpMTQzajV1QUJrZE9qUWE1MmdKVUFVMXptLThlXzhDZlZxT05ycXdVdWxOLVRwSXFRX3VhUVRJY2JGMDZCLVc3Z0pnd0RULUVoRkNzb2hnUnFxVG5JYjRlWVJNbG9fVm8wcjhyLU80eDZkRWJyYzkyWll3WHdnNzhUQTZUc2ZFMERrTXpFSDc3NjJFRWx2enE0Sld4bXNhVWJ3bzBvdDlMbG5qUHBkTVE4R2N2SUE?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Trawling has complex consequences for the carbon cycle",
+          "summary": "Fishing nets disturb more than just sea life when they're dragged across the ocean floor. They also stir up marine sediment, which contains one of the largest pools of organic carbon on Earth. But whether this disturbance causes a trawled patch of ocean to release more carbon into the atmosphere than it would have without trawling depends on the context, shows a new study by Tiwari and team published in Earth's…",
+          "source": "Phys.org Earth",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T18:00:02+00:00",
+          "url": "https://phys.org/news/2026-12-trawling-complex-consequences-carbon.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Microplastics transfer from sea turtles to their eggs, scientists find",
+          "summary": "In a worrying first, the Manchester researchers, in collaboration with scientists in Panama, have found that mother turtles are passing tiny pieces of plastic directly into their eggs, potentially threatening the next generation. The discovery, published in the journal Marine Pollution Bulletin, raises fresh concerns about the devastating impact of plastic pollution on marine wildlife.",
+          "source": "Phys.org Earth",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T17:20:01+00:00",
+          "url": "https://phys.org/news/2026-12-microplastics-sea-turtles-eggs-scientists.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi",
+          "summary": "COLOMBO – In the deep, current-swept straits of eastern Indonesia, protecting an elusive ocean predator begins on the shoreline. For marine conservationist Rafid Shidqi, co-founder and project leader of Thresher Shark Indonesia (TSI), safeguarding the endangered pelagic shark means rewriting the traditional conservation playbook — replacing top-down restrictions with trust, partnership, and shared stewardship.…",
+          "source": "Mongabay",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T03:00:21+00:00",
+          "url": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
+          "summary": "Ancient forests swallowed by rising seas thousands of years ago have become extraordinary underwater ecosystems that rival coral reefs in fish biodiversity. These hidden peat reefs may also harbor significant reserves of ancient carbon and provide critical refuges for marine life as coral reefs decline.",
+          "source": "ScienceDaily Oceanography",
+          "date": "22 December 2026",
+          "published_iso": "2026-12-22T11:51:55+00:00",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🏔️ Plate Tectonics & Seismology",
+      "count": 12,
+      "articles": [
+        {
+          "title": "M 4.8 - 15 km NNE of Netrakona, Bangladesh",
+          "summary": "DYFI? - IV Time 2026-12-24 05:23:15 UTC 2026-12-24 05:23:15 UTC at epicenter Location 25.011°N 90.779°E Depth 10.00 km (6.21 mi)",
+          "source": "USGS Earthquakes M4.5+",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T09:56:32+00:00",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89s",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "M 4.5 - 83 km ENE of Puerto Ocopa, Peru",
+          "summary": "Time 2026-12-24 07:40:46 UTC 2026-12-24 07:40:46 UTC at epicenter Location 10.740°S 73.664°W Depth 121.27 km (75.35 mi)",
+          "source": "USGS Earthquakes M4.5+",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T08:25:27+00:00",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ac",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "3.8-magnitude earthquake shakes Contra Costa County, USGS says",
+          "summary": "",
+          "source": "KCRA",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T06:53:08+00:00",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNkVZRGFha0lOQnNjd2o4RlBnQ1MzSmxiVFNkd1pzVy1jUGJvNHpxVHNtNWVpaEVlV1ZERHFTN2hDelpzUTc1b3BCdjlDZ3N3OXBqUW1IQ2J4V05HTldHbmduZ1hnc210b1lPZmhLWDJNMkQ1bUdNeUJBNFpfUG5oV043OE1RaTA?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Earthquake jolts Dhaka, several other parts of Bangladesh",
+          "summary": "",
+          "source": "Prothom Alo English",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T05:36:37+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yT3c1YzByVmNkTWsyZFhzWVRNdXJvcGtpXzQ2dmFKUW1SRk9vWUs2UDRzRUw0WS1DXzc5TXBiblVFeGtxWE94bWVJczVfUVB2ckFCam9KUm93MTjSAWhBVV95cUxOdU9RaGo5WHRjRUNpa1ZqaXhiMEJkZmxnRHFQWm80NllkalVYalRnbWhnaFRnYnFuRGVpSGd3SmZUMzZyZmZIdWV6VkZxTzVZbEVKa19FVVpLb29SOU5Pcy1OdlNPTTAyNQ?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "M 5.2 - 8 km NNW of Minto, Alaska",
+          "summary": "PAGER - GREEN ShakeMap - V DYFI? - V Time 2026-12-11 05:00:44 UTC 2026-12-11 05:00:44 UTC at epicenter Location 65.228°N 149.400°W Depth 5.00 km (3.11 mi)",
+          "source": "USGS Significant Earthquakes",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T05:10:59+00:00",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "M5.1 earthquake strikes near Shinmachi, Japan",
+          "summary": "M5.1 earthquake strikes near Shinmachi, Japan cedarnews.net",
+          "source": "cedarnews.net",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T04:18:15+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM2pmOHBZcGxyMmR2RllwQS1aWTJWeTNQci1lenBZenQ5R3p2QmdSTzBiaEtCMDJiNlBnbjdVcnNEc1A0eE9mSDMtR2tKT2dVM1hJMjdZaVZEU19SeG5COWJJZHNoY0NQUUtwUkVMUzNkaXQtRnhfWEJJRFBRaHJ5S2hVa2dhUURN?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "M5.3 South Sandwich Islands Earthquake: USGS and Germany's GFZ Differ 16 Miles on Depth",
+          "summary": "",
+          "source": "Tech Times",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T03:13:55+00:00",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVDBHTHR2ZF9XUEtKNjFiemVkTzZRSzRITUNsd2lSMGEyUEpZUEtaa19PUTljOXY4TzNnUHRSNEkxMmtiLXBiV3VtdjZiQ2VRdXhqNDhScnp0Q2NJVTZqU0tJOUVQa0I4N2tMSlVwMUZseU9pNENTN21kWUJNemFNalNTTEJMaDNMOWlkcE82djJiVzJKcjNhbVNuODZIRWt0TzM5THdpTXJJNjUzRzJ6UUUtNGFyZ0VwZThJQ3A2ZVBLSEk2X0dtbElNMFg?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "M 5.2 - 33 km WSW of Nanwalek, Alaska",
+          "summary": "ShakeMap - IV DYFI? - V Time 2026-12-02 02:57:25 UTC 2026-12-02 02:57:25 UTC at epicenter Location 59.243°N 152.470°W Depth 69.70 km (43.31 mi)",
+          "source": "USGS Significant Earthquakes",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T03:07:36+00:00",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "M3.2 earthquake strikes near Silver Springs, Nevada",
+          "summary": "M3.2 earthquake strikes near Silver Springs, Nevada cedarnews.net",
+          "source": "cedarnews.net",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T02:21:17+00:00",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX3Z6ekFQY3FDRURaNTN5R0tweHd4bDNfYkl0UGMxOXNVeVhOR0RLdGpQVXFkUHZfUm1oUkJIdjdDSGJZYkZwbTdfVE9neFBVZDdFRHZ4TGdpZ1hoLVBnbXlnTUw5R1JwQ3A3emFJOW5iSHVsN2diRWZuSC1qTXlJSEV6TDRPVnQ5ZlVOVXZzdFo4SXd2UVE?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Centre sanctions Rs. 16.39 crore for 14 Himalayan earthquake studies",
+          "summary": "",
+          "source": "https://www.newsage.in/",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T20:37:54+00:00",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZVEdKLXJxUGhmOGNST1VhNWJCaXE2VXdfWGIwTTBZcWJKa1pjU0FHeWZxSmQ1Q2dybHhMb0UtbkpvU0U0T2M0OGxLYV9lNXRKNmxScG41TVhLNksxWXp6VjJtX1owZVFhZmpLNGxacUFYdmI1X2luT3RMdFAtZw?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Earthquake rattles Rockland County, USGS says",
+          "summary": "Earthquake rattles Rockland County, USGS says CBS News",
+          "source": "CBS News",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T19:35:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmt2amxNQVhpdGktYzlqZXRjS2N0dHZTcUFrYjdpaWdwUmZXWHplSkF6NV9mdE1ic1l2VWlCbmtmOTFlVS16ZHJIWlRoREo2TEc5SXpNT1pMd25CbGQya3VCTl9md2EzRF95OExGUkxfb2lpUTliS2dpcXNaYThzVTg2WmFjWnFGSFZZ?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Earthquake Activity Continues Near Arkansas With 253 Regional Quakes in Past Year",
+          "summary": "",
+          "source": "Arkansas Radio",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T18:06:53+00:00",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWUt2YmhJVmljNnVMYlNXRnVib09sRGVKUlpSX2k5cVZMbFJFMUVyTEJmRkZzOGJQMTZLT3Q3LVRnZWpNQS1oRzBQS05PYzlPbGVFSEtGMTk4bjlfR2xxSEpHVmtuaE1aWjZjb05QOU9yY0lDTmdDUjEwWUg0SHJlRkMxRQ?oc=5",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🌋 Volcanology",
+      "count": 12,
+      "articles": [
+        {
+          "title": "Japan wants to use atomic clocks to tell when the ground rises a centimetre",
+          "summary": "",
+          "source": "Antigua News",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T07:30:45+00:00",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQejlzNy1HckhseHF1M3ZQWVlYUzRVY1BrdFk4UkxKUGl6UWtjd0sxa2lCLXVHMEtWZ0gwWExXaEZHZ3hqeThrTGttZzdkWG1La1BwemEwcXVhdUtfQmc0alVwUnl3ZkRuNDUxVmJtclpqV3g2UWk1S2JkWERtQ1ktYnF5emJVZ052d2J3QU5RNUhOb3V2THJmTWR3?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Dead Sea mud reveals a Turkish volcano erupted in winter 8,900 years ago",
+          "summary": "",
+          "source": "Antigua News",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T07:30:34+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbGVzZFI3R0UwRzFGOEJ1QzBWclJiTTV5QUt5TEpvbENyOEh5RzRSUGppVmVnUkZoUndnWk9DcWJGNFBfaHNaaUdhVmhxNnIxQXBUR1pIaThjUkVtTXFiNEw3c0pFSEN4WmNfdjBiQndzVU5HdTFaTVQweUdsZEg5OTFlRE9iS1dpaEd3?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Puracé Volcanic Ash Advisory",
+          "summary": "Puracé Volcanic Ash Advisory Volcano Discovery",
+          "source": "Volcano Discovery",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T06:41:24+00:00",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSV9sQ1dIazdFU2xaTUN1bmNEWHhidFBDRGE1aXdobEJYX1RaN2w1TkFKcGZrOXR5ZXBNUVBZSWZROHJFZ2J0S1BNM29KNFllWUdtZXRfUDBveGtTZk92R3pxUVhrdUc1NkowRTVaeTZTWWRGQzFEQVpyTWx0SXRYVnNJU0RGdw?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "VOLCANO WATCH: Two Years of Episodic Lava Fountaining at Halemaʻumaʻu, Kīlauea",
+          "summary": "",
+          "source": "Big Island Video News",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T02:49:54+00:00",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUWJNWmFLeTZySkhLS1FINHBsVXE3RDd3NE5KVl82S2NBY2xNVk56cVpEeDJvYVlmb0R6OEZWRFpyVWZadkVSSTMzWGlxQXkxMnJUZENGMmdwQU42NDRVb2RCdmI1dl9TNXhVWVdOaG1OQ0ZlTFVtSS0xdHFKQkJpYmlFVkFkaGdhWTY3UzdLYnlMREtxQnRITWVOU1FMcUM4QkpZdG54QmR4N3VzNVpWOFZqbzM2dGVzSW5GLVFmYVRKWUlmWVRBVkMtdXE4Zw?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Varved sediments constrain the seasonal timing and atmospheric dispersal of an early Holocene eruption",
+          "summary": "",
+          "source": "Nature",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T02:19:59+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ITjVaWUEtSmVCcmR2ZDFObXlobDczMU1HOExhYTZjZF85VVlGNEdqV0F4RjA5LUI5YWkySTM0MnNJcGltMHFOVlZTdDdkWi1YREE2UHpmYlBkTllPV3pR?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Reventador Volcanic Ash Advisory: ash plume to 14,000 ft (4,300 m) as of Dec 23, 23:00 UTC",
+          "summary": "",
+          "source": "Volcano Discovery",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T00:24:30+00:00",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcE50RnB5VXRucEp2RXBFdDgydndDZ1Z4ODBRZzlXWFFiS1dueW1lTWF4VFlJSUhTaHd2NE9SR1J0N19PNTB1RmRoNUNBdnhUc1hNa3d0U25jQjRNRmp0YmlXY3JwZjlOX245eWNNRVFjTUlPMUt0RHhfLXJMMzQtaW5BRHpMZms5Q1k2Tg?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "December 23, 2026—Kīlauea summit eruption reference map",
+          "summary": "",
+          "source": "USGS (.gov)",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T23:59:59+00:00",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUkcxY3c5VEFDVm9oTXNVV0tFblpVQ1NKNUt6QmZWVDNVc3E1Z0FFNjcwdkhfQ1lpX2hIQ09ReGZua3AwZ3BzVXZpeHVnUGdEMUNJZmx1VGp1NXNJMkZWTzFlQlZyaWtBTDBrRGlLRUc4ZHhtTnJQZHZIQTAycGRTa3lvVVFCZWx3RjhnVWs5bUhNUQ?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "December 23, 2026—Kīlauea summit eruption lava thickness through episode 57",
+          "summary": "",
+          "source": "USGS (.gov)",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T23:59:59+00:00",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWF8yVXFNXzRQMlNsa3hkb3YtRjFXNVZycDBlRGRFdnpPd2JMNDhaS0swamF5THd6bVdoZDhndWV4S3p2SVRkR192LUhndUpnN0kzaHpyMWN4Y1ViMHE0SXlUallYNTdVZ1poOGxCRnlxRnJkb3ctck1JZWYxZHFWdV9oaEo1SVcyaXh4YTRlVzhYQzlmY3FPUUtZejBXTy1ybmdfY0c5bkpELVZ0?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Los sismos lentos están cambiando la forma en que determinamos dónde ocurrirá un gran terremoto",
+          "summary": "Investigadores en las costas del Pacífico de Costa Rica, México y Chile—regiones enclavadas en el Cinturón de Fuego, donde ocurre el 90 % de la actividad sísmica del planeta—buscan entender cómo a veces los sismos lentos disparan grandes terremotos. Crédito: Knowable Magazine",
+          "source": "Eos (AGU)",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T14:10:29+00:00",
+          "url": "https://eos.org/articles/slow-earthquakes-are-reshaping-how-we-pinpoint-where-the-big-ones-will-happen-spanish",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "WMO forecasts January peak for El Niño, with very strong conditions through March",
+          "summary": "The World Meteorological Organization (WMO) expects El Niño to reach peak intensity around January 2027 before gradually weakening. Its influence on global temperatures and rainfall patterns is expected to continue well into 2027, prolonging flood and drought risks across several continents. Source",
+          "source": "The Watchers",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-22T20:53:42+00:00",
+          "url": "https://watchers.news/2026/12/22/wmo-forecasts-january-peak-for-el-nino-with-very-strong-conditions-through-march/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Ahyi (United States) - Report for 17 December-23 December 2026 - Continuing Eruptive Activity",
+          "summary": "The US Geological Survey reported that a submarine plume of discolored water, 2.9 km long, was visible over Ahyi Seamount in a 16 December satellite image. No signals were detected in data from underwater pressure sensors near Wake Island (about 2,270 km E of Ahyi). The report noted that the summit had grown over the course of previous eruptions to 55 m below sea level. The Aviation Color Code remained at Yellow…",
+          "source": "Smithsonian GVP Weekly Volcanic Activity",
+          "date": "22 December 2026",
+          "published_iso": "2026-12-22T05:55:24+00:00",
+          "url": "https://volcano.si.edu/reports_weekly.cfm",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Over 427 000 customers without power in Washington as winter storm hits Puget Sound, USA",
+          "summary": "Heavy snow and strong winds disrupted electricity supplies across western Washington on December 20, 2026, with King County accounting for more than half of the 427 793 customers without power statewide.Seattle–Tacoma International Airport matched its December 20 snowfall record with 7.6 cm (3 inches) of snow in 2026. Source",
+          "source": "The Watchers",
+          "date": "21 December 2026",
+          "published_iso": "2026-12-21T06:24:15+00:00",
+          "url": "https://watchers.news/2026/12/21/over-427-000-customers-without-power-in-washington-as-winter-storm-hits-puget-sound-usa/",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "⛏️ Mining & Geology",
+      "count": 11,
+      "articles": [
+        {
+          "title": "Talisman Metals signs LoI to acquire Tichka project in Morocco",
+          "summary": "Talisman Metals has signed a letter of intent (LoI) to acquire the Tichka copper-gold-silver project in Morocco.",
+          "source": "Mining Technology",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T07:48:46+00:00",
+          "url": "https://www.mining-technology.com/news/talisman-metals-signs-loi-to-acquire-tichka-project-in-morocco/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Chile orders open-ended halt of Anglo’s Los Bronces mine",
+          "summary": "Regulators gave no restart date as prosecutors question CEO Duncan Wanblad and officials weigh compensation for farmers.",
+          "source": "MINING.COM",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T00:44:04+00:00",
+          "url": "https://www.mining.com/chile-orders-open-ended-halt-of-anglos-los-bronces-mine/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "TIMELINE: Los Bronces spill — from power failure to mine shutdown",
+          "summary": "The spills from Los Bronces mine exemplify Murphy's Law: \"Anything that can go wrong, will go wrong.\"",
+          "source": "MINING.COM",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T23:48:00+00:00",
+          "url": "https://www.mining.com/los-bronces-spill-from-power-failure-to-mine-shutdown/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "XCMG’s battery electric XDE150ES water truck in focus in the Pilbara",
+          "summary": "On December 3, in the Pilbara mining area of Australia, the Liebherr T 264 Battery Electric truck was the centrepiece of a zero-emissions mining equipment showcase at Fortescue’s Eliwana iron ore mine. But alongside it was XCMG’s newly developed battery-electric wheel loader (XC9260BEWL), wheel dozer (XC9260BEWD), water cart (XDE150ES) and grader (GR350EP). These will be",
+          "source": "International Mining",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T20:51:57+00:00",
+          "url": "https://im-mining.com/2026/12/23/xcmgs-battery-electric-xde150es-water-truck-in-focus-in-the-pilbara/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Lloyds Metals confirmed as sole developer and operator of Panguna mine",
+          "summary": "India’s Lloyds Metals and Energy Ltd (LMEL), through its step-down subsidiary, Lloyds Panguna Metals and Energy Ltd (LPMEL), has executed the Panguna Mine Redevelopment Term Sheet dated 22 December 2026 with Bougainville Minerals Ltd (BML) and the Autonomous Bougainville Government (ABG). BML is the holder of Large-Scale Mining Lease No. 1 over the Panguna mine.",
+          "source": "International Mining",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T20:17:57+00:00",
+          "url": "https://im-mining.com/2026/12/23/lloyds-metals-confirmed-as-sole-developer-and-operator-of-panguna-mine/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Philippine mining projects linked to Reform UK donor face Indigenous rights allegations",
+          "summary": "Metals Exploration, backed by Reform UK figures, faces regulatory scrutiny over exploration activities in two Philippine provinces.",
+          "source": "Mining Technology",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T18:44:03+00:00",
+          "url": "https://www.mining-technology.com/news/philippine-mining-projects-linked-to-reform-uk-donor-face-indigenous-rights-allegations/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Seabridge regains KSM approval, faces new challenge",
+          "summary": "Seabridge Gold (TSX: SEA; NYSE: SA) has regained a crucial environmental designation for its massive KSM gold-copper project in northwestern British Columbia, even as a...",
+          "source": "The Northern Miner",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T16:09:42+00:00",
+          "url": "https://www.northernminer.com/precious-metals/seabridge-regains-ksm-approval-faces-new-challenge/1003903857/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Alamos Gold takes the long view on mining education",
+          "summary": "John McCluskey was barely out of school when he started working for Canadian mining entrepreneur Chester Millar in the early 1980s. In a September 2024...",
+          "source": "The Northern Miner",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T16:00:00+00:00",
+          "url": "https://www.northernminer.com/news/alamos-gold-takes-the-long-view-on-mining-education/1003903758/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+          "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
+          "source": "ScienceDaily Geology",
+          "date": "21 December 2026",
+          "published_iso": "2026-12-21T10:18:40+00:00",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Scottish Highlands the UK’s most seismic region in 2026",
+          "summary": "Seismologists at the British Geological Survey have published the latest annual earthquake data from across the country.",
+          "source": "British Geological Survey",
+          "date": "21 December 2026",
+          "published_iso": "2026-12-21T08:04:54+00:00",
+          "url": "https://www.bgs.ac.uk/news/scottish-highlands-the-uks-most-seismic-region-in-2026/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+          "summary": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discovery suggests that sustained warming could have profound consequences for the future of Greenland’s ice sheet.",
+          "source": "ScienceDaily Geology",
+          "date": "20 December 2026",
+          "published_iso": "2026-12-20T14:22:17+00:00",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🚀 Space & Geodesy",
+      "count": 12,
+      "articles": [
+        {
+          "title": "Revisiting my old stomping grounds",
+          "summary": "Revisiting my old stomping grounds Hot Springs Sentinel Record",
+          "source": "Hot Springs Sentinel Record",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T10:00:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50NUlpSmpmdnYtRUpUYXVDbWVpb1hzRi1OUHo1ZzFYN01tWU82cHBubVFVYkRmc09sZk9xM2o4aWhjZkRyczFEVThLVTVyWFZVd3haVVRMQWxnd0NLaTFNQXM0SWJRVll1VkxhTENZMzN5WDFjT1RIc0FkYWo3WE0?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
+          "summary": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating. NASA managers Tuesday ordered a quick-response Christmas Eve spacewalk to begin a complex pump replacement.",
+          "source": "Spaceflight Now",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T01:34:58+00:00",
+          "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "UCF running back Duke Watson to return to Knights in 2027",
+          "summary": "",
+          "source": "Orlando Sentinel",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T01:17:05+00:00",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVUZLb3hUak1NMUJ2SzlXdEV4cU52bE1JXzQ4cXc0WlZBWi1TWXRQd3pRS25yaFJOdzlwWWhWVS14MlRweHFxdENCUnlFLWVMSEpXOTJFWDlvVVRRdUtFekZnWXd2a3FQNGpTTDM3N082ZDNDaHJqZk9kSVk5cmY3eHJ6cy1rNU5YQS1Ua3dFSi1iWV9HbExCTXhpYkJhRU95cHd2YksxazJYNzQ3WFE?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "UCF Notebook: Knights arrive in Arizona for Cactus Bowl",
+          "summary": "",
+          "source": "Orlando Sentinel",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T00:45:15+00:00",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX0NtOFFENmtqRVQ3cThYdzBNZlVSNEw4SjZxUG1kYUdnal9ZelRncU1TQlFGRGNZZmhEemZyZUZRZDVNRVVzbHYyMnhrZFVWaktvQlhVZmpDOHdhTzRLX0ZxTVFFUGpsQk5LV3RnTmFOMjh4MjAtRjdxUV9QMXFHWDNNTGxLc3EzRDd5YXNjQ1R5Tm9BY2RGYXFjNXJXQUg2YVo5cFpDSUZvb096OWZPZWNTOEhFVy1xRUZ0ZzR1OA?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
+          "summary": "Inspired by the pioneering flights made across the Red Planet's skies by NASA's Ingenuity Mars Helicopter, a mission to send a group of flying drones to the moon's south pole region is moving forward at the agency's Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of phase 1 of Moon Base, humanity's first lunar outpost.",
+          "source": "Phys.org Space",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T20:20:08+00:00",
+          "url": "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "GNSS chip brings low-power positioning to wearables",
+          "summary": "GNSS chip brings low-power positioning to wearables EDN - Voice of the Engineer",
+          "source": "EDN - Voice of the Engineer",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T19:59:04+00:00",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jNkNGQ0FwU2tTd3BXMmpCV25GajhkbnlycWp3Vmk5U0tyRmVvZFBHbDM3LUlYMGRYdjVqS3IyWHFrdG9FM0tucWZqakZCUW9HSFVYS0V6R2VWeHBKang2MWNuWWlzY0FUazl1MDZPR0Z1bjFwR0h0OFZZcnI?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Jordon Lee Garcia On Making His Broadway Debut in ‘Galileo’ [VIDEO]",
+          "summary": "",
+          "source": "The Contending",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T19:23:12+00:00",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMjdWODF1TkROY0ZJQmJUN3lfMmhYRHVpYzh4cmVyOW4wS3F2REtuZVh4TDdyU2RMNnk5X3lqWnU3eG9WLW9IVjFpMjlEMnBKZGNzNHdDWWFObkJnMHZtTllOU2xWQS10ZkxiWUphTU0yc1RZd1ZKcldYdTdFUlZpOVlKM3NQSDE5NVZ6djd0bHZ0UDhB?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Education commissioner: Donalds to continue DeSantis’ schools policies",
+          "summary": "",
+          "source": "Sun Sentinel",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T18:47:12+00:00",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQlc3VXN0UjlpanAwX2RwQkF5VXduand5QlFyQW9GNnVHVGlXNlNlcEZ2b05zZnhwRjVsdTdVTngyVXVuQ014eVAtTVRZVHY3cVhNc2U3Uk55Y3ZLa0xkcGQ4bVpPc0otSFdseUx1YW5zczhKNG9kTGM2RGxMNmxIbnNQdGhTM0xodjdFUHBfU0E1bkk3S1pKaU55WFRKcHRPWTVjYlVnakN0QUhTY1E?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "NASA's Curiosity Mars rover sets record for longest-operating surface mission",
+          "summary": "On Wednesday, NASA's Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA's Opportunity rover operated on Mars.",
+          "source": "Phys.org Space",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T18:30:01+00:00",
+          "url": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Inside AFOSI's role protecting the future ICBM force > Office of Special Investigations > Display",
+          "summary": "",
+          "source": "Department of the Air Force (.mil)",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T17:53:52+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFZlcUNpUFppWGozLVJKWURQaEVZd3dVcnN2ZTBGU0M2LUx5RWFvNERVNWJ1UkxoZE1adXB6c2dFYXFjQzBSdEtBWWtkQ1NpaDd3V21UeVlEOWlHR00tTjhCX1FoMWNNZ2dBbmdzQUFYbEN4Nnp1VU5IaWtvaU45ZGtHNk5hb2NkVXBLU1VHaWxNVFNEMXlUUFJCaDlZYnJMT0hIMnBib3d6aFVhR2NwaDNlZw?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Together Let’s Go to Work",
+          "summary": "Together Let’s Go to Work Los Angeles Sentinel",
+          "source": "Los Angeles Sentinel",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T17:20:32+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmME4zWDF4TFNGRkZraGxoS3BmUk5lU3FUUnZlMHlEbTVWaEoyV3JZdy1PUjNMNG9hOTRaTzhhelBBU19HSG9JTWkyTDlzWVBrR3pGMDVqZS13QTVXcFlyejV3?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+          "summary": "With designs for this vanguard Moon Base mission complete, engineers are conducting field tests and preparing to ‘cut metal.’",
+          "source": "NASA JPL",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T17:00:00+00:00",
+          "url": "https://www.jpl.nasa.gov/news/nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🧊 Cryosphere & Polar Science",
+      "count": 12,
+      "articles": [
+        {
+          "title": "China expands Antarctic foothold as US struggles to keep pace",
+          "summary": "",
+          "source": "Brussels Signal",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T07:00:26+00:00",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZXVmTUhHcFZaVUpud29iVFRCNENKcW80cHNJSDdKRmJvNXgwVEJQd1oxQnpBYlBWVTktWXJwUnBxUE5sS2liSF93ckE1V21xTGVUN2MwR1JLRjQxa1lZSTZ1NlJSQkVuTWlGeHpuOUxHeUlLcC0zQTFqME43Si1rZDEyOTEzTkEwaU16eHdSWjgxaEU4b0NjWFMxVUw?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "New Study: Post-1979 Trends In Arctic Sea Ice Melt Dominated By Shortwave Radiation, Not CO2",
+          "summary": "",
+          "source": "Howl.link",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T06:03:13+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5MZU14MW81NnEzV3llVW1sNnhVZVgtdG9FX24xRzZWNkNvcFhhOHdtclUzQkRtWW1QbEtz?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Japan's Antarctic research vessel berths off Showa Station",
+          "summary": "",
+          "source": "Manila Bulletin",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T05:54:18+00:00",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWllSmtGYjNqSUthUE5hYlNISDB6SzBXMFh3NkZuYmFFM1I2cE83YUs0VmpzQmFNZTBWamVFSmVWZjRXQ2ZDSEVael8wbW9BWHFEZlFzUmdMM1NuOFBGYmNlZE81UUdDQW9SeU9fcWtNVDRiSWdqbXlNSFZRQXFkWGt1ZHM2NlJTamFaajZaWDk5TU9PeURHMk1yaVdCWjQ?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Satellite images illustrate Arctic river patterns amid melting sea ice",
+          "summary": "",
+          "source": "Phys.org",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T22:20:01+00:00",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTTmNlU0RaenpPYU1NTVFxaUpuY0NwV2tySUZTN1lHdC1ST3JkckJnc3N4ZkVpTFRuRFFYN3lLNVZzLTdwa0xMZ2NqREktVFlVV1NOcmE3MW9IZHhwUjF0Y3FpZFV2bGF6Nnl6WFppU3F6dDQycUZha3NHWkxoQQ?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "The unseen cryosphere crisis",
+          "summary": "The unseen cryosphere crisis The News Pakistan",
+          "source": "The News Pakistan",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T19:00:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GR3ZORlJDSWNKOUFUanc1MGlsOFpsakdrd0w2dkR3a19ud0l0WE8tNmdzV1lFZm5yTVVSUUpicC1qRVNmODlqV01LYnY3dTlnTzkwMC1LaFpWdjVyU1A0OXdvYWdidm05T0RSUzNRZnFHanM?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "First ‘state of the Arctic’ report published without NOAA support paints grim picture",
+          "summary": "For the first time in more than 20 years, an annual report on the state of the Arctic was published without support from the U.S. government’s National Oceanic and Atmospheric Administration (NOAA). Human-induced climate change is causing the Arctic to warm faster than any other region. Arctic meltwater in turn contributes to sea level rise",
+          "source": "Mongabay",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T15:14:20+00:00",
+          "url": "https://news.mongabay.com/short-article/2026/12/first-state-of-the-arctic-report-published-without-noaa-support-paints-grim-picture/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Ice loss from Greenland and Antarctica hits new record",
+          "summary": "",
+          "source": "ESA",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T11:10:50+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOM0MyQzMtT0xMMEZXa0dNdXBfb2xvekVVNlE1aWF4Q0QzbkNSRVJxa3JLMFRTOU9mZFlJTmUyRWFTakMwYUFYdTREdW5FaGZVRkdlaXM2NHpUX1pHSEp5NHZaakRWZjVhbzE1RkhsS3FWWWZmSnMwSUZydnRZYlpmbjJ5WjF2V3pLRkdaeWkzdEF3TGFRWnpTS2hBVnY3TFdPVHdnWmd1SVdLczA0aDJVYVJXbzNqaVpQTHgzaGVoaFBfYTZta0RrVDE0bnJXZ0Iyc3lZYkpxRlRsSjRsbGVVWkt4NE4yZnJkVXc?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "The Flatter the Underside of Antarctic Ice Shelves, the Faster They Melt: Melt Rates Differ by Up to 50%",
+          "summary": "",
+          "source": "BigGo Finance",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T08:05:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94ejNlUDFhQXp3VXJzV1BjRWsxWjF0WTYzNzRXbUlGZ2xQQkxEcmV0bUZuV0VFN2o3TXdUMzMxRnhJYVdneklxa1NZSUliOFljdG02TWQ1SXVFMXFVY2lwTjI5RWVIdmNpOHBPVDJCQjRQWVJ6Y3c?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Smoother ice shelf undersides melt faster, study finds",
+          "summary": "",
+          "source": "Chosunbiz",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T05:52:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZy1ldVVuUEVyZjVYbE5NN3JHVFdIZDJFX0N5bnlMMUhoaTVMTU05bTY2LXM5NURMS0IyQURyNWhIQ0JFeXBvQ29Rekg4cXo4N2hySzVWTm5waG9pQ3dXdkFBZVBfS29tbUwtUnp3MThIZ1I2Z3MtT2xiYlo2MFFGT9IBlAFBVV95cUxNSUJuSWJhaWZSR0RiZk5XNGFzc01CRnVpNG9JQ0RmMk05QjdfdmJUUFJFUy1fRjNSNVZnR0VQUEJ3ZG9DUDlsek1LNnBZa1pwd0JEUWhnNU1RT01SRzVILVpFV3RlQ1FCVVBmT19rNWhiLTlDSE9DUWNsSjdPNFg2Rk5RZHAyYUsxWi1jeWdzX3h4WHVs?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Ice dynamics in McMurdo Sound, Antarctica, based on precise synthetic aperture radar interferometry analysis",
+          "summary": "",
+          "source": "The Cryosphere (Copernicus)",
+          "date": "22 December 2026",
+          "published_iso": "2026-12-22T07:31:12+00:00",
+          "url": "https://doi.org/10.5194/tc-20-7779-2026",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "A 10 ka ice core from Tödi (Switzerland) reveals recent surface loss and refined insight into Holocene ice persistence in the Alps",
+          "summary": "",
+          "source": "The Cryosphere (Copernicus)",
+          "date": "22 December 2026",
+          "published_iso": "2026-12-22T07:31:12+00:00",
+          "url": "https://doi.org/10.5194/tc-20-7797-2026",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "The Salty Depths of Ice Shelves May Creep a Bit Faster Than We Thought",
+          "summary": "The Amery Ice Shelf, like other ice shelves, is flowing into the sea. In this image from 2012, the flow of upwelling water is visible as blue-green tendrils. Credit: NASA Earth Observatory image created by Jesse Allen and Robert Simmon, using EO-1 ALI data provided courtesy of the NASA EO-1 team/Flickr , CC BY 2.0",
+          "source": "Eos (AGU)",
+          "date": "21 December 2026",
+          "published_iso": "2026-12-21T13:59:34+00:00",
+          "url": "https://eos.org/research-spotlights/the-salty-depths-of-ice-shelves-may-creep-a-bit-faster-than-we-thought",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🆘 Disaster & Hazard Monitoring",
+      "count": 12,
+      "articles": [
+        {
+          "title": "Green flood alert in Italy",
+          "summary": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
+          "source": "GDACS",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T09:36:11+00:00",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Flash Flood Emergency: Meaning vs. Flash Flood Warning",
+          "summary": "",
+          "source": "Digital Boom",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T09:00:25+00:00",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TR05PSFA3UERnbkpzNmpUendrQnlwN2VfeUFEMDJFZlNBTFlsMWlGcWlyT3RCOC1WQVFiU3VvZGdoRjh6ZkVvTjJFX3lGaDF5b2IyaXpZTFJYSUZTdVRJUHVFcEMwNkM0eFpRODBPUQ?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Carmel releases after-action flood report",
+          "summary": "Carmel releases after-action flood report The Hamilton County Reporter",
+          "source": "The Hamilton County Reporter",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T08:05:33+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TbGZXa211UVhNSGJ0NW52LTVNcEowZXByVmN0MC0xYkJKNlR4Rk1DYTZ5ZTZDX3lUQ3RQbllVRVU2bjJIX2xsYnlrQ0ZtT3Y3UWozOGhFa1ZjM2FQd0RuenFkbkxwNXZHVTRKNjFGcEEyMU5UUmZNVi1n?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Peru landslide kills 56 as heat strains national power supply",
+          "summary": "",
+          "source": "PRESS Insider",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T05:20:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tbEt2WEc3UHNJdjQyM3NHNVQ3UDJmQWZycGlyQ0RHLUdDZmVjaFZFQ0xrNTVMTTcxXzlxbXZXanE0Q0ZINXRrS2taT2lTUmFNZ3poYmNoZ1RDbTdBVVM2WXR1TzZmSG1FX2tNYzZFV0RBTTdBOTRoY2hxRQ?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "WATCH: New flood studies will wait until Helene repairs are complete",
+          "summary": "",
+          "source": "Substack",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T04:55:44+00:00",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbEVEOEI4bGZBUldmeEpabHRNOUxLdVhjTTJhYVZydmZDSFlDWnh3VTdSVlNVZVJmbXFrTzVWSkNnQ1dRZWhkSmJKSU1QVUsyYWxBczNPYUNLX1VobTRDMFZ6WWFoOUgwTENmMTFQOTNXckZZWktjT1FQaE1QSzg5X0ROa05sUGVSelBNWS1lZGVVZXVuUTVJUzBzU28xd09CSXlrQ0FvSi1YSXhpUkhISA?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "BOP faces heightened summer wildfire risk",
+          "summary": "BOP faces heightened summer wildfire risk NZ Herald",
+          "source": "NZ Herald",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T04:30:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZ1VFa05CbEthUVBCTVpWLUsxWExhbXNXbl9XcFlDWjQwNmhBYktRdXhpTldFRTdkWEs2OTJiZElSYjN3LTV3Z0F0Ti1rQ2IyZG1uRkY2SjczaXBDRG0tUjMwd1ZjRXB5Y3V5TGpuZ1FVeWQ3YnRObS1VMU5EejZXcnltWHI5NC01b1l5eGNkV3JjTlJsbmszSXFtOVNsdDBlRE5MMy1xbWtidjM5UVhvQjktV3BrV3VYOUhGR3h6U2UySzNUREZVWndQYnBJVngxZ1RPOVE4TnR3d0lPZG0teU5ZUU5LNkw0T1Z4QVFuVQ?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Why does New Jersey keep declaring a state of emergency? The Christmas Eve storm is its fifth of 2026",
+          "summary": "",
+          "source": "Nacionale",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T04:23:38+00:00",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWFNRM3ZqWDZubkJpaFVnc1prbUNyTVAyUk04SUk0YTB0Und3RFRQNUkzbFg2dk0tVkphTkh6UVl2Y0hqc185VTdNRW9vakx0emRIMy1YVms0VHk1Q3F3bHlvS3c0T3oxcDB3dHlxSXNhdkg1TER6NmlWclF6RTRoLWVmRm5WX2FHd0FpaFVqaUZ3TW0zZWVGNnVTNnNFQ0pwT1QtRnByVkZveFk1Z3BzMGV3c2tHV0t6Y21SN1p4ZDhadTNmM2c?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Update: Flash Flood Emergency Issued",
+          "summary": "Update: Flash Flood Emergency Issued Wiregrass Daily News",
+          "source": "Wiregrass Daily News",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T03:30:52+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUnlLenRLT0JUN1lmVEtXcC1ZNk5JZ3V0djRYX3dLUmNPSFpIenRCendCSWJVSm5YWUZiNVpkWmg4Zkk1YzV5ODlnOUlhMDNTT2RsYV9aS2xLb1kyX0hPbXkxRUIwZl9nZWpxWUpLdjc4Wjc2cDlIelpNZUF6ZFMzQlFsNnFMNnU4VjhreEVHZG9Fd01iNFdyM01rWGRudllKT0pBV2xfYWptZ3c?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Flood watch expires as most of rain moves out",
+          "summary": "Flood watch expires as most of rain moves out WSB-TV",
+          "source": "WSB-TV",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T03:27:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd3A3dFhqMjRsQUpBdEtHVUc2eDJYdzNmQkhRdkpvODBDOUI4YXBrSjgtMHB4TG5RNFVwY2xCdGxnVlRBSTBRUk1iUnN2ZUFCaGR1YjVjV1lYTC1ETE14ZFQwRHhweHh5NV8yb2hnRXlodzhuYkRUTC1KWEwwdzd5ZXRIdFpXdmttOHBheFkxbl9oS0dGekQyNWxSZ0RjUzhQRjlxN1ZhUDNLazBUcFpQSEc4dVFKR25YS0tZdWNwcWNQX04zUGZRUWllVE85eEdCTjZB0gHnAUFVX3lxTFB0UUdOQUtKWnE4cy1Wa1NmRFFBTTdfT3FkcnlZOG9RbEZxTFBDTlJsYkdkRmdzTDFuLUZiY1BtLVFYa2tHWDR5V3dWZzN4cGpUQk5SbThqNk5uNGZuaFBLME9mY0UzWWdjQ010cEtIN3k0RlM0QmxqeVR6c1prcWtYUlVqc0VZdDF2a2V1bFBHY3MtQXVRREZZdGhOby1zQkNQTS1odTNfaU9Fc2VhelItei1tNjduWUlwWE5QSzJudTU3VldnWi1KSnVuQldDeXB4Y2EyenV5R0IxRTZhV1l5X3lkWGx5TQ?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "This ancient plant is saving Mali’s herds",
+          "summary": "As climate change intensifies droughts across the Sahel, livestock herders in Mali are struggling to find enough pasture to feed their animals. In northern Mali, along the Niger River, local communities are cultivating bourgou, a native aquatic forage plant that thrives in wetlands and provides nutritious feed during the long dry season. Bourgou cultivation is",
+          "source": "Mongabay",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T10:47:32+00:00",
+          "url": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Rising seas are quietly swallowing thousands of acres of American farmland",
+          "summary": "Ghost forests have become striking symbols of rising seas, but coastal farmland may be disappearing even faster. Researchers discovered that saltwater intrusion is transforming farmland into marshland at nearly twice the rate observed in forests, with approximately 25,000 acres of agricultural land lost across the Chesapeake and Delaware Bay watersheds between 1984 and 2022.",
+          "source": "ScienceDaily Natural Disasters",
+          "date": "19 December 2026",
+          "published_iso": "2026-12-19T15:04:49+00:00",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213035457.htm",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "A single volcanic eruption could plunge Earth into centuries of cold",
+          "summary": "Scientists have discovered that powerful volcanic eruptions likely triggered Earth's mysterious centuries-long cold periods by setting off a cascading series of climate disruptions. The findings reveal how a single eruption could potentially alter ocean currents, expand glaciers, and keep parts of the planet cold for generations.",
+          "source": "ScienceDaily Natural Disasters",
+          "date": "19 December 2026",
+          "published_iso": "2026-12-19T13:30:03+00:00",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🇮🇳 India",
+      "count": 12,
+      "articles": [
+        {
+          "title": "Gaganyaan Mission Delayed: ISRO Pushes First Uncrewed Flight To 2027",
+          "summary": "",
+          "source": "Pratidin Time",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T10:02:03+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMHJHOHZpcnp3eVdjUnRxcS1kc3I4UmgydC1fdUluWG55dmptOXhsLTJ1dlFXclZMci1uMExZZXZhNHo3NFVEMDRVNnJxaTUySHBzNUdQSjRSWnRnd2NTc2ZwZlpqRlF3Mnp6ZHZ4dXJRallZUHlvVmZXbXhMcVNtYVpmVXdtSzhmRUprb0ZTS25fOTRwZlVMNUhhclBVT0N1RUdXNjQ5QjPSAagBQVVfeXFMUDByRzh2aXJ6d3lXY1J0cXEtZHNyOFJoMnQtX3VJblhueXZqbTl4bC0ydXZRV3JWTHItbjBMWWV2YTR6NzRVRDA0VTZycWk1MkhwczVHUEo0Ulp0Z3djU3NmcGZaakZRdzJ6emR2eHVyUWpZWVB5b1ZmV214THFTbWFaZlV3bUs4ZkVKa29GU0tuXzk0cGZVTDVIYXJQVU9DdUVHVzY0OUIz?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Chinakuri coal mine explosion: Death toll rises to 50 as rescue operations continue",
+          "summary": "The Chinakuri No. 3 coal mine explosion in West Bengal has claimed 50 lives as rescue operations continue. Authorities have announced a compensation package of Rs 99 lakh per family. A three-tier inquiry is underway to determine the cause, while concerns over industrial safety rise after another tragedy in the region involving a carbon monoxide leak.",
+          "source": "Down To Earth",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T09:56:13+00:00",
+          "url": "https://www.downtoearth.org.in/mining/chinakuri-coal-mine-explosion-death-toll-rises-to-50-as-rescue-operations-continue",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "India’s moon triumph now lights Korea's path",
+          "summary": "India’s moon triumph now lights Korea's path The Week",
+          "source": "The Week",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T09:54:16+00:00",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORmtFODVGY2ZVN3pUbkZnT0lobFNZT1h5NExQaTh2cGZxd2FTeGVnY2wwWjF4UmhpUWdfckctLW90WUZSeE5UUF9UWWFKZk0zZkxqLTNLUndvNU1rVTdzdW0zOXBSRDdHdEJkRXhjNkdhRVNHVVJMbnk5cUhmaEM2TW01RWYzV19vU0d5RjZyMjBaQ0NFZ2kwYdIBngFBVV95cUxOV0hpbTAwc1ZScWlWczRSSHlGUEtLMWh0S1Y1c29GbG0wczNGcXVZT0hiMktKUTRSN2g3WnFod0tuZk14RUtzVksyTzdia0tPTWg3anQ1QzFGOWMzZ1dfenhVNlhPeXpwVnlpengwY3RRdXlUaXZoVVMwN05fanhVT3VRVXlteUlUQjIxbXZ2NlFZalRIUjh0LWpMLURFZw?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Gaganyaan mission: ₹6,709 crore spent so far, when will India send astronauts to space? Centre reveals timeline",
+          "summary": "In a written reply to a query in the Lok Sabha, Union minister Jitendra Singh revealed a timeline for the launch of three uncrewed and one crewed Gaganyaan missions. Here's what he said.",
+          "source": "Livemint Science",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T09:47:12+00:00",
+          "url": "https://www.livemint.com/science/news/gaganyaan-mission-rs-6-709-crore-spent-so-far-when-will-india-send-astronauts-to-space-centre-reveals-timeline-11798104610317.html",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "India's Space Power Expands! ISRO And South Korea Explore Major Lunar Mission Partnership",
+          "summary": "",
+          "source": "Indian Masterminds",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T09:35:52+00:00",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUjVRMnhLNHZxVHo0OHd5T0JUTXk0YXYxc0JSakJxZ05vU3NDSHYxSGl5OGFiM1puTDZ3Z25XTllfYkVTcmZIdkhNbmxuc004cElXd1pqT0ZNOERoR21YcjRTOUF2MV9hUHFuRUFJeFM4YXVoT2JxQ1psY2Y2THZpZWlDUlpyWEJMWVFhTV9yd0dsQQ?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "India’s Biggest Space Dream Gets A Date! ISRO Targets 2028 For First Human Spaceflight",
+          "summary": "",
+          "source": "Indian Masterminds",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T09:11:45+00:00",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYV9xWnBzZGozekM5R0Y1OHRxOTYtSUdLRG10d2ZEUGppWnhadUNJeHRadGQwcGJxVjRxb19BOFhEOGt0NXV6SDVwTVJfd1hTMEVVbDdRS2N3cGVvbFlNZUNKSS14ZllJNnJYbTFZcFdVUzNLTU9USXhoM0MxMTlNV1Z0aTZmNzJ4cnF6OQ?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Simply Put: Transport",
+          "summary": "",
+          "source": "Down To Earth",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T09:10:30+00:00",
+          "url": "https://www.downtoearth.org.in/governance/simply-put-transport",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Translating environmental negotiations to action on the ground [Commentary]",
+          "summary": "In 2016, I authored a report for the United Nations Environment Programme (UNEP) focusing on the need for enhancing cooperation and synergies among the Multilateral Environmental Agreements (MEAs) belonging to Rio, biodiversity and chemical clusters. That same year, a paper I wrote on the role of multilateral environmental agreements in achieving the Sustainable Development Goals",
+          "source": "Mongabay India",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T09:01:57+00:00",
+          "url": "https://india.mongabay.com/2026/12/translating-environmental-negotiations-to-action-on-the-ground-commentary/",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "After only 2 successful Isro launches in 2026, Gaganyaan mission likely in 2027",
+          "summary": "",
+          "source": "The Indian Express",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T07:45:19+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV1ZBalJvaWNzOGdwS3JsRk84WXlsVTF4LTg0Umx3Nk1PaFJES0VVYTdBZjJNUUlpNWFNeE1hX05WYUlySU13ZUJMWThHZTZaWjNKZmMxSHFlcG9PSkdWMEE1cEJxQzFhUVhOczB0eFNrc2lBanpiRlZ1bERrYTNhWWkxMkkzRGp4VlF3MWNtajZRcndzczFLM0Z6WnZNaHV4M2VzRFZZS2ZjR0ZRZ1JGd1dPd1ljMDZYRUHSAcABQVVfeXFMUHRNUFRmSWQyUnZSYnF6WjVIel9ZeTc2bkN3OWxpdWlqU0g3VHktYlhTNVlDRnFCSHBiby0wdHJWM2toNW1vVDlBUDdlTGNaWXk4Z3c5UEdyWW9iYV9makxibDYwRnc3MjVkcVM5ZzdRSmhjS2tUbUNWVC1WaTJKU3JiUzRERHJUaHBNRU81RVo4N0Q3YnZZZUVnUjA4UTIyY3VCM3BSbHJjUXNEZ3FTSWowZmxfdXFWSUtURmIyanE5?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "India, Trinidad and Tobago explore technical cooperation in geospatial technologies, land governance",
+          "summary": "",
+          "source": "DD News",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T07:33:58+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdTNJVDRiQzMyRmhuSGE5U1hwbFQ4M0tOMGtoMF9RaThtUmVOWEJ1LU9YUjFNZTlLck1jRlF0UlFYbl9lZ1owNU0xM1hoRUVrd1NHN3Q3RWhEckFWemdZdnkzeHFkdm83blkzUUpRRGYtX19VWU04RzJ2OV96bzhpRk8yNm8xTnV2YXVvUGtjTTFvdUJNblloMkZUSnhQb01YYWVwei14VlpXU1pGMFNsZXItLWhETzhISGxVWUtLU3hoZw?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "India and Trinidad and Tobago Explore Technical Cooperation in Geospatial Technologies and Land Governance",
+          "summary": "",
+          "source": "Press Information Bureau",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T06:43:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OZW5WZTRFVGo2WE9uT3BfSUp1NXlROVBzeklxRzhlaUhicFlxRk1DRndZMHlDOWFjd2hfTHdqYXJXVmd3eFNVRmZ4ZTVQc2E5MHdTVHlHeVV1RFlpUzdfYlJkVVFfTFlh?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Gaganyaan was meant to take off in 2022. Now, ISRO’s first crewed flight likely in 2028",
+          "summary": "",
+          "source": "ThePrint",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T05:07:16+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdlgxbG9QanpCQS02amFvdUhZVmZmSkhYMnhsOWx3SHZUNE9QS1VWVXFGSElPSHJJN3FwWjNZbDVPcmFUaGU1SUdmS1hjRGV5OUJSWGkxbldGRnhmdFBzN012eU5HNXZxR2U2Z0NySzViLUV2WTJpRDVUNWtPZ1dTRk9OTWdvaXpIQzZv0gGQAUFVX3lxTE5hRGxwNldLZnVVRjIyVDNwM2hoeTRjazJOR2tuclRXbFZ3cHlxVkZ1NHM3OHpYQnBMWGFvRkxMS1FQNWtlNmN1bjlFeVRtN3I5U2VjRGNKTnYxNW1Fb3BvQlRCTjB3MkMyQ3p3aFpiZ0dFbFd0aFEwWTlVU3RTMV9xZWNic1V0MVJQWDBnVjdUaA?oc=5",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "label": "🌐 Global Geospatial Intelligence",
+      "count": 12,
+      "articles": [
+        {
+          "title": "School’s out: Earth Observation Summer School comes to a close",
+          "summary": "",
+          "source": "ESA",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T03:01:37+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQekFWZVlhdGVFR283U21SVmRwRDl5dmZCTEVCSVhvMTZPYko4b204Ujk2VkM4S0pVZ2MxVGhwdHU4eHRhYmd5S21mdklNbVEzVFZjNWhhcFJCTWMxOXcxUVEyMm1tMkkwX3BVREJ2ajQycGxSaFQ0TzlGVnlGMGhlZmwycGwzRzhNcGNzdmExWGdDSWxIbGZXdjVVVzV5SnRTRDl6NEFPaXpMMVVYMWplYW9yN082aWdlRWJmV2ZZMnREMTBzUmFzY25jQ0FxdzdmWEd5VzRpTUl2Mlow?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Rocket Lab Launches LOXSAT Mission for NASA",
+          "summary": "Rocket Lab Launches LOXSAT Mission for NASA Via Satellite",
+          "source": "Via Satellite",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-23T21:35:05+00:00",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR1BEQTkzRE1MUTRCOERZeHRKbmVuNG5oRkRfSHpVN2V5Y2dldjloUXJwQ1I2TzBMRFVCRWswWWNGMDJKb3VzcUlyYi1WYjZnaFd4eEl6MXpBSnVETEw3R2ZSd2NaVGdmSFlrYmZ1Tmc5bExIaE1qV2h2eElMaGVPdjhxUU5jYk14Ulo2WGFQZ3JBZ3JtUFdpTw?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Penn State researchers used 20 years of NASA images to show mud from some Arctic rivers reaching the sea earlier in spring",
+          "summary": "",
+          "source": "ECOticias.com",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T17:55:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc0huVm9pbmtLV29Mb1FIUnV1cW5DY0NwWmdtQUlveWFRUGhIVUc5WmpFcjU1YzZid0dQRlhzb2ZlZmV0QUMzeFJMMXprd1dyaUFwMXFnSkdvTW9ENTd3eXpQYzBMVTlYVEMzR3ZtU1paQ095ZElsZnkzbk9HR0xVU0hwdllQMXNQTVZfM25aeVBOY2REYWZ1MW1XRDhBR1FNdkZsb0gzSGJnbEs2c3VPcw?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Wind satellite heads for final testing",
+          "summary": "Wind satellite heads for final testing ESA",
+          "source": "ESA",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T17:40:26+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcW1fY0dpQ3haS2o3RGFlRVBPcy1samR4N18wMVlfMl82NXBLV2hkTURGcW5CTnpQbDg4b0ZCMHd3aElHb3hxd29lLUYxRkJyTl83UTYwQWhQczlWWlZIUy1ZWFlGc1EtU0ZFRjZNOUlDQnhfMHNFYU9KZl9kVmllSXBtd0dsY1NRMlFsZk9SaG5HeUlqRndUYlo5QUowQXZKYnc2OElyaTJqWnpJTkNoTmU5dkpEU2d6bmFXdDQtenJPTEloOEZDMEptUU5OUFZSNzZZ?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "From cleanroom to space: MTG-I2 satellite",
+          "summary": "From cleanroom to space: MTG-I2 satellite Aerocontact.com",
+          "source": "Aerocontact.com",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T17:20:18+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPakctTTNWT0xiQXk3ZmNabno0TnRfVkJ0RjVPWUMwVDJBNy1UM0pnWnNFWE1vZ2c0MFA2aW9WcWFYckJnRG0zbTBhM2dMSF91Z1dVNWxrWEdscUpmOWVWWGllMXVoeV9KaXk3ZEpMeS1SZWZjYllKTkNPcElBSDlTSUlPdEs0TTBwdnc?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Senegal Space Agency delegation visits Planet Labs in Berlin to explore Earth observation cooperation",
+          "summary": "",
+          "source": "Tech Review Africa",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T12:47:43+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPN0RnaHBUM1gwa3UyWlJFN0g4MjNjb016RkFoTHBkY1ViTW1rMkNBcEFCY0VjTTl6QWRGUHBVTUU0VTJjWnBQa3k5YXR0N1lEaXkxMG16VGgxTDA0Z1BFMlhPeHZCZG9kdXFsZzVzSGkySDEyTjdhUk13VlI1eDNoUU9ZVUpRYjZiUHVZN3R6S1BPZXNPX29QWTVoNUhFTGFyMll1QkxiSlBaYmtmTXBwME9qZXE4QzdlSFAyR2JucVlqellZYy1sMThYekVtUk85OE9hNm9Zd0JCaW1i?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Interview: Unlocking the commercial potential of Earth observation",
+          "summary": "",
+          "source": "Innovation News Network",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T12:45:39+00:00",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNG15aFJtRXI2NWk1VHlzSS1udUd2YjhmUW1HRHBzbFBrbWpQS2ZaaVRJV2VMNjZvNW5qTlJxVnk3TVlhRzVSRFVDdzdrMjg1Q1VnajJoUnoxejc1Z1RuRFlJeVBQcHZSLUNIMTcyQXlsRG1vdlk4QXlvNkd4MnNBN0ZXS3BMVi1XeWxoZEwxQ3piRlBKQl91US1qM0p4S09pVUxYR3dWendfUEs2UFAw?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "NASA launches powerful Roman Space Telescope, a spy satellite turned to the stars",
+          "summary": "",
+          "source": "DD News",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T11:53:05+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ1M1THhiZnR4RG4wNHdLVGJqVnZLeE5ZeExzam5jTmF6dmV4Vk8wczFIdkpIWVhaUTgzS0tFT0lyTFlKSlVxelpodVhwZmpubUdnZ05vUU00M19ZT0RkeWhIQjlpMlBfTzFOdlVtX0UxdnZKdnBEOEU2cl85V2NIMGFiM2p4dU04N2NjUUszQ2xBYWdwM0NKd3dkeks5V0NNaVVkRWlhQXNEQQ?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "NASA Terra satellite: mission ends after 27 years",
+          "summary": "NASA Terra satellite: mission ends after 27 years KarloBag.eu",
+          "source": "KarloBag.eu",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-22T21:23:44+00:00",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeXVKa0tKVFlJaHFINlRaOWlhb0Zid3BIdGd1b2lkdE81clNsWldfbjJoX1NLbk5LVEg0YWxGUVFxaDJ6aHMwOGlhS0hpWkFRSlhHZTVjT0VsS0otUzViakp1OXR3OFAwd3JDRW5sUlRycmxJM2ZUenFDNnpDV01FeW9zQVZZdnlyS09pR0FoT290Y1hMdmxIUkxOSFpMY2N3TVBsb2pPRlZ0MWhDazU3X3ZiVVJSNTNaQlFKU253?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "NASA’s Terra Satellite Captures Its Final Image Of Earth After Nearly 27 Years",
+          "summary": "",
+          "source": "The Daily Galaxy",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-22T18:45:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PWnI1T2hyN3pGRUxUTzZJU3RVTjZjMV83dmYwazliSG5FNHFaVkZEc042M3NJVThXV3Jva2xWSW5IUW1Bc0hlRWZ1T09RbWVDakEwWnl2WVNmOTZIVHF6bl9NRS1xdjlFRUpGclBPZm93MERC?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "‘Space is no longer peaceful’: NASA chief calls Space Force for protection in space",
+          "summary": "",
+          "source": "Insider Paper",
+          "date": "22 December 2026",
+          "published_iso": "2026-12-22T16:03:46+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQenJnMmhlZkp3eGxlN2VlLU5TWWhEZ1FwZEI3Q3JoXzFsTE9zZ0pLQm93dHV4TUtiZEFQMWc0YWRaenRGUGIzTjh1bnlGYVZYdjBmeVludmY3OFh1UW1UcWtMV0t3YVZQeVgyVFg5RU9ma1BBeXRmdXZIMFJHZHZJUUx1UGhXbW1KM2I2UDNWZlkteDdvUzRSVW1lT2Fna01sLUxoOEN6MXZndw?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "The fourth edition of the Earth Observation and/or Positioning, Navigation and Timing Use Case Ideas Competition for for the Private Sector is now open",
+          "summary": "",
+          "source": "Institut d'Estudis Espacials de Catalunya - IEEC",
+          "date": "21 December 2026",
+          "published_iso": "2026-12-21T09:36:47+00:00",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQREEwVHVQTGt6cGdjT1QxUmF3MnNJOXMyTUZsd0g5TUloZ0FXNWhfeGV5X3FjUERReVRnaHN3Mk1zaTA0UEV0MmJxZmEzMUpJNGxiTEZDMHAzSXlDVXlyN3A0ME11cFI0V2Q3TFRJd2J0UTVRY0FXcWFNcF9xQVVkTWJ1Wm4xNzFtNEtNX2pTQTU0VE8ySnJoSUY1N1F0UDdvalk2ajVjUzR3Wjc0SENXcEFrU0RvWWhGS1hUSUtNbGlxNnFmYnlOaHdtYXNGTTFBSVVPZ0tHLWNHTjVfRldwdUNMWHozVk1DRWFEWUNaT1RZY0JmU0ktNUxpXzNRdlE5eFJmX3l3?oc=5",
+          "significance": "",
+          "lang": "en"
+        }
+      ]
+    }
+  ]
+}

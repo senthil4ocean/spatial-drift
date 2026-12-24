@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://senthil4ocean.github.io/spatial-drift/sitemap.xml

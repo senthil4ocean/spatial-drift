@@ -1,19 +1,19 @@
 {
-  "generated_at_ist": "2026-12-24 15:58:28 IST",
-  "generated_at_utc": "2026-12-24T10:29:00.994177+00:00",
-  "generated_iso": "2026-12-24T15:58:28.015042+05:30",
+  "generated_at_ist": "2026-12-24 16:53:24 IST",
+  "generated_at_utc": "2026-12-24T11:23:30.117162+00:00",
+  "generated_iso": "2026-12-24T16:53:24.282954+05:30",
   "display_date": "Thursday, 24 December 2026",
-  "display_time": "03:58 PM IST",
+  "display_time": "04:53 PM IST",
   "cadence": "weekly",
   "window_days": 8,
   "stats": {
     "total_articles": 128,
     "domains_total": 11,
     "domains_with_news": 11,
-    "unique_sources": 87,
+    "unique_sources": 88,
     "feeds_total": 62,
-    "feeds_ok": 57,
-    "elapsed": "32s"
+    "feeds_ok": 59,
+    "elapsed": "5s"
   },
   "source_summary": {
     "Geo Week News": 2,
@@ -43,10 +43,12 @@
     "https://www.newsage.in/": 1,
     "CBS News": 1,
     "Arkansas Radio": 1,
+    "Chosunbiz": 2,
     "Antigua News": 2,
-    "Volcano Discovery": 2,
-    "Big Island Video News": 1,
-    "USGS (.gov)": 2,
+    "Volcano Discovery": 1,
+    "Daily Tribune": 1,
+    "Maui Now": 1,
+    "USGS (.gov)": 1,
     "The Watchers": 2,
     "Smithsonian GVP Weekly Volcanic Activity": 1,
     "Mining Technology": 2,
@@ -55,11 +57,10 @@
     "The Northern Miner": 2,
     "ScienceDaily Geology": 2,
     "British Geological Survey": 1,
+    "Orlando Sentinel": 2,
     "Hot Springs Sentinel Record": 1,
     "Spaceflight Now": 1,
-    "Orlando Sentinel": 2,
     "Phys.org Space": 2,
-    "EDN - Voice of the Engineer": 1,
     "The Contending": 1,
     "Sun Sentinel": 1,
     "Department of the Air Force (.mil)": 1,
@@ -72,9 +73,10 @@
     "The News Pakistan": 1,
     "ESA": 3,
     "BigGo Finance": 1,
-    "Chosunbiz": 1,
     "The Cryosphere (Copernicus)": 2,
     "GDACS": 1,
+    "HuffPost": 1,
+    "ReliefWeb": 2,
     "Digital Boom": 1,
     "The Hamilton County Reporter": 1,
     "PRESS Insider": 1,
@@ -82,14 +84,13 @@
     "NZ Herald": 1,
     "Nacionale": 1,
     "Wiregrass Daily News": 1,
-    "WSB-TV": 1,
-    "ScienceDaily Natural Disasters": 2,
-    "Pratidin Time": 1,
+    "ScienceDaily Natural Disasters": 1,
     "Down To Earth": 2,
+    "Pratidin Time": 1,
     "The Week": 1,
-    "Livemint Science": 1,
     "Indian Masterminds": 2,
     "Mongabay India": 1,
+    "Bureaucrats India": 1,
     "The Indian Express": 1,
     "DD News": 2,
     "Press Information Bureau": 1,
@@ -200,8 +201,8 @@
       "source": "Woods Hole (WHOI)",
       "url": "https://www.whoi.edu/feed/",
       "domain": "🌊 Oceanography & Marine Science",
-      "status": "FAIL ConnectTimeout",
-      "in_window": 0
+      "status": "OK",
+      "in_window": 4
     },
     {
       "source": "ScienceDaily Oceanography",
@@ -229,7 +230,7 @@
       "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_month.atom",
       "domain": "🏔️ Plate Tectonics & Seismology",
       "status": "OK",
-      "in_window": 18
+      "in_window": 17
     },
     {
       "source": "ScienceDaily Earthquakes",
@@ -410,8 +411,8 @@
       "source": "ReliefWeb",
       "url": "https://reliefweb.int/updates/rss.xml",
       "domain": "🆘 Disaster & Hazard Monitoring",
-      "status": "EMPTY",
-      "in_window": 0
+      "status": "OK",
+      "in_window": 20
     },
     {
       "source": "ScienceDaily Natural Disasters",
@@ -460,35 +461,35 @@
       "url": "https://www.livemint.com/rss/science",
       "domain": "🇮🇳 India",
       "status": "OK",
-      "in_window": 2
+      "in_window": 0
     },
     {
       "source": "ISRO & NRSC (Google News)",
       "url": "https://news.google.com/rss/search?q=(ISRO+OR+NRSC+OR+Bhuvan+OR+NavIC+OR+SVAMITVA)+India+when:8d&hl=en-IN&gl=IN&ceid=IN:en",
       "domain": "🇮🇳 India",
       "status": "OK",
-      "in_window": 99
+      "in_window": 97
     },
     {
       "source": "India Geospatial (Google News)",
       "url": "https://news.google.com/rss/search?q=India+(geospatial+OR+GIS+OR+%22remote+sensing%22+OR+%22earth+observation%22+OR+landslide+OR+cyclone)+when:8d&hl=en-IN&gl=IN&ceid=IN:en",
       "domain": "🇮🇳 India",
       "status": "OK",
-      "in_window": 51
+      "in_window": 50
     },
     {
       "source": "Global EO Agencies (Google News)",
       "url": "https://news.google.com/rss/search?q=(ESA+OR+NASA+OR+JAXA+OR+CNSA+OR+INPE+OR+CSIRO+OR+Copernicus)+(%22earth+observation%22+OR+satellite+OR+geospatial+OR+mapping)+when:8d&hl=en-US&gl=US&ceid=US:en",
       "domain": "🌐 Global Geospatial Intelligence",
       "status": "OK",
-      "in_window": 89
+      "in_window": 87
     },
     {
       "source": "Global Satellite Mapping (Google News)",
       "url": "https://news.google.com/rss/search?q=(%22earth+observation%22+OR+%22geospatial+intelligence%22+OR+%22satellite+mapping%22+OR+%22digital+twin%22+Earth)+when:8d&hl=en-US&gl=US&ceid=US:en",
       "domain": "🌐 Global Geospatial Intelligence",
       "status": "OK",
-      "in_window": 41
+      "in_window": 42
     },
     {
       "source": "Phys.org Earth",
@@ -1020,6 +1021,16 @@
       "count": 12,
       "articles": [
         {
+          "title": "Korean-led study links ancient cold period to tropical volcanic eruption",
+          "summary": "",
+          "source": "Chosunbiz",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T07:58:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdWlMM2hMYTU5Sk9WLUY5alVXdWQyYkRoNFpQNUJoV2FYU19MU1pDWmg4dTNiaHI3OUpIWUNyYjNpQ2VOeGRKalBuZHBtcHpyUmdVckxnclhPaGwydWtBSnFEQzBhLTJzM05UdV9qbDlrY2c2cHpQdmtoeW1aSzlWTdIBlAFBVV95cUxNTzdTVTF2eVROOUVyc2tISm9KM2FmZjBLWGktSWtFWlJoczlCLW4zM09pSlVKdUE3UTFPYkR5WjNfMGhLZDRndlMtX0EyaDBHRTRFT0x2VldMQkczeWhhUjBCdmpOOFh0N3Y0Mm93YzMtOG5WSDlaWEJMNFVnV0FrcXNzYS0yZlBtS0psbW5PUDlOYlMw?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
           "title": "Japan wants to use atomic clocks to tell when the ground rises a centimetre",
           "summary": "",
           "source": "Antigua News",
@@ -1050,12 +1061,22 @@
           "lang": "en"
         },
         {
-          "title": "VOLCANO WATCH: Two Years of Episodic Lava Fountaining at Halemaʻumaʻu, Kīlauea",
-          "summary": "",
-          "source": "Big Island Video News",
+          "title": "Kanlaon Volcano on Alert Level 3",
+          "summary": "Kanlaon Volcano on Alert Level 3 Daily Tribune",
+          "source": "Daily Tribune",
           "date": "24 December 2026",
-          "published_iso": "2026-12-24T02:49:54+00:00",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUWJNWmFLeTZySkhLS1FINHBsVXE3RDd3NE5KVl82S2NBY2xNVk56cVpEeDJvYVlmb0R6OEZWRFpyVWZadkVSSTMzWGlxQXkxMnJUZENGMmdwQU42NDRVb2RCdmI1dl9TNXhVWVdOaG1OQ0ZlTFVtSS0xdHFKQkJpYmlFVkFkaGdhWTY3UzdLYnlMREtxQnRITWVOU1FMcUM4QkpZdG54QmR4N3VzNVpWOFZqbzM2dGVzSW5GLVFmYVRKWUlmWVRBVkMtdXE4Zw?oc=5",
+          "published_iso": "2026-12-24T03:14:52+00:00",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tVTZZV213RUN1c1VVNTNldllFbHA5VDMxdGZWeDBoWjlNZWZfTTZXQVNnWE9KeVhfSEJiVWpwN2FBYVU2eV85SU9VeTJydXVDdkJoLUNQYUJ0WjJGblQ1QXE5WklsYmltS1V0UlhsckV6VXlQ?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Volcano Watch — Two years of episodic lava fountaining at Halemaʻumaʻu, Kīlauea",
+          "summary": "",
+          "source": "Maui Now",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T03:00:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeEpLeFlvamlVRjFwZjlmOXlFZ21oc1FBdjRKRGJsTkVmZWd2N1pPQ3Bid1JocHliY1JpenRqSE55eVk3bkZIbDdKRlkxcTBKYXNJV2tkR1RfMi1Ua1J2T09mdzNNWEFfdThBd2J1cy1ROUt4MUpJRURyamhRQXhFcDByUUhBQXVLSGhXWkE4VU9OM1FyTjNUOW9iOFVnTGJFblg1T1dkUTkwbjFSd3F6MXY5dGRZemdHUGc?oc=5",
           "significance": "",
           "lang": "en"
         },
@@ -1070,32 +1091,12 @@
           "lang": "en"
         },
         {
-          "title": "Reventador Volcanic Ash Advisory: ash plume to 14,000 ft (4,300 m) as of Dec 23, 23:00 UTC",
-          "summary": "",
-          "source": "Volcano Discovery",
-          "date": "24 December 2026",
-          "published_iso": "2026-12-24T00:24:30+00:00",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcE50RnB5VXRucEp2RXBFdDgydndDZ1Z4ODBRZzlXWFFiS1dueW1lTWF4VFlJSUhTaHd2NE9SR1J0N19PNTB1RmRoNUNBdnhUc1hNa3d0U25jQjRNRmp0YmlXY3JwZjlOX245eWNNRVFjTUlPMUt0RHhfLXJMMzQtaW5BRHpMZms5Q1k2Tg?oc=5",
-          "significance": "",
-          "lang": "en"
-        },
-        {
           "title": "December 23, 2026—Kīlauea summit eruption reference map",
           "summary": "",
           "source": "USGS (.gov)",
           "date": "24 December 2026",
           "published_iso": "2026-12-23T23:59:59+00:00",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUkcxY3c5VEFDVm9oTXNVV0tFblpVQ1NKNUt6QmZWVDNVc3E1Z0FFNjcwdkhfQ1lpX2hIQ09ReGZua3AwZ3BzVXZpeHVnUGdEMUNJZmx1VGp1NXNJMkZWTzFlQlZyaWtBTDBrRGlLRUc4ZHhtTnJQZHZIQTAycGRTa3lvVVFCZWx3RjhnVWs5bUhNUQ?oc=5",
-          "significance": "",
-          "lang": "en"
-        },
-        {
-          "title": "December 23, 2026—Kīlauea summit eruption lava thickness through episode 57",
-          "summary": "",
-          "source": "USGS (.gov)",
-          "date": "24 December 2026",
-          "published_iso": "2026-12-23T23:59:59+00:00",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWF8yVXFNXzRQMlNsa3hkb3YtRjFXNVZycDBlRGRFdnpPd2JMNDhaS0swamF5THd6bVdoZDhndWV4S3p2SVRkR192LUhndUpnN0kzaHpyMWN4Y1ViMHE0SXlUallYNTdVZ1poOGxCRnlxRnJkb3ctck1JZWYxZHFWdV9oaEo1SVcyaXh4YTRlVzhYQzlmY3FPUUtZejBXTy1ybmdfY0c5bkpELVZ0?oc=5",
           "significance": "",
           "lang": "en"
         },
@@ -1262,6 +1263,16 @@
       "count": 12,
       "articles": [
         {
+          "title": "Pictures: Best of 2026 news photos by Orlando Sentinel photographers",
+          "summary": "",
+          "source": "Orlando Sentinel",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T10:32:21+00:00",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYmowSGJlTDZVTUtMUkRVYThVNHFqY09uOTZ5LXRleVdFUnJUMUptOUVidW5NRlpYTkoyRnc0QnY1eEtWQVkwandReHB4UzRUNVgxZXJ5VXFGWUlUdUVTQUVfMlhybFBkZjNEMVJEMm5nelNwV3RuODdWUFlrYmkzN1EwamlFSzU1TjZ1bEx3OGRLR2FzdlFUX3VhWk8tT3FLQ0NQZ3pudlhId3ozVmNSTQ?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
           "title": "Revisiting my old stomping grounds",
           "summary": "Revisiting my old stomping grounds Hot Springs Sentinel Record",
           "source": "Hot Springs Sentinel Record",
@@ -1292,32 +1303,12 @@
           "lang": "en"
         },
         {
-          "title": "UCF Notebook: Knights arrive in Arizona for Cactus Bowl",
-          "summary": "",
-          "source": "Orlando Sentinel",
-          "date": "24 December 2026",
-          "published_iso": "2026-12-24T00:45:15+00:00",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX0NtOFFENmtqRVQ3cThYdzBNZlVSNEw4SjZxUG1kYUdnal9ZelRncU1TQlFGRGNZZmhEemZyZUZRZDVNRVVzbHYyMnhrZFVWaktvQlhVZmpDOHdhTzRLX0ZxTVFFUGpsQk5LV3RnTmFOMjh4MjAtRjdxUV9QMXFHWDNNTGxLc3EzRDd5YXNjQ1R5Tm9BY2RGYXFjNXJXQUg2YVo5cFpDSUZvb096OWZPZWNTOEhFVy1xRUZ0ZzR1OA?oc=5",
-          "significance": "",
-          "lang": "en"
-        },
-        {
           "title": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
           "summary": "Inspired by the pioneering flights made across the Red Planet's skies by NASA's Ingenuity Mars Helicopter, a mission to send a group of flying drones to the moon's south pole region is moving forward at the agency's Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of phase 1 of Moon Base, humanity's first lunar outpost.",
           "source": "Phys.org Space",
           "date": "24 December 2026",
           "published_iso": "2026-12-23T20:20:08+00:00",
           "url": "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html",
-          "significance": "",
-          "lang": "en"
-        },
-        {
-          "title": "GNSS chip brings low-power positioning to wearables",
-          "summary": "GNSS chip brings low-power positioning to wearables EDN - Voice of the Engineer",
-          "source": "EDN - Voice of the Engineer",
-          "date": "24 December 2026",
-          "published_iso": "2026-12-23T19:59:04+00:00",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jNkNGQ0FwU2tTd3BXMmpCV25GajhkbnlycWp3Vmk5U0tyRmVvZFBHbDM3LUlYMGRYdjVqS3IyWHFrdG9FM0tucWZqakZCUW9HSFVYS0V6R2VWeHBKang2MWNuWWlzY0FUazl1MDZPR0Z1bjFwR0h0OFZZcnI?oc=5",
           "significance": "",
           "lang": "en"
         },
@@ -1378,6 +1369,16 @@
           "date": "23 December 2026",
           "published_iso": "2026-12-23T17:00:00+00:00",
           "url": "https://www.jpl.nasa.gov/news/nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Young people take on the challenges of protecting the natural world in 2026",
+          "summary": "Mongabay explored several youth conservation initiatives in 2026, highlighting the inspiring ways young people globally are helping conserve nature. Mongabay Kids launches Wild Guardians: A free education initiative to engage children with nature Mongabay Kids has launched Wild Guardians, a free multimedia educational series that connects upper elementary students with nature and to help inspire them to",
+          "source": "Mongabay",
+          "date": "23 December 2026",
+          "published_iso": "2026-12-23T16:00:33+00:00",
+          "url": "https://news.mongabay.com/short-article/2026/12/young-people-take-on-the-challenges-of-protecting-the-natural-world-in-2026/",
           "significance": "",
           "lang": "en"
         }
@@ -1518,8 +1519,38 @@
           "summary": "On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
           "source": "GDACS",
           "date": "24 December 2026",
-          "published_iso": "2026-12-24T09:36:11+00:00",
+          "published_iso": "2026-12-24T11:05:23+00:00",
           "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "I Lost My Home To Hurricane Helene. Here Are The Emergency Supplies I Wish I'd Had.",
+          "summary": "",
+          "source": "HuffPost",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T11:00:18+00:00",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRU4tLXI2UUIwblBXX2V3VGRsXzBSWVoyazkzN1BNa0xfdnROV1JQWExMMXJNYmFMX3RNbTJXeUdRV0xudFJ6VnhyVDE3d3VXdWUtUUM1VlpoQWpwZThwem5WZF9ORUZtUnFNZXgwcGNnS1F3ZE5yc1k2NjN5R3BfVmtmNXYtemlWRnlHWVAzejFyeFE4X1AzdTI0YkZVekkzQlRxctIBqgFBVV95cUxOcWhvVW9INmhTMUhjQkszSFplMnVlX1NPRkFjNVd4VjZweEpvRTRBUmhMQ0Q5UWlxVDFzajJYX0pubU1IVWxzd3NPbTd1WEM3NWk2aXZaTjRfU01uT21IMHEwRXVpQ0IxcWpSMHBGMGVfdDZqOUJ0TmZ4Sk5RS0Q0Y2NHQThZWGdwWU5SbDVna25PaUZnd3ZHY3JoSjI0TnY5NkxwUGpzTUJHdw?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Central African Republic: Cash and Voucher Assistance (CVA) - 1 January - 30 September 2026",
+          "summary": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. CONTEXT Between January and September 2026, 21 partners provided cash and voucher assistance (CVA) to approximately 542,000 people across 47 subprefectures of the Central African Republic, transferring US$12.4 million. This represents 41.7 per cent of the 1.3 million people targeted…",
+          "source": "ReliefWeb",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T10:51:57+00:00",
+          "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-cash-and-voucher-assistance-cva-1-january-30-september-2026",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "CAR: République Centrafricaine: Assistance en espèces et bons d’achat (CVA): 1er janvier - 30 septembre 2026",
+          "summary": "Country: Central African Republic Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. CONTEXTE De janvier à septembre 2026, 21 partenaires ont fourni une assistance en espèces et en bons d’achat à 542 000 personnes dans 47 sous-préfectures de la République centrafricaine, pour un montant total de 12,4 millions de dollars. Ce nombre représente 41,7 % des 1,3 million de…",
+          "source": "ReliefWeb",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T10:48:15+00:00",
+          "url": "https://reliefweb.int/report/central-african-republic/republique-centrafricaine-assistance-en-especes-et-bons-dachat-cva-1er-janvier-30-septembre-2026",
           "significance": "",
           "lang": "en"
         },
@@ -1594,42 +1625,12 @@
           "lang": "en"
         },
         {
-          "title": "Flood watch expires as most of rain moves out",
-          "summary": "Flood watch expires as most of rain moves out WSB-TV",
-          "source": "WSB-TV",
-          "date": "24 December 2026",
-          "published_iso": "2026-12-24T03:27:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd3A3dFhqMjRsQUpBdEtHVUc2eDJYdzNmQkhRdkpvODBDOUI4YXBrSjgtMHB4TG5RNFVwY2xCdGxnVlRBSTBRUk1iUnN2ZUFCaGR1YjVjV1lYTC1ETE14ZFQwRHhweHh5NV8yb2hnRXlodzhuYkRUTC1KWEwwdzd5ZXRIdFpXdmttOHBheFkxbl9oS0dGekQyNWxSZ0RjUzhQRjlxN1ZhUDNLazBUcFpQSEc4dVFKR25YS0tZdWNwcWNQX04zUGZRUWllVE85eEdCTjZB0gHnAUFVX3lxTFB0UUdOQUtKWnE4cy1Wa1NmRFFBTTdfT3FkcnlZOG9RbEZxTFBDTlJsYkdkRmdzTDFuLUZiY1BtLVFYa2tHWDR5V3dWZzN4cGpUQk5SbThqNk5uNGZuaFBLME9mY0UzWWdjQ010cEtIN3k0RlM0QmxqeVR6c1prcWtYUlVqc0VZdDF2a2V1bFBHY3MtQXVRREZZdGhOby1zQkNQTS1odTNfaU9Fc2VhelItei1tNjduWUlwWE5QSzJudTU3VldnWi1KSnVuQldDeXB4Y2EyenV5R0IxRTZhV1l5X3lkWGx5TQ?oc=5",
-          "significance": "",
-          "lang": "en"
-        },
-        {
-          "title": "This ancient plant is saving Mali’s herds",
-          "summary": "As climate change intensifies droughts across the Sahel, livestock herders in Mali are struggling to find enough pasture to feed their animals. In northern Mali, along the Niger River, local communities are cultivating bourgou, a native aquatic forage plant that thrives in wetlands and provides nutritious feed during the long dry season. Bourgou cultivation is",
-          "source": "Mongabay",
-          "date": "23 December 2026",
-          "published_iso": "2026-12-23T10:47:32+00:00",
-          "url": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/",
-          "significance": "",
-          "lang": "en"
-        },
-        {
           "title": "Rising seas are quietly swallowing thousands of acres of American farmland",
           "summary": "Ghost forests have become striking symbols of rising seas, but coastal farmland may be disappearing even faster. Researchers discovered that saltwater intrusion is transforming farmland into marshland at nearly twice the rate observed in forests, with approximately 25,000 acres of agricultural land lost across the Chesapeake and Delaware Bay watersheds between 1984 and 2022.",
           "source": "ScienceDaily Natural Disasters",
           "date": "19 December 2026",
           "published_iso": "2026-12-19T15:04:49+00:00",
           "url": "https://www.sciencedaily.com/releases/2026/12/261213035457.htm",
-          "significance": "",
-          "lang": "en"
-        },
-        {
-          "title": "A single volcanic eruption could plunge Earth into centuries of cold",
-          "summary": "Scientists have discovered that powerful volcanic eruptions likely triggered Earth's mysterious centuries-long cold periods by setting off a cascading series of climate disruptions. The findings reveal how a single eruption could potentially alter ocean currents, expand glaciers, and keep parts of the planet cold for generations.",
-          "source": "ScienceDaily Natural Disasters",
-          "date": "19 December 2026",
-          "published_iso": "2026-12-19T13:30:03+00:00",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
           "significance": "",
           "lang": "en"
         }
@@ -1639,6 +1640,16 @@
       "label": "🇮🇳 India",
       "count": 12,
       "articles": [
+        {
+          "title": "Rajasthan's Nagauri paan methi gets GI tag, but challenges remain for farmers",
+          "summary": "Nagauri paan methi, a unique fenugreek variety from Rajasthan, has earned a GI tag, offering farmers a chance to market their crop globally. Despite the recognition, challenges like inadequate infrastructure and seed preservation threaten its potential benefits.",
+          "source": "Down To Earth",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T10:54:42+00:00",
+          "url": "https://www.downtoearth.org.in/agriculture/rajasthans-nagauri-paan-methi-gets-gi-tag-but-challenges-remain-for-farmers",
+          "significance": "",
+          "lang": "en"
+        },
         {
           "title": "Gaganyaan Mission Delayed: ISRO Pushes First Uncrewed Flight To 2027",
           "summary": "",
@@ -1670,16 +1681,6 @@
           "lang": "en"
         },
         {
-          "title": "Gaganyaan mission: ₹6,709 crore spent so far, when will India send astronauts to space? Centre reveals timeline",
-          "summary": "In a written reply to a query in the Lok Sabha, Union minister Jitendra Singh revealed a timeline for the launch of three uncrewed and one crewed Gaganyaan missions. Here's what he said.",
-          "source": "Livemint Science",
-          "date": "24 December 2026",
-          "published_iso": "2026-12-24T09:47:12+00:00",
-          "url": "https://www.livemint.com/science/news/gaganyaan-mission-rs-6-709-crore-spent-so-far-when-will-india-send-astronauts-to-space-centre-reveals-timeline-11798104610317.html",
-          "significance": "",
-          "lang": "en"
-        },
-        {
           "title": "India's Space Power Expands! ISRO And South Korea Explore Major Lunar Mission Partnership",
           "summary": "",
           "source": "Indian Masterminds",
@@ -1700,16 +1701,6 @@
           "lang": "en"
         },
         {
-          "title": "Simply Put: Transport",
-          "summary": "",
-          "source": "Down To Earth",
-          "date": "24 December 2026",
-          "published_iso": "2026-12-24T09:10:30+00:00",
-          "url": "https://www.downtoearth.org.in/governance/simply-put-transport",
-          "significance": "",
-          "lang": "en"
-        },
-        {
           "title": "Translating environmental negotiations to action on the ground [Commentary]",
           "summary": "In 2016, I authored a report for the United Nations Environment Programme (UNEP) focusing on the need for enhancing cooperation and synergies among the Multilateral Environmental Agreements (MEAs) belonging to Rio, biodiversity and chemical clusters. That same year, a paper I wrote on the role of multilateral environmental agreements in achieving the Sustainable Development Goals",
           "source": "Mongabay India",
@@ -1720,7 +1711,17 @@
           "lang": "en"
         },
         {
-          "title": "After only 2 successful Isro launches in 2026, Gaganyaan mission likely in 2027",
+          "title": "BPCL holds PM Gati Shakti workshop to advance GIS-based infrastructure planning",
+          "summary": "",
+          "source": "Bureaucrats India",
+          "date": "24 December 2026",
+          "published_iso": "2026-12-24T08:27:50+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLU1pQ0c1QVRhWTFRajVFcnJOMG13aFNwdm9DMGpNYWM4RkJRRnJXbHNDS3JMWmFQdGtiZ0dKaEpEbEk1UW9NVFNLYlR4RFpFUEtVNGF1TEtXMkQ4d3hXdklYUS1WcmVBeXNPZ0FrRDZEbzdKUnN3OW14YlVabXV1M0NOVnhKUVl1SEJraFpHbVhtQzVKQkpTck5hWk1GdjV1YmdxajJFOG54andOMjQzRXJMSFhmM1JRTnc?oc=5",
+          "significance": "",
+          "lang": "en"
+        },
+        {
+          "title": "Gaganyaan delay: India’s first uncrewed space mission pushed to 2027",
           "summary": "",
           "source": "The Indian Express",
           "date": "24 December 2026",

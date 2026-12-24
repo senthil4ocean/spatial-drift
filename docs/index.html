@@ -10,7 +10,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Spatial Drift" />
 <meta property="og:title" content="Spatial Drift — Weekly Geospatial Brief" />
-<meta property="og:description" content="Earth science and spatial technology, explained simply. Follow @spatialdrift.geo." />
+<meta property="og:description" content="Earth science and spatial technology, explained simply." />
 <meta property="og:url" content="https://senthil4ocean.github.io/spatial-drift/" />
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="Spatial Drift — Weekly Geospatial Brief" />
@@ -796,9 +796,7 @@
     <div class="left">
       <a href="https://senthil4ocean.github.io/Portfolio-Website/" class="strip-portfolio-link">← Portfolio</a>
       <span class="strip-sep">|</span>
-      <a href="https://www.instagram.com/spatialdrift.geo" target="_blank" rel="noopener">Instagram @spatialdrift.geo</a>
-      <span class="strip-sep">|</span>
-      <a href="https://youtube.com/@spatialdrift_8824" target="_blank" rel="noopener">YouTube @spatialdrift_8824</a>
+      <span>Weekly Geospatial Brief</span>
     </div>
     <div class="right">
       <!-- Language selector dropdown -->
@@ -881,7 +879,7 @@
 
   <div class="page-heading">
     <h1 id="page-title">Latest Geospatial Brief</h1>
-    <p id="page-sub">Weekly Earth-science and spatial-tech stories, explained simply. Pick an article to build a free Instagram, YouTube Shorts or WhatsApp template.</p>
+    <p id="page-sub">Weekly Earth-science and spatial-tech stories, explained simply. Pick an article to build a free caption, short-video or WhatsApp share template.</p>
   </div>
 
   <div class="main-grid">
@@ -915,8 +913,8 @@
         <div class="sidebar-body">
           <p class="cs-hint">Pick what to create from your articles.</p>
           <div class="cs-buttons">
-            <button class="cs-btn" data-cs="instagram"><span class="cs-num">①</span> Instagram Caption</button>
-            <button class="cs-btn" data-cs="youtube"><span class="cs-num">②</span> YouTube Shorts</button>
+            <button class="cs-btn" data-cs="instagram"><span class="cs-num">①</span> Social Caption</button>
+            <button class="cs-btn" data-cs="youtube"><span class="cs-num">②</span> Short Video</button>
             <button class="cs-btn" data-cs="whatsapp"><span class="cs-num">③</span> WhatsApp Share</button>
           </div>
           <button class="qa-btn cs-refresh-btn" id="qa-refresh"><span class="ico">↻</span> Refresh Data</button>
@@ -942,8 +940,14 @@
 <!-- ═══════════ FOOTER ═══════════ -->
 <footer class="footer">
   <div class="footer-inner">
-    <div class="footer-tagline">Weekly Geospatial Brief · <a href="https://www.instagram.com/spatialdrift.geo" target="_blank" rel="noopener">@spatialdrift.geo</a> · <a href="https://youtube.com/@spatialdrift_8824" target="_blank" rel="noopener">@spatialdrift_8824</a></div>
+    <div class="footer-tagline">Spatial Drift — Weekly Geospatial Brief</div>
     <button class="sources-btn" id="sources-btn">📚 Sources</button>
+  </div>
+  <div class="footer-inner" style="display:block; margin-top:10px; font-size:0.9em; line-height:1.5;">
+    <strong>About Spatial Drift:</strong> A weekly brief on Earth science and spatial technology, explained simply.
+    Stories are aggregated from curated publisher feeds; every article links to its original publisher, who retains credit for their work.
+    No account is needed to read this page, and this page does not add visitor tracking.
+    <a href="https://senthil4ocean.github.io/Portfolio-Website/">Portfolio</a>
   </div>
 </footer>
 
@@ -970,8 +974,8 @@
     </div>
     <div class="modal-source" id="studio-source">Select an article first.</div>
     <div class="modal-tabs">
-      <button class="modal-tab active" data-type="instagram">① Instagram</button>
-      <button class="modal-tab" data-type="youtube">② YouTube Shorts</button>
+      <button class="modal-tab active" data-type="instagram">① Social Caption</button>
+      <button class="modal-tab" data-type="youtube">② Short Video</button>
       <button class="modal-tab" data-type="whatsapp">③ WhatsApp</button>
     </div>
     <div class="modal-content" id="studio-content"></div>
@@ -1116,9 +1120,9 @@ function hashtagsFor(a) {
   return [...new Set(base)].join(" ");
 }
 const TEMPLATES = {
-  instagram: (a) => `${a.title} 🛰️\n\n${a.summary || ""}\n\n${whyItMatters(a)}\n\nSource: ${a.source || "Original publisher"}${a.url ? "\n" + a.url : ""}\n\nWhat do you think? Comment below 👇\nFollow @spatialdrift.geo for Earth science, explained simply.\n\n${hashtagsFor(a)}`,
-  youtube: (a) => `TITLE:\n${a.title} | Spatial Drift\n\nHOOK (first 2 seconds):\n${a.title}\n\nSCRIPT OUTLINE (50–60s):\n1. Hook: ${a.title}\n2. What happened: ${a.summary || ""}\n3. The science, simply: ${whyItMatters(a)}\n4. Close: Follow Spatial Drift for Earth science, explained simply.\n\nDESCRIPTION:\n${a.summary || ""}\nSource: ${a.source || "Original publisher"}${a.url ? "\n" + a.url : ""}\nInstagram: @spatialdrift.geo\n\n${hashtagsFor(a)} #Shorts`,
-  whatsapp: (a) => `🌍 *Spatial Drift — Weekly Geospatial Brief*\n\n*${a.title}*\n${a.summary || ""}\n\n${whyItMatters(a)}\n\nSource: ${a.source || "Original publisher"}${a.url ? "\n" + a.url : ""}\n\nFollow: instagram.com/spatialdrift.geo · youtube.com/@spatialdrift_8824`,
+  instagram: (a) => `${a.title} 🛰️\n\n${a.summary || ""}\n\n${whyItMatters(a)}\n\nSource: ${a.source || "Original publisher"}${a.url ? "\n" + a.url : ""}\n\nWhat do you think? Comment below 👇\nFollow Spatial Drift for Earth science, explained simply.\n\n${hashtagsFor(a)}`,
+  youtube: (a) => `TITLE:\n${a.title} | Spatial Drift\n\nHOOK (first 2 seconds):\n${a.title}\n\nSCRIPT OUTLINE (50–60s):\n1. Hook: ${a.title}\n2. What happened: ${a.summary || ""}\n3. The science, simply: ${whyItMatters(a)}\n4. Close: Follow Spatial Drift for Earth science, explained simply.\n\nDESCRIPTION:\n${a.summary || ""}\nSource: ${a.source || "Original publisher"}${a.url ? "\n" + a.url : ""}\n\n${hashtagsFor(a)} #Shorts`,
+  whatsapp: (a) => `🌍 *Spatial Drift — Weekly Geospatial Brief*\n\n*${a.title}*\n${a.summary || ""}\n\n${whyItMatters(a)}\n\nSource: ${a.source || "Original publisher"}${a.url ? "\n" + a.url : ""}\n\nRead more: senthil4ocean.github.io/spatial-drift/`,
 };
 
 /* ═══════════════════════════════════════════════════
@@ -1496,8 +1500,8 @@ function openPicker(outputType) {
   state.outputType = outputType;
   state.pickerFilter = "";
   const titles = {
-    instagram: "① Pick an article for Instagram Caption",
-    youtube:   "② Pick an article for YouTube Shorts",
+    instagram: "① Pick an article for Social Caption",
+    youtube:   "② Pick an article for Short Video",
     whatsapp:  "③ Pick an article for WhatsApp Share",
   };
   document.getElementById('picker-title').textContent = titles[outputType] || "Pick an article";

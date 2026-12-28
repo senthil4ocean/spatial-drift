@@ -1,6 +1,12 @@
 {
-  "updated_date": "24 December 2026",
+  "updated_date": "28 December 2026",
   "editions": [
+    {
+      "id": "2026-12-28",
+      "file": "archive/articles-2026-12-28.json",
+      "display_date": "28 December 2026",
+      "total_articles": 115
+    },
     {
       "id": "2026-12-24",
       "file": "archive/articles-2026-12-24.json",
